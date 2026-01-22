@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="other">%d app bloccate</item>
+        <item quantity="one">%d app bloccata</item>
+        <item quantity="many">%d di app bloccate</item>
+    </plurals>
+    <plurals name="survey_star_rating">
+        <item quantity="other">%1$d stelle su %2$d</item>
+        <item quantity="one">%1$d stella su %2$d</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="other">Sottotitoli codificati in %d lingue</item>
+        <item quantity="one">Sottotitoli codificati in %d lingua</item>
+        <item quantity="many">Captions in %d languages</item>
+    </plurals>
+</resources>

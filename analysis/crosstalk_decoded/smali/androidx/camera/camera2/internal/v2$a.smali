@@ -1,0 +1,26 @@
+.class Landroidx/camera/camera2/internal/v2$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroidx/camera/camera2/internal/v2;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x8
+    name = "a"
+.end annotation
+
+
+# direct methods
+.method static a(Landroid/hardware/camera2/params/StreamConfigurationMap;I)[Landroid/util/Size;
+    .locals 0
+
+    invoke-static {p0, p1}, Landroidx/camera/camera2/internal/u2;->a(Landroid/hardware/camera2/params/StreamConfigurationMap;I)[Landroid/util/Size;
+
+    move-result-object p0
+
+    return-object p0
+.end method

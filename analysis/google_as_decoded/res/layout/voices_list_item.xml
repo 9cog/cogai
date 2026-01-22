@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:theme="@style/Theme.Captions.DynamicColors" android:layout_gravity="start" android:id="@id/typing_voices_list_playback_progress" android:background="?colorPrimaryContainer" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="fill_parent" android:animateLayoutChanges="true" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:baselineAligned="false" android:minHeight="@dimen/voices_list_item_height" android:paddingStart="@dimen/voices_list_start_padding" android:paddingEnd="@dimen/voices_list_end_padding">
+        <LinearLayout android:gravity="center_vertical" android:id="@id/typing_voices_list_voice_name_container" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <ImageView android:id="@id/typing_voices_list_selected_image" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/gs_check_vd_theme_24" android:contentDescription="@null" android:layout_marginHorizontal="@dimen/voices_list_selected_image_margin_horizontal" />
+            <TextView android:textAppearance="@style/TextAppearance.Captions.VoicesList.VoiceName" android:gravity="center_vertical" android:id="@id/typing_voices_list_voice_name" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:id="@id/typing_voices_list_play_button_container" android:clickable="true" android:layout_width="@dimen/voices_list_check_width" android:layout_height="fill_parent">
+            <ImageButton android:id="@id/typing_voices_list_play_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:button="@drawable/gs_play_arrow_vd_theme_24" android:minWidth="@dimen/min_touch_area_size" android:minHeight="@dimen/min_touch_area_size" android:text="@null" android:contentDescription="@string/captions_settings_typing_voice_play_button" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

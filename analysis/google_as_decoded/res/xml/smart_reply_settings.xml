@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.settingslib.widget.MainSwitchPreference android:persistent="true" android:title="@string/keyboard_suggestions_show_autofill" android:key="@string/setting_autofill_enabled" android:defaultValue="@bool/pref_autofill_enabled_default" />
+    <androidx.preference.SwitchPreference android:persistent="true" android:title="@string/keyboard_suggestions_smart_reply" android:key="@string/setting_autofill_smart_reply_enabled" android:summary="@string/keyboard_suggestions_smart_reply_summary" android:defaultValue="@bool/pref_autofill_smart_reply_enabled_default" android:iconSpaceReserved="false" />
+</androidx.preference.PreferenceScreen>

@@ -1,0 +1,56 @@
+package defpackage;
+/* compiled from: PG */
+/* renamed from: mha  reason: default package */
+/* loaded from: classes.dex */
+public final class mha extends mnz implements mpl {
+    public static final mha a;
+    private static volatile mpr f;
+    public int b;
+    public int c;
+    public int d;
+    public int e;
+
+    static {
+        mha mhaVar = new mha();
+        a = mhaVar;
+        mnz.registerDefaultInstance(mha.class, mhaVar);
+    }
+
+    private mha() {
+        mmy mmyVar = mmy.b;
+    }
+
+    @Override // defpackage.mnz
+    protected final Object dynamicMethod(mny mnyVar, Object obj, Object obj2) {
+        int ordinal = mnyVar.ordinal();
+        if (ordinal != 0) {
+            if (ordinal != 2) {
+                if (ordinal != 3) {
+                    if (ordinal != 4) {
+                        if (ordinal != 5) {
+                            if (ordinal == 6) {
+                                mpr mprVar = f;
+                                if (mprVar == null) {
+                                    synchronized (mha.class) {
+                                        mprVar = f;
+                                        if (mprVar == null) {
+                                            mprVar = new mnt(a);
+                                            f = mprVar;
+                                        }
+                                    }
+                                }
+                                return mprVar;
+                            }
+                            throw null;
+                        }
+                        return a;
+                    }
+                    return new mns(a);
+                }
+                return new mha();
+            }
+            return newMessageInfo(a, "\u0004\u0003\u0000\u0001\u0003\u0005\u0003\u0000\u0000\u0000\u0003င\u0002\u0004င\u0003\u0005င\u0004", new Object[]{"b", "c", "d", "e"});
+        }
+        return (byte) 1;
+    }
+}

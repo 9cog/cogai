@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="typing_general_item_color_opaque">@color/google_grey600</color>
+    <color name="typing_non_clickable_icon_color">@color/google_grey400</color>
+</resources>

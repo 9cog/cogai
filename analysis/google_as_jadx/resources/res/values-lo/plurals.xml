@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="one">%d ແອັບທີ່ບລັອກໄວ້</item>
+        <item quantity="other">%d ແອັບທີ່ບລັອກໄວ້</item>
+    </plurals>
+    <plurals name="survey_star_rating">
+        <item quantity="one">%1$d ດາວຈາກເຕັມ %2$d.</item>
+        <item quantity="other">%1$d ດາວຈາກເຕັມ %2$d</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="one">ຄຳບັນຍາຍໃນ %d ພາສາ</item>
+        <item quantity="other">ຄຳບັນຍາຍໃນ %d ພາສາ</item>
+    </plurals>
+</resources>

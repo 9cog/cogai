@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="one">%d אפליקציות חסומות</item>
+        <item quantity="two">%d אפליקציות חסומות</item>
+        <item quantity="other">%d אפליקציות חסומות</item>
+    </plurals>
+    <plurals name="survey_star_rating">
+        <item quantity="one">%1$d כוכבים מתוך %2$d</item>
+        <item quantity="two">%1$d כוכבים מתוך %2$d</item>
+        <item quantity="other">%1$d כוכבים מתוך %2$d</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="one">כתוביות ב-%d שפות</item>
+        <item quantity="two">כתוביות ב-%d שפות</item>
+        <item quantity="other">כתוביות ב-%d שפות</item>
+    </plurals>
+</resources>

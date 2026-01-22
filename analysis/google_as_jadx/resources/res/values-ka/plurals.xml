@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="one">%d დაბლოკილი აპი</item>
+        <item quantity="other">%d დაბლოკილი აპი</item>
+    </plurals>
+    <plurals name="survey_star_rating">
+        <item quantity="one">%1$d ვარსკვლავი / %2$d-დან.</item>
+        <item quantity="other">%1$d ვარსკვლავი / %2$d-დან</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="one">სუბტიტრები %d ენაზე</item>
+        <item quantity="other">სუბტიტრები %d ენაზე</item>
+    </plurals>
+</resources>

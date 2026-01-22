@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="one">แอปที่บล็อก %d รายการ</item>
+        <item quantity="other">แอปที่บล็อก %d รายการ</item>
+    </plurals>
+    <plurals name="survey_star_rating">
+        <item quantity="one">%1$d จาก %2$d ดาว</item>
+        <item quantity="other">%1$d จาก %2$d ดาว</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="one">คำบรรยายแทนเสียงใน %d ภาษา</item>
+        <item quantity="other">คำบรรยายแทนเสียงใน %d ภาษา</item>
+    </plurals>
+</resources>

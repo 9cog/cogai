@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animator xmlns:android="http://schemas.android.com/apk/res/android" android:interpolator="@android:interpolator/linear" android:duration="200" android:startOffset="500" android:repeatCount="4" android:repeatMode="reverse" android:valueFrom="@color/mtrl_btn_transparent_bg_color" android:valueTo="@color/settingslib_accent_primary_variant" android:valueType="colorType"/>

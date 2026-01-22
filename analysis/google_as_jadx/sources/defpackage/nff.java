@@ -1,0 +1,44 @@
+package defpackage;
+/* compiled from: PG */
+/* renamed from: nff  reason: default package */
+/* loaded from: classes.dex */
+public final class nff {
+    public String a = "com.kakao.talk";
+    public boolean b = false;
+    public boolean c = true;
+    public boolean d = false;
+    public boolean e = true;
+    public boolean f = false;
+    public boolean g = true;
+    public boolean h = true;
+    public boolean i = true;
+    public boolean j = false;
+    public boolean k = true;
+    public boolean l = false;
+    public boolean m = true;
+    public boolean n = true;
+    public boolean o = true;
+    public boolean p = true;
+    public boolean q = false;
+    public boolean r = false;
+    public boolean s = true;
+    public boolean t = true;
+    public long u = 300;
+    public long v = 14;
+    public long w = 1000;
+    public long x = 100;
+    public long y = 300;
+    public String z = "com.snapchat.android,org.thoughtcrime.securesms";
+    public double A = 0.4d;
+    public double B = 0.2d;
+    public String C = "com.nextdoor,com.hotelscombined.mobile,com.spotify.music,com.ebay.mobile";
+    public double D = 0.999998d;
+    public boolean E = false;
+    public double F = 0.4d;
+    public double G = 0.1d;
+    public double H = 0.2d;
+    public long I = 5;
+    public boolean J = true;
+    public boolean K = true;
+    public boolean L = false;
+}

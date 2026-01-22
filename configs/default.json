@@ -1,0 +1,158 @@
+{
+  "services": {
+    "speech": {
+      "service_type": "speech",
+      "enabled": true,
+      "timeout_seconds": 60.0,
+      "retry_count": 3
+    },
+    "attention": {
+      "service_type": "attention",
+      "enabled": true,
+      "timeout_seconds": 5.0,
+      "retry_count": 3
+    },
+    "prediction": {
+      "service_type": "prediction",
+      "enabled": true,
+      "timeout_seconds": 10.0,
+      "retry_count": 3
+    },
+    "llm": {
+      "service_type": "llm",
+      "enabled": true,
+      "default_provider": "openai",
+      "timeout_seconds": 120.0,
+      "retry_count": 3
+    }
+  },
+  "llm_providers": {
+    "openai": {
+      "provider": "openai",
+      "api_base": "https://api.openai.com/v1",
+      "models": [
+        {
+          "provider": "openai",
+          "model_id": "gpt-4o",
+          "context_length": 128000,
+          "max_output_tokens": 16000,
+          "price_per_million_input": 5.0,
+          "price_per_million_output": 15.0
+        },
+        {
+          "provider": "openai",
+          "model_id": "gpt-4o-mini",
+          "context_length": 128000,
+          "max_output_tokens": 16000,
+          "price_per_million_input": 0.15,
+          "price_per_million_output": 0.6
+        },
+        {
+          "provider": "openai",
+          "model_id": "gpt-4-turbo",
+          "context_length": 128000,
+          "max_output_tokens": 4096,
+          "price_per_million_input": 10.0,
+          "price_per_million_output": 30.0
+        }
+      ],
+      "enabled": true
+    },
+    "anthropic": {
+      "provider": "anthropic",
+      "api_base": "https://api.anthropic.com",
+      "models": [
+        {
+          "provider": "anthropic",
+          "model_id": "claude-3-5-sonnet-20240620",
+          "context_length": 200000,
+          "max_output_tokens": 8192,
+          "price_per_million_input": 3.0,
+          "price_per_million_output": 15.0
+        },
+        {
+          "provider": "anthropic",
+          "model_id": "claude-3-opus-20240229",
+          "context_length": 200000,
+          "max_output_tokens": 4096,
+          "price_per_million_input": 15.0,
+          "price_per_million_output": 75.0
+        },
+        {
+          "provider": "anthropic",
+          "model_id": "claude-3-haiku-20240307",
+          "context_length": 200000,
+          "max_output_tokens": 4096,
+          "price_per_million_input": 0.25,
+          "price_per_million_output": 1.25
+        }
+      ],
+      "enabled": true
+    },
+    "groq": {
+      "provider": "groq",
+      "api_base": "https://api.groq.com/openai/v1",
+      "models": [
+        {
+          "provider": "groq",
+          "model_id": "llama3-70b-8192",
+          "context_length": 8192,
+          "max_output_tokens": 8192,
+          "price_per_million_input": 0.0,
+          "price_per_million_output": 0.0,
+          "tokens_per_second": 575.0
+        },
+        {
+          "provider": "groq",
+          "model_id": "llama3-8b-8192",
+          "context_length": 8192,
+          "max_output_tokens": 8192,
+          "price_per_million_input": 0.0,
+          "price_per_million_output": 0.0,
+          "tokens_per_second": 1200.0
+        },
+        {
+          "provider": "groq",
+          "model_id": "mixtral-8x7b-32768",
+          "context_length": 32768,
+          "max_output_tokens": 32768,
+          "price_per_million_input": 0.0,
+          "price_per_million_output": 0.0,
+          "tokens_per_second": 480.0
+        }
+      ],
+      "enabled": true
+    },
+    "ollama": {
+      "provider": "ollama",
+      "api_base": "http://localhost:11434",
+      "models": [
+        {
+          "provider": "ollama",
+          "model_id": "llama3.1",
+          "context_length": 8192,
+          "max_output_tokens": 2048
+        },
+        {
+          "provider": "ollama",
+          "model_id": "mistral",
+          "context_length": 8192,
+          "max_output_tokens": 2048
+        },
+        {
+          "provider": "ollama",
+          "model_id": "codellama",
+          "context_length": 16384,
+          "max_output_tokens": 4096
+        }
+      ],
+      "enabled": true
+    }
+  },
+  "model_dir": "./models",
+  "cache_dir": "./cache",
+  "log_level": "INFO",
+  "api_host": "0.0.0.0",
+  "api_port": 8080,
+  "api_workers": 4
+}

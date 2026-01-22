@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/lang_voices_dropdown_spinner_height" android:paddingStart="?android:listPreferredItemPaddingStart" android:paddingEnd="?android:listPreferredItemPaddingEnd" android:paddingVertical="@dimen/lang_voices_dropdown_spinner_text_padding_vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/TextAppearance.Captions.VoicesList.LanguageHint" android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/typing_voice_language_selector_hint" android:lineSpacingExtra="6.0dip" />
+    <TextView android:textAppearance="@style/TextAppearance.Captions.VoicesList.Language" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/typing_voice_language_option_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:lineSpacingExtra="6.0dip" />
+</LinearLayout>

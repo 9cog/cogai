@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="other">%d ứng dụng bị chặn</item>
+        <item quantity="one">%d ứng dụng bị chặn</item>
+    </plurals>
+    <plurals name="survey_star_rating">
+        <item quantity="other">%1$d/%2$d sao</item>
+        <item quantity="one">%1$d/%2$d sao</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="other">Phụ đề bằng %d ngôn ngữ</item>
+        <item quantity="one">Phụ đề bằng %d ngôn ngữ</item>
+    </plurals>
+</resources>

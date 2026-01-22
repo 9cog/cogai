@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/suggestions_settings_scroll_view" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no">
+    <LinearLayout android:orientation="vertical" android:id="@+id/fragment_container" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.google.android.apps.miphone.aiai.common.settings.ui.AssetPlayerView android:layout_gravity="center" android:id="@+id/video_view_animation" android:focusable="false" android:focusableInTouchMode="false" android:clickable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:keepScreenOn="false" android:contextClickable="false" android:accessibilityHeading="false" app:assetFile="contextual_hotseat_animation_light.mp4" app:playerAspectRatio="0.58"/>
+        <FrameLayout android:id="@+id/echo_fragment_container" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

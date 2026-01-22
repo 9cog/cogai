@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/preferred_language_holder" android:paddingTop="@dimen/auto_translate_item_top_padding" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="?android:colorAccent" android:id="@id/language_list_header_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/live_caption_translation_header" android:singleLine="true" android:paddingStart="?android:listPreferredItemPaddingStart" android:paddingEnd="?android:listPreferredItemPaddingEnd" />
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="top" android:orientation="horizontal" android:id="@id/primary_language" android:background="?android:selectableItemBackground" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:baselineAligned="false">
+            <LinearLayout android:orientation="vertical" android:paddingTop="@dimen/auto_translate_setting_inter_padding" android:paddingBottom="@dimen/auto_translate_setting_inter_padding" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:paddingStart="?android:listPreferredItemPaddingStart" android:paddingEnd="?android:listPreferredItemPaddingEnd" android:paddingVertical="16.0dip">
+                <TextView android:textAppearance="?android:textAppearanceListItem" android:textColor="?android:textColorPrimary" android:id="@id/primary_language_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/live_caption_translate_to_title" android:singleLine="true" />
+                <TextView android:textAppearance="?android:textAppearanceListItemSecondary" android:textColor="?android:textColorSecondary" android:id="@id/primary_language_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" />
+            </LinearLayout>
+            <RelativeLayout android:layout_width="@dimen/default_touch_target" android:layout_height="@dimen/default_touch_target" android:layout_marginEnd="?android:listPreferredItemPaddingEnd">
+                <ProgressBar android:id="@id/primary_language_spinner" android:visibility="invisible" android:layout_width="@dimen/language_dialog_image_dimen" android:layout_height="@dimen/language_dialog_image_dimen" android:tint="?android:colorAccent" android:layout_centerInParent="true" android:contentDescription="@string/label_download" android:importantForAccessibility="no" style="?android:progressBarStyle" />
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+</merge>

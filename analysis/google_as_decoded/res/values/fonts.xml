@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="font" name="gm3_ref_typeface_brand_medium">@font/google_sans_medium_compat</item>
+    <item type="font" name="gm3_ref_typeface_brand_regular">@font/google_sans_compat</item>
+    <item type="font" name="gm3_ref_typeface_plain_bold">@font/google_sans_text_bold_compat</item>
+    <item type="font" name="gm3_ref_typeface_plain_medium">@font/google_sans_text_medium_compat</item>
+    <item type="font" name="gm3_ref_typeface_plain_regular">@font/google_sans_text_compat</item>
+    <item type="font" name="settingslib_config_headlineFontFamily">@font/google_sans</item>
+    <font name="APKTOOL_DUMMY_0" />
+    <font name="APKTOOL_DUMMY_6" />
+    <font name="APKTOOL_DUMMY_7" />
+    <font name="APKTOOL_DUMMY_8" />
+    <font name="APKTOOL_DUMMY_9" />
+    <font name="APKTOOL_DUMMY_a" />
+    <font name="APKTOOL_DUMMY_b" />
+    <font name="APKTOOL_DUMMY_d" />
+    <font name="APKTOOL_DUMMY_11" />
+    <font name="APKTOOL_DUMMY_12" />
+    <font name="APKTOOL_DUMMY_13" />
+    <font name="APKTOOL_DUMMY_14" />
+    <font name="APKTOOL_DUMMY_15" />
+    <font name="APKTOOL_DUMMY_16" />
+    <font name="APKTOOL_DUMMY_17" />
+    <font name="APKTOOL_DUMMY_18" />
+    <font name="APKTOOL_DUMMY_1c" />
+    <font name="APKTOOL_DUMMY_21" />
+    <font name="APKTOOL_DUMMY_22" />
+    <font name="APKTOOL_DUMMY_23" />
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <stroke android:width="@dimen/translate_outlined_button_stroke_width" android:color="?attr/colorPrimary"/>
+    <corners android:radius="@dimen/language_picker_beta_chip_corner_radius"/>
+    <padding android:left="@dimen/language_picker_beta_chip_horizontal_padding" android:top="0dp" android:right="@dimen/language_picker_beta_chip_horizontal_padding" android:bottom="0dp"/>
+</shape>

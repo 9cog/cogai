@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.PreferenceCategory android:title="@string/captions_settings_category_text">
+        <androidx.preference.Preference android:title="@string/captions_settings_language_chooser_title" android:key="@string/captions_settings_language_chooser_key" android:summary="@string/captions_settings_language_chooser_english_only_summary" />
+        <androidx.preference.SwitchPreference android:title="@string/suggest_detected_languages_title" android:key="@string/captions_settings_lang_id_switch_key" android:summary="@string/suggest_detected_languages_summary" android:defaultValue="true" />
+        <androidx.preference.Preference android:title="@string/captions_settings_caption_preferences_title" android:key="@string/captions_settings_caption_preferences_key" android:summary="@string/captions_settings_caption_preferences_summary" />
+        <com.android.settingslib.widget.TwoTargetSwitchPreference android:key="@string/captions_settings_ec_effects_switch_key" android:defaultValue="true" app:isPreferenceVisible="false" />
+        <androidx.preference.SwitchPreference android:title="@string/captions_settings_profanity_switch_title" android:key="@string/captions_settings_profanity_switch_key" android:summary="@string/captions_settings_profanity_switch_summary" android:defaultValue="false" />
+        <androidx.preference.SwitchPreference android:title="@string/captions_settings_sound_labels_switch_title" android:key="@string/captions_settings_sound_labels_switch_key" android:summary="@string/captions_settings_sound_labels_switch_summary" android:defaultValue="true" />
+        <androidx.preference.SwitchPreference android:title="@string/captions_settings_icon_in_volume_switch_title" android:key="@string/captions_settings_icon_in_volume_switch_key" android:defaultValue="false" />
+    </androidx.preference.PreferenceCategory>
+</androidx.preference.PreferenceScreen>

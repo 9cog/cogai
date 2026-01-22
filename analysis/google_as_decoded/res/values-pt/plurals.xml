@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="other">Legendas em %d idiomas</item>
+        <item quantity="one">Legendas em %d idioma</item>
+        <item quantity="many">Captions in %d languages</item>
+    </plurals>
+</resources>

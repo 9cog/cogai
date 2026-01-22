@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="one">%d টা অৱৰোধ কৰা এপ্</item>
+        <item quantity="other">%d টা অৱৰোধ কৰা এপ্</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="one">%d টা ভাষাত কেপশ্বন</item>
+        <item quantity="other">%d টা ভাষাত কেপশ্বন</item>
+    </plurals>
+</resources>

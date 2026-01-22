@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="other">כתוביות ב-%d שפות</item>
+        <item quantity="one">כתוביות ב-%d שפות</item>
+        <item quantity="two">כתוביות ב-%d שפות</item>
+    </plurals>
+</resources>

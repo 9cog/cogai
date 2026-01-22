@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="other">الشرح بـ %d لغة</item>
+        <item quantity="zero">الشرح بـ %d لغة</item>
+        <item quantity="one">الشرح بلغة واحدة (%d)</item>
+        <item quantity="two">الشرح بلغتين (%d)</item>
+        <item quantity="few">الشرح بـ %d لغات</item>
+        <item quantity="many">الشرح بـ %d لغة</item>
+    </plurals>
+</resources>

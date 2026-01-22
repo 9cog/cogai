@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="one">ပိတ်ထားသောအက်ပ် %d ခု</item>
+        <item quantity="other">ပိတ်ထားသောအက်ပ် %d ခု</item>
+    </plurals>
+    <plurals name="survey_star_rating">
+        <item quantity="one">ကြယ် %2$d ပွင့်အနက် %1$d ပွင့်</item>
+        <item quantity="other">ကြယ် %2$d ပွင့်အနက် %1$d ပွင့်</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="one">ဘာသာစကား %d မျိုးဖြင့် စာတန်းများ</item>
+        <item quantity="other">ဘာသာစကား %d မျိုးဖြင့် စာတန်းများ</item>
+    </plurals>
+</resources>

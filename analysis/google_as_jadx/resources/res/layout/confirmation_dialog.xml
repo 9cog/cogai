@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:theme="@style/Theme.Captions.CallConfirmationDialog" android:id="@+id/captions_call_confirmation_layout" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:keepScreenOn="true" android:importantForAccessibility="yes" android:paddingVertical="?attr/rootViewPaddingAtRest">
+    <LinearLayout android:orientation="vertical" android:id="@+id/confirmation_box" android:background="@drawable/confirmation_dialog_rounded_corners" android:padding="?attr/dialogPreferredPadding" android:focusable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="?attr/captionsBoxHorizontalMargin" android:contentDescription="@string/call_confirmation_dialog_name" android:elevation="?attr/captionsElevationAtRest">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dialog_message_body_margin_bottom">
+            <TextView android:textAppearance="?attr/textAppearanceHeadline5" android:textColor="?android:attr/textColorPrimary" android:id="@+id/confirmation_title" android:focusable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/use_lc_for_calls"/>
+            <TextView android:textAppearance="?attr/textAppearanceBody1" android:textColor="?android:attr/textColorPrimary" android:id="@+id/confirmation_text_view" android:focusable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/voice_announcement_description" android:layout_marginVertical="@dimen/dialog_message_margin_vertical"/>
+            <CheckBox android:textAppearance="?attr/textAppearanceBody2" android:id="@+id/dont_ask_again" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dont_ask_again" android:alpha="@dimen/checkbox_dont_ask_again_unchecked_alpha" android:layout_marginStart="@dimen/dialog_dont_ask_again_margin_start"/>
+        </LinearLayout>
+        <LinearLayout android:gravity="end" android:orientation="vertical" android:focusable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:keepScreenOn="true" android:importantForAccessibility="yes" android:breakStrategy="simple">
+            <include android:id="@+id/text_view_caption_call" layout="@layout/confirmation_action_item"/>
+            <include android:id="@+id/text_view_dont_caption_call" layout="@layout/confirmation_action_item"/>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

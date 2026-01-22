@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="other">%d applis bloquées</item>
+        <item quantity="one">%d appli bloquée</item>
+        <item quantity="many">"%d d'applis bloquées"</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="other">Sous-titres en %d langues</item>
+        <item quantity="one">Sous-titres en %d langue</item>
+        <item quantity="many">Sous-titres en %d langues</item>
+    </plurals>
+</resources>

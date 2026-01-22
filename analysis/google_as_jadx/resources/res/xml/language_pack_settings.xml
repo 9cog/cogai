@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:persistent="false" android:key="language_pack_settings_screen">
+    <PreferenceCategory android:persistent="false" android:title="@string/offline_speech_category_title" android:key="@string/offline_speech_category_key">
+        <Preference android:icon="@drawable/quantum_gm_ic_add_googblue_24" android:persistent="false" android:title="@string/add_language_title" android:key="@string/add_language_key" android:summary="@string/add_language_details"/>
+        <com.google.android.apps.miphone.aiai.speech.languagepacks.settings.ui.AutoUpdateDialogPreference android:icon="@drawable/quantum_gm_ic_sync_googblue_24" android:persistent="false" android:entries="@array/pref_download_policy_entries" android:title="@string/auto_update_title" android:key="@string/auto_update_key" android:entryValues="@array/pref_download_policy_entry_values_placeholder"/>
+    </PreferenceCategory>
+    <PreferenceCategory android:persistent="false" android:title="@string/downloaded_languages_category_title" android:key="@string/downloaded_languages_category"/>
+</PreferenceScreen>

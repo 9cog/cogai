@@ -1,0 +1,67 @@
+version: '3.8'
+
+services:
+  cogai-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: cogai:latest
+    container_name: cogai-api
+    ports:
+      - "8080:8080"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+      - GROQ_API_KEY=${GROQ_API_KEY}
+      - COGAI_LOG_LEVEL=INFO
+    volumes:
+      - cogai-models:/app/models
+      - cogai-cache:/app/cache
+      - ./config:/app/config:ro
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import httpx; httpx.get('http://localhost:8080/health').raise_for_status()"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    networks:
+      - cogai-network
+
+  # Optional: Ollama for local LLM inference
+  ollama:
+    image: ollama/ollama:latest
+    container_name: cogai-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama-models:/root/.ollama
+    restart: unless-stopped
+    networks:
+      - cogai-network
+    profiles:
+      - local-llm
+
+  # Optional: Redis for caching
+  redis:
+    image: redis:7-alpine
+    container_name: cogai-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+    restart: unless-stopped
+    networks:
+      - cogai-network
+    profiles:
+      - cache
+
+volumes:
+  cogai-models:
+  cogai-cache:
+  ollama-models:
+  redis-data:
+
+networks:
+  cogai-network:
+    driver: bridge

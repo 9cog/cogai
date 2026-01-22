@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:contentDescription="@string/language_property_dialog_title">
+    <ScrollView android:id="@+id/scroll_view" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="?android:attr/listPreferredItemPaddingStart" android:paddingEnd="?android:attr/listPreferredItemPaddingEnd">
+            <TextView android:textSize="@dimen/setup_wizard_dialog_v2_title" android:textColor="?android:attr/textColorPrimary" android:id="@+id/language_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/setup_wizard_dialog_v2_margin" android:layout_marginStart="@dimen/setup_wizard_dialog_v2_margin"/>
+            <LinearLayout android:orientation="horizontal" android:id="@+id/language_info" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/auto_translate_setting_inter_padding">
+                <RelativeLayout android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/auto_translate_setting_inter_padding">
+                    <ImageView android:id="@+id/language_info_icon" android:layout_width="@dimen/language_dialog_size_info_dimen" android:layout_height="@dimen/language_dialog_size_info_dimen" android:src="@drawable/quantum_gm_ic_info_gm_grey_24" android:tint="?android:attr/textColorTertiary" android:importantForAccessibility="no"/>
+                    <ProgressBar android:id="@+id/language_info_spinner" android:visibility="gone" android:layout_width="@dimen/language_dialog_size_info_dimen" android:layout_height="@dimen/language_dialog_size_info_dimen" android:importantForAccessibility="no" style="?android:attr/progressBarStyle"/>
+                </RelativeLayout>
+                <TextView android:textAppearance="?android:attr/textAppearanceSmall" android:textColor="?android:attr/textColorSecondary" android:id="@+id/language_info_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/language_property_size_requirement" android:singleLine="true"/>
+            </LinearLayout>
+            <TextView android:textSize="@dimen/language_dialog_info_text_size" android:textColor="?android:attr/textColorPrimary" android:id="@+id/dismiss_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/language_dialog_title_padding" android:text="@string/language_property_dialog_info" android:layout_marginStart="@dimen/setup_wizard_dialog_v2_margin"/>
+            <include android:id="@+id/language_features" layout="@xml/language_setup_wizard_property_dialog_features"/>
+            <include android:id="@+id/language_error_property" layout="@xml/language_property_dialog_error_panel"/>
+            <include android:id="@+id/translation_preferences" layout="@xml/translation_preferences_section"/>
+            <TextView android:textAppearance="?android:attr/textAppearanceSmall" android:textColor="?android:attr/textColorSecondary" android:gravity="center" android:layout_gravity="center" android:id="@+id/language_consent_info" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/language_dialog_item_padding" android:text="@string/download_language_consent_on_wifi" android:paddingStart="@dimen/language_dialog_item_padding" android:paddingEnd="@dimen/language_dialog_item_padding"/>
+        </LinearLayout>
+    </ScrollView>
+    <include android:id="@+id/property_button_panel" layout="@xml/language_property_dialog_button_panel"/>
+</LinearLayout>

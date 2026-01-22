@@ -1,0 +1,72 @@
+!!brut.androlib.meta.MetaInfo
+apkFileName: com.google.android.as_v10848983.apk
+compressionType: false
+doNotCompress:
+- classes.dex
+- resources.arsc
+- META-INF/services/com.google.protobuf.GeneratedExtensionRegistryLoader
+- META-INF/services/kotlinx.coroutines.CoroutineExceptionHandler
+- META-INF/services/kotlinx.coroutines.internal.MainDispatcherFactory
+- assets/100235596041885730075-5d25cb6d2577.p12
+- assets/AltFormats_505
+- assets/AltFormats_55
+- assets/AltFormats_676
+- assets/AltFormats_95
+- mp4
+- assets/empty_asset_generated_by_bazel~
+- assets/fssd_25_8bit_gray_4orient_v3.tflite
+- assets/gazexnet_v1_1.tflite
+- assets/gpap-flights-0d5cb188abd7.p12
+- ogg
+- assets/line_model.tflite
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm
+- assets/phenotype/com_google_android_gms_learning_package_metadata.binarypb
+- assets/phenotype/com_google_android_libraries_surveys_package_metadata.binarypb
+- assets/photo-ocr/assist_recognizer_0.2.bincfg
+- assets/photo-ocr/rpn_text_detector_mobile_space_to_depth_quantized_v2.tflite
+- assets/photo-ocr/rpn_text_detector_mobile_space_to_depth_quantized_v2_nnapi.tflite
+- assets/photo-ocr/tflite_langid.tflite
+- assets/refraction/refraction_model.tflite
+- lib/arm64-v8a/libaiai_native.so
+- lib/arm64-v8a/libbarhopper_v2.so
+- lib/arm64-v8a/libclient_android_jni.so
+- lib/arm64-v8a/libcpuutils.so
+- lib/arm64-v8a/libdps_soda_jni.so
+- lib/arm64-v8a/libim2intent_jni.so
+- lib/arm64-v8a/libimage_processing_util_jni.so
+- lib/arm64-v8a/libmappedcountercacheversionjni.so
+- lib/arm64-v8a/libparticle-extractor_jni.so
+- lib/arm64-v8a/libsurface_util_jni.so
+- lib/arm64-v8a/libtensorflowlite_jni_stable.so
+- lib/arm64-v8a/libtextclassifier3_jni_aiai.so
+- png
+- res/Aw.binarypb
+- wav
+- res/S6
+- res/YA.pb
+- res/yX.binarypb
+- res/zA
+isFrameworkApk: false
+packageInfo:
+  forcedPackageId: '127'
+  renameManifestPackage: null
+sdkInfo:
+  minSdkVersion: '34'
+  targetSdkVersion: '34'
+sharedLibrary: false
+sparseResources: false
+unknownFiles:
+  stamp-cert-sha256: '8'
+  com/google/api/client/googleapis/google-api-client.properties: '0'
+  com/google/api/client/googleapis/google.p12: '0'
+  okhttp3/internal/publicsuffix/publicsuffixes.gz: '0'
+  org/codehaus/jackson/impl/VERSION.txt: '0'
+usesFramework:
+  ids:
+  - 1
+  tag: null
+version: 2.5.0-dirty
+versionInfo:
+  versionCode: '10848983'
+  versionName: U.41.playstore.oemfull.713608998

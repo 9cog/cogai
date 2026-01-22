@@ -1,0 +1,10 @@
+package androidx.camera.camera2.internal.compat;
+
+import android.hardware.camera2.CameraCaptureSession;
+import android.view.Surface;
+/* loaded from: classes.dex */
+public class c {
+    public static void a(CameraCaptureSession.StateCallback stateCallback, CameraCaptureSession cameraCaptureSession, Surface surface) {
+        stateCallback.onSurfacePrepared(cameraCaptureSession, surface);
+    }
+}

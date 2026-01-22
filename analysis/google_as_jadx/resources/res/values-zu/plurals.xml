@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="one">Izinhlelo zokusebenza ezingu-%d ezivinjiwe</item>
+        <item quantity="other">Izinhlelo zokusebenza ezingu-%d ezivinjiwe</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="one">Amagama-ncazo ngezilimi ezingu-%d</item>
+        <item quantity="other">Amagama-ncazo ngezilimi ezingu-%d</item>
+    </plurals>
+</resources>

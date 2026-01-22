@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="other">%d blokovaných aplikací</item>
+        <item quantity="one">%d blokovaná aplikace</item>
+        <item quantity="few">%d blokované aplikace</item>
+        <item quantity="many">%d blokované aplikace</item>
+    </plurals>
+    <plurals name="survey_star_rating">
+        <item quantity="other">%1$d hvězdiček z %2$d</item>
+        <item quantity="one">%1$d hvězdička z %2$d</item>
+        <item quantity="few">%1$d hvězdičky z %2$d</item>
+        <item quantity="many">%1$d hvězdičky z %2$d</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="other">Titulky v %d jazycích</item>
+        <item quantity="one">Titulky v %d jazyce</item>
+        <item quantity="few">Titulky ve %d jazycích</item>
+        <item quantity="many">Titulky v %d jazyka</item>
+    </plurals>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:id="@id/captions_settings_scroll_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:importantForAccessibility="no"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/main_content" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <fragment android:id="@id/fragment_auto_translate_toggle_preference" android:layout_width="fill_parent" android:layout_height="wrap_content" class="com.google.android.apps.miphone.aiai.translate.settings.settingsui.captions.LiveCaptionLanguagePortalFragment" />
+        <android.support.v7.widget.RecyclerView android:id="@android:id/list" android:paddingTop="@dimen/live_caption_item_top_padding" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <include android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@xml/caption_primary_language" />
+        <FrameLayout android:id="@id/suggest_detected_preference_container" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,1923 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="abc_action_bar_content_inset_material">16.0dip</dimen>
+    <dimen name="abc_action_bar_content_inset_with_nav">72.0dip</dimen>
+    <dimen name="abc_action_bar_default_height_material">56.0dip</dimen>
+    <dimen name="abc_action_bar_default_padding_end_material">0.0dip</dimen>
+    <dimen name="abc_action_bar_default_padding_start_material">0.0dip</dimen>
+    <dimen name="abc_action_bar_elevation_material">4.0dip</dimen>
+    <dimen name="abc_action_bar_subtitle_top_margin_material">-3.0dip</dimen>
+    <dimen name="abc_alert_dialog_button_bar_height">48.0dip</dimen>
+    <dimen name="abc_alert_dialog_button_dimen">48.0dip</dimen>
+    <item type="dimen" name="abc_button_inset_horizontal_material">@dimen/abc_control_inset_material</item>
+    <dimen name="abc_button_inset_vertical_material">6.0dip</dimen>
+    <dimen name="abc_button_padding_horizontal_material">8.0dip</dimen>
+    <item type="dimen" name="abc_button_padding_vertical_material">@dimen/abc_control_padding_material</item>
+    <dimen name="abc_cascading_menus_min_smallest_width">720.0dip</dimen>
+    <dimen name="abc_config_prefDialogWidth">320.0dip</dimen>
+    <dimen name="abc_control_corner_material">2.0dip</dimen>
+    <dimen name="abc_control_inset_material">4.0dip</dimen>
+    <dimen name="abc_control_padding_material">4.0dip</dimen>
+    <dimen name="abc_dialog_corner_radius_material">2.0dip</dimen>
+    <dimen name="abc_dialog_list_padding_bottom_no_buttons">8.0dip</dimen>
+    <dimen name="abc_dialog_list_padding_top_no_title">8.0dip</dimen>
+    <item type="dimen" name="abc_dialog_min_width_major">65.0%</item>
+    <item type="dimen" name="abc_dialog_min_width_minor">95.00001%</item>
+    <dimen name="abc_dialog_padding_material">24.0dip</dimen>
+    <dimen name="abc_dialog_padding_top_material">18.0dip</dimen>
+    <dimen name="abc_dialog_title_divider_material">8.0dip</dimen>
+    <dimen name="abc_dropdownitem_icon_width">32.0dip</dimen>
+    <dimen name="abc_dropdownitem_text_padding_left">8.0dip</dimen>
+    <dimen name="abc_dropdownitem_text_padding_right">8.0dip</dimen>
+    <dimen name="abc_edit_text_inset_bottom_material">7.0dip</dimen>
+    <dimen name="abc_edit_text_inset_horizontal_material">4.0dip</dimen>
+    <dimen name="abc_edit_text_inset_top_material">10.0dip</dimen>
+    <dimen name="abc_floating_window_z">16.0dip</dimen>
+    <dimen name="abc_list_item_height_large_material">80.0dip</dimen>
+    <dimen name="abc_list_item_height_material">64.0dip</dimen>
+    <dimen name="abc_list_item_height_small_material">48.0dip</dimen>
+    <item type="dimen" name="abc_list_item_padding_horizontal_material">@dimen/abc_action_bar_content_inset_material</item>
+    <dimen name="abc_panel_menu_list_width">296.0dip</dimen>
+    <dimen name="abc_progress_bar_height_material">4.0dip</dimen>
+    <dimen name="abc_select_dialog_padding_start_material">20.0dip</dimen>
+    <dimen name="abc_star_big">48.0dip</dimen>
+    <dimen name="abc_star_medium">36.0dip</dimen>
+    <dimen name="abc_star_small">16.0dip</dimen>
+    <dimen name="abc_switch_padding">0.0px</dimen>
+    <dimen name="abc_text_size_menu_header_material">14.0sp</dimen>
+    <dimen name="appcompat_dialog_background_inset">16.0dip</dimen>
+    <dimen name="auto_translate_item_top_padding">32.0dip</dimen>
+    <dimen name="auto_translate_setting_drawable_text_padding">24.0dip</dimen>
+    <dimen name="auto_translate_setting_inter_padding">8.0dip</dimen>
+    <dimen name="auto_translate_setting_padding">16.0dip</dimen>
+    <dimen name="autofill_attribution_dialog_background_inset_bottom_delta">10.0dip</dimen>
+    <dimen name="autofill_attribution_dialog_background_inset_end">6.0dip</dimen>
+    <dimen name="autofill_attribution_dialog_background_inset_start">6.0dip</dimen>
+    <dimen name="autofill_attribution_dialog_corner_radius">8.0dip</dimen>
+    <dimen name="autofill_attribution_dialog_elevation">3.0dip</dimen>
+    <dimen name="beta_chip_corner_radius">12.0dip</dimen>
+    <dimen name="beta_chip_padding">10.0dip</dimen>
+    <dimen name="box_icon_radius">36.0dip</dimen>
+    <dimen name="browser_actions_context_menu_max_width">500.0dip</dimen>
+    <dimen name="browser_actions_context_menu_min_padding">20.0dip</dimen>
+    <dimen name="call_item_padding_vertical">0.0dip</dimen>
+    <dimen name="call_top_bar_height">48.0dip</dimen>
+    <dimen name="call_top_bar_icon_padding_start">18.0dip</dimen>
+    <dimen name="call_top_bar_margin_end">14.0dip</dimen>
+    <item type="dimen" name="call_top_bar_text_letter_spacing">0.01</item>
+    <item type="dimen" name="call_transparent_elements_alpha">0.25</item>
+    <dimen name="call_typing_box_height">48.0dip</dimen>
+    <dimen name="captions_box_translate_chip_radius">28.0dip</dimen>
+    <dimen name="captions_change_display_button_height">44.0dip</dimen>
+    <dimen name="captions_change_display_button_margin">6.0dip</dimen>
+    <dimen name="captions_change_display_button_width">44.0dip</dimen>
+    <dimen name="captions_dismiss_gradient_height">136.0dip</dimen>
+    <dimen name="captions_dismiss_text_bottom_margin">24.0dip</dimen>
+    <dimen name="captions_onboarding_card_padding">24.0dip</dimen>
+    <dimen name="captions_scroll_bar_size">0.0dip</dimen>
+    <dimen name="captions_status_bar_height">25.0dip</dimen>
+    <dimen name="captions_text_size">16.0sp</dimen>
+    <dimen name="card_container_top_padding">2.0dip</dimen>
+    <dimen name="cardview_default_elevation">2.0dip</dimen>
+    <dimen name="cardview_default_radius">2.0dip</dimen>
+    <item type="dimen" name="checkbox_dont_ask_again_checked_alpha">1.0</item>
+    <item type="dimen" name="checkbox_dont_ask_again_unchecked_alpha">0.5</item>
+    <dimen name="chip_background_radius">28.0dip</dimen>
+    <dimen name="chip_elevation">1.0dip</dimen>
+    <dimen name="chip_item_margin_end">12.0dip</dimen>
+    <dimen name="chip_item_margin_start">20.0dip</dimen>
+    <dimen name="chip_margin_top">51.0dip</dimen>
+    <dimen name="chip_text_vertical_margin">16.0dip</dimen>
+    <dimen name="default_touch_target">56.0dip</dimen>
+    <dimen name="default_touch_target_wide">72.0dip</dimen>
+    <dimen name="design_appbar_elevation">4.0dip</dimen>
+    <dimen name="design_bottom_navigation_elevation">8.0dip</dimen>
+    <dimen name="design_bottom_navigation_height">56.0dip</dimen>
+    <dimen name="design_bottom_navigation_icon_size">24.0dip</dimen>
+    <dimen name="design_bottom_navigation_margin">8.0dip</dimen>
+    <dimen name="design_bottom_sheet_elevation">8.0dip</dimen>
+    <dimen name="design_bottom_sheet_modal_elevation">16.0dip</dimen>
+    <dimen name="design_bottom_sheet_peek_height_min">64.0dip</dimen>
+    <dimen name="design_fab_border_width">0.5dip</dimen>
+    <dimen name="design_fab_elevation">6.0dip</dimen>
+    <dimen name="design_fab_image_size">24.0dip</dimen>
+    <dimen name="design_fab_size_mini">40.0dip</dimen>
+    <dimen name="design_fab_size_normal">56.0dip</dimen>
+    <dimen name="design_fab_translation_z_hovered_focused">6.0dip</dimen>
+    <dimen name="design_fab_translation_z_pressed">6.0dip</dimen>
+    <dimen name="design_navigation_elevation">16.0dip</dimen>
+    <dimen name="design_navigation_icon_padding">32.0dip</dimen>
+    <dimen name="design_navigation_icon_size">24.0dip</dimen>
+    <dimen name="design_navigation_item_horizontal_padding">16.0dip</dimen>
+    <dimen name="design_navigation_item_icon_padding">32.0dip</dimen>
+    <dimen name="design_navigation_max_width">280.0dip</dimen>
+    <dimen name="design_snackbar_action_inline_max_width">128.0dip</dimen>
+    <item type="dimen" name="design_snackbar_action_text_color_alpha">1.0</item>
+    <dimen name="design_snackbar_background_corner_radius">0.0dip</dimen>
+    <dimen name="design_snackbar_elevation">6.0dip</dimen>
+    <dimen name="design_snackbar_extra_spacing_horizontal">0.0dip</dimen>
+    <dimen name="design_snackbar_max_width">-1.0px</dimen>
+    <dimen name="design_snackbar_min_width">-1.0px</dimen>
+    <dimen name="design_snackbar_padding_horizontal">12.0dip</dimen>
+    <dimen name="design_snackbar_padding_vertical">14.0dip</dimen>
+    <dimen name="design_snackbar_padding_vertical_2lines">16.0dip</dimen>
+    <dimen name="design_snackbar_text_size">14.0sp</dimen>
+    <dimen name="design_tab_max_width">264.0dip</dimen>
+    <dimen name="design_tab_text_size">14.0sp</dimen>
+    <dimen name="dialog_button_padding_horizontal">8.0dip</dimen>
+    <dimen name="dialog_button_padding_vertical">10.0dip</dimen>
+    <dimen name="dialog_button_text_size">14.0sp</dimen>
+    <dimen name="dialog_dont_ask_again_margin_start">3.0dip</dimen>
+    <dimen name="dialog_message_body_margin_bottom">20.0dip</dimen>
+    <dimen name="dialog_message_margin_vertical">12.0dip</dimen>
+    <dimen name="dialog_radio_button_height">56.0dip</dimen>
+    <dimen name="dialog_radio_button_padding">16.0dip</dimen>
+    <dimen name="dialog_radio_group_margin_top">24.0dip</dimen>
+    <dimen name="download_chip_title_horizontal_margin">14.0dip</dimen>
+    <dimen name="download_detected_language_prompt_after_dismissal_box_height">188.0dip</dimen>
+    <dimen name="download_detected_language_prompt_box_height">236.0dip</dimen>
+    <dimen name="download_detected_language_prompt_description_height">48.0dip</dimen>
+    <dimen name="download_detected_language_prompt_line_height">24.0dip</dimen>
+    <dimen name="download_progress_bar_dimen">24.0dip</dimen>
+    <dimen name="download_progress_bar_track_width">2.0dip</dimen>
+    <dimen name="expanded_title_margin_bottom">32.0dip</dimen>
+    <dimen name="expanded_title_margin_end">24.0dip</dimen>
+    <dimen name="expanded_title_margin_start">24.0dip</dimen>
+    <dimen name="fastscroll_default_thickness">8.0dip</dimen>
+    <dimen name="fastscroll_margin">0.0dip</dimen>
+    <dimen name="fastscroll_minimum_range">50.0dip</dimen>
+    <dimen name="gm3_appbar_size_compact">64.0dip</dimen>
+    <dimen name="gm3_appbar_size_large">152.0dip</dimen>
+    <dimen name="gm3_appbar_size_medium">112.0dip</dimen>
+    <item type="dimen" name="gm3_comp_extended_fab_branded_container_elevation">@dimen/gm3_sys_elevation_level3</item>
+    <dimen name="gm3_comp_extended_fab_branded_container_height">56.0dip</dimen>
+    <dimen name="gm3_comp_extended_fab_branded_icon_size">36.0dip</dimen>
+    <dimen name="gm3_comp_extended_fab_large_container_height">96.0dip</dimen>
+    <dimen name="gm3_comp_extended_fab_large_icon_label_space">16.0dip</dimen>
+    <dimen name="gm3_comp_extended_fab_large_icon_size">36.0dip</dimen>
+    <dimen name="gm3_comp_extended_fab_large_leading_space">28.0dip</dimen>
+    <dimen name="gm3_comp_extended_fab_large_trailing_space">28.0dip</dimen>
+    <dimen name="gm3_comp_extended_fab_medium_container_height">80.0dip</dimen>
+    <dimen name="gm3_comp_extended_fab_medium_icon_label_space">12.0dip</dimen>
+    <dimen name="gm3_comp_extended_fab_medium_icon_size">28.0dip</dimen>
+    <dimen name="gm3_comp_extended_fab_medium_leading_space">26.0dip</dimen>
+    <dimen name="gm3_comp_extended_fab_medium_trailing_space">26.0dip</dimen>
+    <dimen name="gm3_comp_extended_fab_small_container_height">56.0dip</dimen>
+    <dimen name="gm3_comp_extended_fab_small_icon_label_space">8.0dip</dimen>
+    <dimen name="gm3_comp_extended_fab_small_leading_space">16.0dip</dimen>
+    <dimen name="gm3_comp_extended_fab_small_trailing_space">16.0dip</dimen>
+    <item type="dimen" name="gm3_comp_fab_branded_container_elevation">@dimen/gm3_sys_elevation_level3</item>
+    <dimen name="gm3_comp_fab_branded_container_height">56.0dip</dimen>
+    <item type="dimen" name="gm3_comp_fab_branded_hover_container_elevation">@dimen/gm3_sys_elevation_level4</item>
+    <dimen name="gm3_comp_fab_branded_icon_size">36.0dip</dimen>
+    <dimen name="gm3_comp_fab_branded_large_container_height">96.0dip</dimen>
+    <dimen name="gm3_comp_fab_branded_large_icon_size">48.0dip</dimen>
+    <item type="dimen" name="gm3_comp_fab_branded_pressed_container_elevation">@dimen/gm3_sys_elevation_level3</item>
+    <dimen name="gm3_comp_fab_medium_container_height">80.0dip</dimen>
+    <dimen name="gm3_comp_fab_medium_icon_size">28.0dip</dimen>
+    <dimen name="gm3_datepicker_fullscreen_elevation">1.0dip</dimen>
+    <dimen name="gm3_dialog_corner_size">8.0dip</dimen>
+    <dimen name="gm3_drawer_elevation">3.0dip</dimen>
+    <dimen name="gm3_extended_fab_branded_bottom_padding">6.0dip</dimen>
+    <dimen name="gm3_extended_fab_branded_icon_padding">8.0dip</dimen>
+    <dimen name="gm3_extended_fab_branded_start_padding">8.0dip</dimen>
+    <dimen name="gm3_extended_fab_branded_top_padding">6.0dip</dimen>
+    <dimen name="gm3_floating_speed_dial_padding_bottom">12.0dip</dimen>
+    <dimen name="gm3_min_touch_target_size">0.0dip</dimen>
+    <dimen name="gm3_opensearchbar_elevation">6.0dip</dimen>
+    <dimen name="gm3_opensearchbar_height">48.0dip</dimen>
+    <dimen name="gm3_opensearchbar_padding_start">4.0dip</dimen>
+    <dimen name="gm3_opensearchbar_text_size">16.0sp</dimen>
+    <dimen name="gm3_opensearchview_elevation">6.0dip</dimen>
+    <dimen name="gm3_sys_elevation_level3">6.0dip</dimen>
+    <dimen name="gm3_sys_elevation_level4">8.0dip</dimen>
+    <item type="dimen" name="gm3_sys_motion_easing_emphasized_accelerate_control_x1">0.3</item>
+    <item type="dimen" name="gm3_sys_motion_easing_emphasized_accelerate_control_x2">0.8</item>
+    <item type="dimen" name="gm3_sys_motion_easing_emphasized_accelerate_control_y1">0.0</item>
+    <item type="dimen" name="gm3_sys_motion_easing_emphasized_accelerate_control_y2">0.2</item>
+    <item type="dimen" name="gm3_sys_motion_easing_emphasized_decelerate_control_x1">0.1</item>
+    <item type="dimen" name="gm3_sys_motion_easing_emphasized_decelerate_control_x2">0.1</item>
+    <item type="dimen" name="gm3_sys_motion_easing_emphasized_decelerate_control_y1">0.7</item>
+    <item type="dimen" name="gm3_sys_motion_easing_emphasized_decelerate_control_y2">1.0</item>
+    <item type="dimen" name="gm3_sys_motion_easing_linear_control_x1">0.0</item>
+    <item type="dimen" name="gm3_sys_motion_easing_linear_control_x2">1.0</item>
+    <item type="dimen" name="gm3_sys_motion_easing_linear_control_y1">0.0</item>
+    <item type="dimen" name="gm3_sys_motion_easing_linear_control_y2">1.0</item>
+    <item type="dimen" name="gm3_sys_motion_easing_standard_accelerate_control_x1">0.3</item>
+    <item type="dimen" name="gm3_sys_motion_easing_standard_accelerate_control_x2">1.0</item>
+    <item type="dimen" name="gm3_sys_motion_easing_standard_accelerate_control_y1">0.0</item>
+    <item type="dimen" name="gm3_sys_motion_easing_standard_accelerate_control_y2">1.0</item>
+    <item type="dimen" name="gm3_sys_motion_easing_standard_control_x1">0.2</item>
+    <item type="dimen" name="gm3_sys_motion_easing_standard_control_x2">0.0</item>
+    <item type="dimen" name="gm3_sys_motion_easing_standard_control_y1">0.0</item>
+    <item type="dimen" name="gm3_sys_motion_easing_standard_control_y2">1.0</item>
+    <item type="dimen" name="gm3_sys_motion_easing_standard_decelerate_control_x1">0.0</item>
+    <item type="dimen" name="gm3_sys_motion_easing_standard_decelerate_control_x2">0.0</item>
+    <item type="dimen" name="gm3_sys_motion_easing_standard_decelerate_control_y1">0.0</item>
+    <item type="dimen" name="gm3_sys_motion_easing_standard_decelerate_control_y2">1.0</item>
+    <dimen name="gm3_sys_shape_corner_value_extra_extra_large">48.0dip</dimen>
+    <dimen name="gm3_sys_shape_corner_value_extra_large">28.0dip</dimen>
+    <dimen name="gm3_sys_shape_corner_value_extra_large_increased">32.0dip</dimen>
+    <dimen name="gm3_sys_shape_corner_value_extra_small">4.0dip</dimen>
+    <dimen name="gm3_sys_shape_corner_value_large">16.0dip</dimen>
+    <dimen name="gm3_sys_shape_corner_value_large_increased">20.0dip</dimen>
+    <dimen name="gm3_sys_shape_corner_value_medium">12.0dip</dimen>
+    <dimen name="gm3_sys_shape_corner_value_small">8.0dip</dimen>
+    <dimen name="gm3_time_picker_min_touch_target_size">48.0dip</dimen>
+    <dimen name="gm3_window_elevation">6.0dip</dimen>
+    <dimen name="gm_sys_elevation_level2">3.0dip</dimen>
+    <item type="dimen" name="gm_sys_typescale_body1_letter_spacing">0.00625</item>
+    <dimen name="gm_sys_typescale_body1_text_size">16.0sp</dimen>
+    <item type="dimen" name="gm_sys_typescale_body2_letter_spacing">0.01428571</item>
+    <dimen name="gm_sys_typescale_body2_text_size">14.0sp</dimen>
+    <item type="dimen" name="gm_sys_typescale_button_letter_spacing">0.01785714</item>
+    <dimen name="gm_sys_typescale_button_text_size">14.0sp</dimen>
+    <item type="dimen" name="gm_sys_typescale_caption_letter_spacing">0.025</item>
+    <dimen name="gm_sys_typescale_caption_text_size">12.0sp</dimen>
+    <item type="dimen" name="gm_sys_typescale_display1_letter_spacing">0.0</item>
+    <dimen name="gm_sys_typescale_display1_text_size">64.0sp</dimen>
+    <item type="dimen" name="gm_sys_typescale_display2_letter_spacing">0.0</item>
+    <dimen name="gm_sys_typescale_display2_text_size">56.0sp</dimen>
+    <item type="dimen" name="gm_sys_typescale_display3_letter_spacing">0.0</item>
+    <dimen name="gm_sys_typescale_display3_text_size">44.0sp</dimen>
+    <item type="dimen" name="gm_sys_typescale_headline1_letter_spacing">0.0</item>
+    <dimen name="gm_sys_typescale_headline1_text_size">36.0sp</dimen>
+    <item type="dimen" name="gm_sys_typescale_headline2_letter_spacing">0.0</item>
+    <dimen name="gm_sys_typescale_headline2_text_size">32.0sp</dimen>
+    <item type="dimen" name="gm_sys_typescale_headline3_letter_spacing">0.0</item>
+    <dimen name="gm_sys_typescale_headline3_text_size">28.0sp</dimen>
+    <item type="dimen" name="gm_sys_typescale_headline4_letter_spacing">0.0</item>
+    <dimen name="gm_sys_typescale_headline4_text_size">24.0sp</dimen>
+    <item type="dimen" name="gm_sys_typescale_headline5_letter_spacing">0.0</item>
+    <dimen name="gm_sys_typescale_headline5_text_size">22.0sp</dimen>
+    <item type="dimen" name="gm_sys_typescale_headline6_letter_spacing">0.0</item>
+    <dimen name="gm_sys_typescale_headline6_text_size">18.0sp</dimen>
+    <item type="dimen" name="gm_sys_typescale_overline_letter_spacing">0.07272727</item>
+    <dimen name="gm_sys_typescale_overline_text_size">11.0sp</dimen>
+    <item type="dimen" name="gm_sys_typescale_subhead1_letter_spacing">0.00625</item>
+    <dimen name="gm_sys_typescale_subhead1_text_size">16.0sp</dimen>
+    <item type="dimen" name="gm_sys_typescale_subhead2_letter_spacing">0.01785714</item>
+    <dimen name="gm_sys_typescale_subhead2_text_size">14.0sp</dimen>
+    <item type="dimen" name="gm_sys_typescale_subtitle1_letter_spacing">0.0125</item>
+    <dimen name="gm_sys_typescale_subtitle1_text_size">16.0sp</dimen>
+    <item type="dimen" name="gm_sys_typescale_subtitle2_letter_spacing">0.01785714</item>
+    <dimen name="gm_sys_typescale_subtitle2_text_size">14.0sp</dimen>
+    <dimen name="google_appbar_size_large">152.0dip</dimen>
+    <dimen name="google_appbar_size_medium">96.0dip</dimen>
+    <dimen name="google_bottom_sheet_elevation">3.0dip</dimen>
+    <dimen name="google_bottom_sheet_modal_elevation">6.0dip</dimen>
+    <dimen name="google_bottomappbar_fab_cradle_margin">6.0dip</dimen>
+    <dimen name="google_bottomappbar_fab_cradle_rounded_corner_radius">4.0dip</dimen>
+    <dimen name="google_bottomappbar_fab_cradle_vertical_offset">12.0dip</dimen>
+    <dimen name="google_bottomnavigation_elevation">3.0dip</dimen>
+    <dimen name="google_btn_dialog_btn_spacing">8.0dip</dimen>
+    <dimen name="google_btn_disabled_elevation">0.0dip</dimen>
+    <dimen name="google_btn_disabled_translation_z">0.0dip</dimen>
+    <dimen name="google_btn_elevation">0.0dip</dimen>
+    <item type="dimen" name="google_btn_letter_spacing">0.025</item>
+    <dimen name="google_btn_padding_left">24.0dip</dimen>
+    <dimen name="google_btn_padding_right">24.0dip</dimen>
+    <dimen name="google_btn_translation_z_base">0.0dip</dimen>
+    <dimen name="google_btn_translation_z_hovered_focused">1.0dip</dimen>
+    <dimen name="google_btn_translation_z_pressed">3.0dip</dimen>
+    <dimen name="google_card_corner_radius">8.0dip</dimen>
+    <dimen name="google_card_dragged_z">8.0dip</dimen>
+    <dimen name="google_card_elevated_dragged_pressed_z">2.0dip</dimen>
+    <dimen name="google_card_elevation">0.0dip</dimen>
+    <dimen name="google_card_stroke_width">1.0dip</dimen>
+    <dimen name="google_chip_input_text_size">14.0sp</dimen>
+    <dimen name="google_chip_pressed_translation_z">1.0dip</dimen>
+    <dimen name="google_chip_suggestive_text_size">14.0sp</dimen>
+    <dimen name="google_dialog_corner_radius">8.0dip</dimen>
+    <dimen name="google_extended_fab_bottom_padding">8.0dip</dimen>
+    <dimen name="google_extended_fab_bottom_padding_branded">6.0dip</dimen>
+    <dimen name="google_extended_fab_end_padding">24.0dip</dimen>
+    <dimen name="google_extended_fab_icon_size_branded">36.0dip</dimen>
+    <dimen name="google_extended_fab_icon_text_spacing">16.0dip</dimen>
+    <dimen name="google_extended_fab_icon_text_spacing_branded">12.0dip</dimen>
+    <dimen name="google_extended_fab_start_padding">16.0dip</dimen>
+    <dimen name="google_extended_fab_start_padding_branded">12.0dip</dimen>
+    <dimen name="google_extended_fab_top_padding">8.0dip</dimen>
+    <dimen name="google_extended_fab_top_padding_branded">6.0dip</dimen>
+    <dimen name="google_fab_branded_image_size">36.0dip</dimen>
+    <dimen name="google_fab_elevation">6.0dip</dimen>
+    <dimen name="google_fab_secondary_elevation">1.0dip</dimen>
+    <dimen name="google_fab_secondary_translation_z_hovered_focused">2.0dip</dimen>
+    <dimen name="google_fab_secondary_translation_z_pressed">5.0dip</dimen>
+    <dimen name="google_fab_translation_z_hovered_focused">2.0dip</dimen>
+    <dimen name="google_fab_translation_z_pressed">6.0dip</dimen>
+    <item type="dimen" name="google_high_ripple_default_alpha">0.2</item>
+    <item type="dimen" name="google_high_ripple_focused_alpha">0.4</item>
+    <item type="dimen" name="google_high_ripple_hovered_alpha">0.8</item>
+    <item type="dimen" name="google_high_ripple_pressed_alpha">0.2</item>
+    <dimen name="google_linearprogressindicator_track_thickness_large">4.0dip</dimen>
+    <item type="dimen" name="google_low_ripple_default_alpha">0.1</item>
+    <item type="dimen" name="google_low_ripple_focused_alpha">0.2</item>
+    <item type="dimen" name="google_low_ripple_hovered_alpha">0.2</item>
+    <item type="dimen" name="google_low_ripple_pressed_alpha">0.1</item>
+    <dimen name="google_marterial_alertdialog_buttons_bottom_margin">30.0dip</dimen>
+    <dimen name="google_marterial_alertdialog_buttons_end_margin">16.0dip</dimen>
+    <dimen name="google_marterial_alertdialog_buttons_padding_vertical">16.0dip</dimen>
+    <dimen name="google_marterial_alertdialog_buttons_right_margin">16.0dip</dimen>
+    <dimen name="google_marterial_alertdialog_buttons_top_margin">26.0dip</dimen>
+    <dimen name="google_marterial_button_text_size">14.0sp</dimen>
+    <dimen name="google_marterial_dialog_title_size">24.0sp</dimen>
+    <dimen name="google_marterial_dialog_title_top_padding">24.0dip</dimen>
+    <dimen name="google_marterial_margin_between_buttons">8.0dip</dimen>
+    <dimen name="google_material_corner_radius">28.0dip</dimen>
+    <dimen name="google_menu_elevation">6.0dip</dimen>
+    <dimen name="google_min_touch_target_size">48.0dip</dimen>
+    <dimen name="google_navigation_item_horizontal_padding">24.0dip</dimen>
+    <dimen name="google_navigation_item_icon_padding">16.0dip</dimen>
+    <dimen name="google_navigation_item_icon_size">20.0dip</dimen>
+    <dimen name="google_navigation_item_shape_corner_size_left">0.0dip</dimen>
+    <dimen name="google_navigation_item_shape_corner_size_right">24.0dip</dimen>
+    <dimen name="google_navigation_item_shape_margin_end">8.0dip</dimen>
+    <dimen name="google_navigation_item_shape_margin_start">0.0dip</dimen>
+    <dimen name="google_navigation_item_shape_vertical_margin">0.0dip</dimen>
+    <dimen name="google_navigation_rail_elevation">3.0dip</dimen>
+    <dimen name="google_opensearchbar_elevation">3.0dip</dimen>
+    <dimen name="google_opensearchbar_height">48.0dip</dimen>
+    <dimen name="google_opensearchbar_padding_start">4.0dip</dimen>
+    <dimen name="google_opensearchbar_radius">8.0dip</dimen>
+    <dimen name="google_opensearchbar_text_size">16.0sp</dimen>
+    <dimen name="google_opensearchview_elevation">6.0dip</dimen>
+    <dimen name="google_shape_corner_size_medium_component">8.0dip</dimen>
+    <dimen name="google_slider_thumb_elevation">2.0dip</dimen>
+    <dimen name="google_toolbar_text_size_subtitle">16.0dip</dimen>
+    <dimen name="google_toolbar_text_size_title">20.0dip</dimen>
+    <dimen name="google_window_elevation">6.0dip</dimen>
+    <item type="dimen" name="highlight_alpha_material_colored">0.26</item>
+    <item type="dimen" name="hint_alpha_material_dark">0.5</item>
+    <item type="dimen" name="hint_alpha_material_light">0.38</item>
+    <item type="dimen" name="hint_pressed_alpha_material_dark">0.7</item>
+    <item type="dimen" name="hint_pressed_alpha_material_light">0.54</item>
+    <dimen name="item_switch_separator_height">32.0dip</dimen>
+    <dimen name="item_switch_separator_width">1.0dip</dimen>
+    <item type="dimen" name="lang_voices_disclaimer_alpha">0.7</item>
+    <dimen name="lang_voices_disclaimer_margin_bottom">20.0dip</dimen>
+    <dimen name="lang_voices_dropdown_padding_bottom">2.0dip</dimen>
+    <dimen name="lang_voices_dropdown_spinner_arrow_size">24.0dip</dimen>
+    <dimen name="lang_voices_dropdown_spinner_height">72.0dip</dimen>
+    <dimen name="lang_voices_dropdown_spinner_text_padding_vertical">15.0dip</dimen>
+    <dimen name="language_bar_asr_title_prefix_padding_end">8.0dip</dimen>
+    <dimen name="language_bar_height_with_additional_padding">60.0dip</dimen>
+    <dimen name="language_dialog_button_padding">24.0dip</dimen>
+    <dimen name="language_dialog_button_top_padding">20.0dip</dimen>
+    <dimen name="language_dialog_icon_text_padding">4.0dip</dimen>
+    <dimen name="language_dialog_image_dimen">24.0dip</dimen>
+    <dimen name="language_dialog_info_text_size">14.0sp</dimen>
+    <dimen name="language_dialog_item_padding">24.0dip</dimen>
+    <dimen name="language_dialog_language_size_text_size">20.0sp</dimen>
+    <dimen name="language_dialog_large_title_text_size">32.0sp</dimen>
+    <dimen name="language_dialog_positive_button_height">48.0dip</dimen>
+    <dimen name="language_dialog_positive_button_radius">24.0dip</dimen>
+    <dimen name="language_dialog_size_info_dimen">16.0dip</dimen>
+    <dimen name="language_dialog_size_panel_height">112.0dip</dimen>
+    <dimen name="language_dialog_title_padding">16.0dip</dimen>
+    <dimen name="language_dialog_title_text_size">24.0sp</dimen>
+    <dimen name="language_dialog_title_top_padding">16.0dip</dimen>
+    <dimen name="language_dropdown_height">36.0dip</dimen>
+    <dimen name="language_dropdown_horizontal_padding">16.0dip</dimen>
+    <dimen name="language_dropdown_padding">8.0dip</dimen>
+    <dimen name="language_dropdown_radius">20.0dip</dimen>
+    <dimen name="language_dropdowns_vertical_margin">24.0dip</dimen>
+    <dimen name="language_item_delete_dimen">44.0dip</dimen>
+    <dimen name="language_item_delete_padding">10.0dip</dimen>
+    <dimen name="language_picker_beta_chip_corner_radius">12.0dip</dimen>
+    <dimen name="language_picker_beta_chip_height">24.0dip</dimen>
+    <dimen name="language_picker_beta_chip_horizontal_padding">10.0dip</dimen>
+    <dimen name="language_picker_beta_chip_margin_start">10.0dip</dimen>
+    <dimen name="language_picker_indicator_corner_radius">28.0dip</dimen>
+    <dimen name="language_picker_item_height">72.0dip</dimen>
+    <dimen name="language_picker_languages_top_margin">16.0dip</dimen>
+    <dimen name="language_secondary_text_size">14.0sp</dimen>
+    <dimen name="license_text_padding_horizontal">16.0dip</dimen>
+    <dimen name="license_text_padding_vertical">8.0dip</dimen>
+    <dimen name="live_caption_item_top_padding">16.0dip</dimen>
+    <dimen name="m3_alert_dialog_action_bottom_padding">14.0dip</dimen>
+    <dimen name="m3_alert_dialog_action_top_padding">14.0dip</dimen>
+    <item type="dimen" name="m3_alert_dialog_elevation">@dimen/m3_sys_elevation_level3</item>
+    <dimen name="m3_alert_dialog_icon_margin">16.0dip</dimen>
+    <dimen name="m3_alert_dialog_icon_size">24.0dip</dimen>
+    <dimen name="m3_alert_dialog_title_bottom_margin">16.0dip</dimen>
+    <dimen name="m3_appbar_expanded_title_margin_bottom">16.0dip</dimen>
+    <dimen name="m3_appbar_expanded_title_margin_horizontal">16.0dip</dimen>
+    <dimen name="m3_appbar_scrim_height_trigger">96.0dip</dimen>
+    <dimen name="m3_appbar_scrim_height_trigger_large">112.0dip</dimen>
+    <dimen name="m3_appbar_scrim_height_trigger_medium">112.0dip</dimen>
+    <item type="dimen" name="m3_appbar_size_compact">@dimen/m3_comp_top_app_bar_small_container_height</item>
+    <item type="dimen" name="m3_appbar_size_large">@dimen/m3_comp_top_app_bar_large_container_height</item>
+    <dimen name="m3_appbar_size_large_with_subtitle">152.0dip</dimen>
+    <item type="dimen" name="m3_appbar_size_medium">@dimen/m3_comp_top_app_bar_medium_container_height</item>
+    <dimen name="m3_appbar_size_medium_with_subtitle">136.0dip</dimen>
+    <dimen name="m3_back_progress_bottom_container_max_scale_x_distance">48.0dip</dimen>
+    <dimen name="m3_back_progress_bottom_container_max_scale_y_distance">24.0dip</dimen>
+    <dimen name="m3_badge_offset">6.0dip</dimen>
+    <item type="dimen" name="m3_badge_size">@dimen/m3_comp_badge_size</item>
+    <dimen name="m3_badge_with_text_offset">12.0dip</dimen>
+    <item type="dimen" name="m3_badge_with_text_size">@dimen/m3_comp_badge_large_size</item>
+    <dimen name="m3_badge_with_text_vertical_padding">2.0dip</dimen>
+    <item type="dimen" name="m3_bottom_nav_item_active_indicator_height">@dimen/m3_comp_navigation_bar_active_indicator_height</item>
+    <dimen name="m3_bottom_nav_item_active_indicator_margin_horizontal">4.0dip</dimen>
+    <item type="dimen" name="m3_bottom_nav_item_active_indicator_width">@dimen/m3_comp_navigation_bar_active_indicator_width</item>
+    <dimen name="m3_bottom_nav_item_expanded_active_indicator_height">40.0dip</dimen>
+    <dimen name="m3_bottom_nav_item_padding_bottom">16.0dip</dimen>
+    <dimen name="m3_bottom_nav_item_padding_top">12.0dip</dimen>
+    <item type="dimen" name="m3_bottom_nav_min_height">@dimen/m3_comp_navigation_bar_container_height</item>
+    <dimen name="m3_bottom_sheet_drag_handle_bottom_padding">20.0dip</dimen>
+    <item type="dimen" name="m3_bottom_sheet_elevation">@dimen/m3_sys_elevation_level1</item>
+    <item type="dimen" name="m3_bottom_sheet_modal_elevation">@dimen/m3_sys_elevation_level1</item>
+    <dimen name="m3_bottomappbar_fab_cradle_margin">6.0dip</dimen>
+    <dimen name="m3_bottomappbar_fab_cradle_rounded_corner_radius">4.0dip</dimen>
+    <dimen name="m3_bottomappbar_fab_cradle_vertical_offset">12.0dip</dimen>
+    <dimen name="m3_bottomappbar_fab_end_margin">16.0dip</dimen>
+    <item type="dimen" name="m3_bottomappbar_height">@dimen/m3_comp_bottom_app_bar_container_height</item>
+    <dimen name="m3_bottomappbar_horizontal_padding">4.0dip</dimen>
+    <dimen name="m3_btn_dialog_btn_min_width">64.0dip</dimen>
+    <dimen name="m3_btn_dialog_btn_spacing">8.0dip</dimen>
+    <dimen name="m3_btn_disabled_translation_z">0.0dip</dimen>
+    <dimen name="m3_btn_icon_only_default_padding">10.0dip</dimen>
+    <dimen name="m3_btn_icon_only_default_size">20.0dip</dimen>
+    <dimen name="m3_btn_icon_only_icon_padding">0.0dip</dimen>
+    <dimen name="m3_btn_icon_only_min_width">20.0dip</dimen>
+    <dimen name="m3_btn_inset">4.0dip</dimen>
+    <dimen name="m3_btn_max_width">320.0dip</dimen>
+    <dimen name="m3_btn_padding_bottom">6.0dip</dimen>
+    <dimen name="m3_btn_padding_left">24.0dip</dimen>
+    <dimen name="m3_btn_padding_right">24.0dip</dimen>
+    <dimen name="m3_btn_padding_top">6.0dip</dimen>
+    <dimen name="m3_btn_text_btn_padding_left">12.0dip</dimen>
+    <dimen name="m3_btn_text_btn_padding_right">12.0dip</dimen>
+    <dimen name="m3_btn_translation_z_base">0.0dip</dimen>
+    <dimen name="m3_btn_translation_z_hovered">1.0dip</dimen>
+    <dimen name="m3_card_dragged_z">6.0dip</dimen>
+    <dimen name="m3_card_elevated_dragged_z">7.0dip</dimen>
+    <item type="dimen" name="m3_card_elevated_elevation">@dimen/m3_comp_elevated_card_container_elevation</item>
+    <dimen name="m3_card_elevated_hovered_z">2.0dip</dimen>
+    <item type="dimen" name="m3_card_elevation">@dimen/m3_sys_elevation_level0</item>
+    <dimen name="m3_card_hovered_z">1.0dip</dimen>
+    <dimen name="m3_card_stroke_width">1.0dip</dimen>
+    <dimen name="m3_chip_checked_hovered_translation_z">1.0dip</dimen>
+    <dimen name="m3_chip_icon_size">18.0dip</dimen>
+    <dimen name="m3_comp_assist_chip_container_height">32.0dip</dimen>
+    <item type="dimen" name="m3_comp_assist_chip_flat_container_elevation">@dimen/m3_sys_elevation_level0</item>
+    <dimen name="m3_comp_assist_chip_flat_outline_width">1.0dip</dimen>
+    <dimen name="m3_comp_assist_chip_with_icon_icon_size">18.0dip</dimen>
+    <dimen name="m3_comp_badge_large_size">16.0dip</dimen>
+    <dimen name="m3_comp_badge_size">6.0dip</dimen>
+    <item type="dimen" name="m3_comp_bottom_app_bar_container_elevation">@dimen/m3_sys_elevation_level2</item>
+    <dimen name="m3_comp_bottom_app_bar_container_height">80.0dip</dimen>
+    <item type="dimen" name="m3_comp_button_elevated_container_elevation">@dimen/m3_sys_elevation_level1</item>
+    <item type="dimen" name="m3_comp_button_elevated_disabled_container_elevation">@dimen/m3_sys_elevation_level0</item>
+    <item type="dimen" name="m3_comp_button_filled_container_elevation">@dimen/m3_sys_elevation_level0</item>
+    <item type="dimen" name="m3_comp_button_filled_disabled_container_elevation">@dimen/m3_sys_elevation_level0</item>
+    <dimen name="m3_comp_button_group_connected_small_between_space">2.0dip</dimen>
+    <dimen name="m3_comp_button_group_standard_small_between_space">12.0dip</dimen>
+    <dimen name="m3_comp_button_small_icon_label_space">8.0dip</dimen>
+    <dimen name="m3_comp_button_small_outlined_outline_width">1.0dip</dimen>
+    <item type="dimen" name="m3_comp_button_text_focused_state_layer_opacity">@dimen/m3_sys_state_focus_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_button_text_hovered_state_layer_opacity">@dimen/m3_sys_state_hover_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_button_text_pressed_state_layer_opacity">@dimen/m3_sys_state_pressed_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_checkbox_selected_disabled_container_opacity">0.38</item>
+    <dimen name="m3_comp_date_picker_modal_date_today_container_outline_width">1.0dip</dimen>
+    <dimen name="m3_comp_date_picker_modal_header_container_height">120.0dip</dimen>
+    <dimen name="m3_comp_date_picker_modal_range_selection_header_container_height">128.0dip</dimen>
+    <dimen name="m3_comp_divider_thickness">1.0dip</dimen>
+    <item type="dimen" name="m3_comp_elevated_card_container_elevation">@dimen/m3_sys_elevation_level1</item>
+    <dimen name="m3_comp_elevated_card_icon_size">24.0dip</dimen>
+    <item type="dimen" name="m3_comp_extended_fab_primary_container_elevation">@dimen/m3_sys_elevation_level3</item>
+    <dimen name="m3_comp_extended_fab_primary_container_height">56.0dip</dimen>
+    <item type="dimen" name="m3_comp_extended_fab_primary_focus_container_elevation">@dimen/m3_sys_elevation_level3</item>
+    <item type="dimen" name="m3_comp_extended_fab_primary_focus_state_layer_opacity">@dimen/m3_sys_state_focus_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_extended_fab_primary_hover_container_elevation">@dimen/m3_sys_elevation_level4</item>
+    <item type="dimen" name="m3_comp_extended_fab_primary_hover_state_layer_opacity">@dimen/m3_sys_state_hover_state_layer_opacity</item>
+    <dimen name="m3_comp_extended_fab_primary_icon_size">24.0dip</dimen>
+    <item type="dimen" name="m3_comp_extended_fab_primary_pressed_container_elevation">@dimen/m3_sys_elevation_level3</item>
+    <item type="dimen" name="m3_comp_extended_fab_primary_pressed_state_layer_opacity">@dimen/m3_sys_state_pressed_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_fab_primary_container_elevation">@dimen/m3_sys_elevation_level3</item>
+    <dimen name="m3_comp_fab_primary_container_height">56.0dip</dimen>
+    <item type="dimen" name="m3_comp_fab_primary_focus_state_layer_opacity">@dimen/m3_sys_state_focus_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_fab_primary_hover_container_elevation">@dimen/m3_sys_elevation_level4</item>
+    <item type="dimen" name="m3_comp_fab_primary_hover_state_layer_opacity">@dimen/m3_sys_state_hover_state_layer_opacity</item>
+    <dimen name="m3_comp_fab_primary_icon_size">24.0dip</dimen>
+    <dimen name="m3_comp_fab_primary_large_container_height">96.0dip</dimen>
+    <dimen name="m3_comp_fab_primary_large_icon_size">36.0dip</dimen>
+    <item type="dimen" name="m3_comp_fab_primary_pressed_container_elevation">@dimen/m3_sys_elevation_level3</item>
+    <item type="dimen" name="m3_comp_fab_primary_pressed_state_layer_opacity">@dimen/m3_sys_state_pressed_state_layer_opacity</item>
+    <dimen name="m3_comp_fab_primary_small_container_height">40.0dip</dimen>
+    <dimen name="m3_comp_fab_primary_small_icon_size">24.0dip</dimen>
+    <item type="dimen" name="m3_comp_filled_autocomplete_menu_container_elevation">@dimen/m3_sys_elevation_level2</item>
+    <item type="dimen" name="m3_comp_filled_card_container_elevation">@dimen/m3_sys_elevation_level0</item>
+    <item type="dimen" name="m3_comp_filled_card_dragged_state_layer_opacity">@dimen/m3_sys_state_dragged_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_filled_card_focus_state_layer_opacity">@dimen/m3_sys_state_focus_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_filled_card_hover_state_layer_opacity">@dimen/m3_sys_state_hover_state_layer_opacity</item>
+    <dimen name="m3_comp_filled_card_icon_size">24.0dip</dimen>
+    <item type="dimen" name="m3_comp_filled_card_pressed_state_layer_opacity">@dimen/m3_sys_state_pressed_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_filled_text_field_disabled_active_indicator_opacity">0.38</item>
+    <dimen name="m3_comp_icon_button_small_outlined_outline_width">1.0dip</dimen>
+    <item type="dimen" name="m3_comp_input_chip_container_elevation">@dimen/m3_sys_elevation_level0</item>
+    <dimen name="m3_comp_input_chip_container_height">32.0dip</dimen>
+    <dimen name="m3_comp_input_chip_unselected_outline_width">1.0dip</dimen>
+    <dimen name="m3_comp_input_chip_with_avatar_avatar_size">24.0dip</dimen>
+    <dimen name="m3_comp_loading_indicator_container_height">48.0dip</dimen>
+    <dimen name="m3_comp_loading_indicator_container_width">48.0dip</dimen>
+    <item type="dimen" name="m3_comp_menu_container_elevation">@dimen/m3_sys_elevation_level2</item>
+    <dimen name="m3_comp_navigation_bar_active_indicator_height">32.0dip</dimen>
+    <dimen name="m3_comp_navigation_bar_active_indicator_width">64.0dip</dimen>
+    <item type="dimen" name="m3_comp_navigation_bar_container_elevation">@dimen/m3_sys_elevation_level2</item>
+    <dimen name="m3_comp_navigation_bar_container_height">80.0dip</dimen>
+    <item type="dimen" name="m3_comp_navigation_bar_focus_state_layer_opacity">@dimen/m3_sys_state_focus_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_navigation_bar_hover_state_layer_opacity">@dimen/m3_sys_state_hover_state_layer_opacity</item>
+    <dimen name="m3_comp_navigation_bar_icon_size">24.0dip</dimen>
+    <item type="dimen" name="m3_comp_navigation_bar_pressed_state_layer_opacity">@dimen/m3_sys_state_pressed_state_layer_opacity</item>
+    <dimen name="m3_comp_navigation_drawer_container_width">360.0dip</dimen>
+    <item type="dimen" name="m3_comp_navigation_drawer_focus_state_layer_opacity">@dimen/m3_sys_state_focus_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_navigation_drawer_hover_state_layer_opacity">@dimen/m3_sys_state_hover_state_layer_opacity</item>
+    <dimen name="m3_comp_navigation_drawer_icon_size">24.0dip</dimen>
+    <item type="dimen" name="m3_comp_navigation_drawer_modal_container_elevation">@dimen/m3_sys_elevation_level1</item>
+    <item type="dimen" name="m3_comp_navigation_drawer_pressed_state_layer_opacity">@dimen/m3_sys_state_pressed_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_navigation_drawer_standard_container_elevation">@dimen/m3_sys_elevation_level0</item>
+    <dimen name="m3_comp_navigation_rail_active_indicator_height">32.0dip</dimen>
+    <dimen name="m3_comp_navigation_rail_active_indicator_width">56.0dip</dimen>
+    <item type="dimen" name="m3_comp_navigation_rail_container_elevation">@dimen/m3_sys_elevation_level0</item>
+    <dimen name="m3_comp_navigation_rail_container_width">80.0dip</dimen>
+    <item type="dimen" name="m3_comp_navigation_rail_focus_state_layer_opacity">@dimen/m3_sys_state_focus_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_navigation_rail_hover_state_layer_opacity">@dimen/m3_sys_state_hover_state_layer_opacity</item>
+    <dimen name="m3_comp_navigation_rail_icon_size">24.0dip</dimen>
+    <item type="dimen" name="m3_comp_navigation_rail_pressed_state_layer_opacity">@dimen/m3_sys_state_pressed_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_outlined_autocomplete_menu_container_elevation">@dimen/m3_sys_elevation_level2</item>
+    <item type="dimen" name="m3_comp_outlined_card_container_elevation">@dimen/m3_sys_elevation_level0</item>
+    <item type="dimen" name="m3_comp_outlined_card_disabled_outline_opacity">0.12</item>
+    <dimen name="m3_comp_outlined_card_icon_size">24.0dip</dimen>
+    <dimen name="m3_comp_outlined_card_outline_width">1.0dip</dimen>
+    <item type="dimen" name="m3_comp_outlined_text_field_disabled_input_text_opacity">0.38</item>
+    <item type="dimen" name="m3_comp_outlined_text_field_disabled_label_text_opacity">0.38</item>
+    <item type="dimen" name="m3_comp_outlined_text_field_disabled_supporting_text_opacity">0.38</item>
+    <dimen name="m3_comp_outlined_text_field_focus_outline_width">2.0dip</dimen>
+    <dimen name="m3_comp_outlined_text_field_outline_width">1.0dip</dimen>
+    <item type="dimen" name="m3_comp_primary_navigation_tab_active_focus_state_layer_opacity">@dimen/m3_sys_state_focus_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_primary_navigation_tab_active_hover_state_layer_opacity">@dimen/m3_sys_state_hover_state_layer_opacity</item>
+    <dimen name="m3_comp_primary_navigation_tab_active_indicator_height">3.0dip</dimen>
+    <item type="dimen" name="m3_comp_primary_navigation_tab_active_pressed_state_layer_opacity">@dimen/m3_sys_state_pressed_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_primary_navigation_tab_inactive_focus_state_layer_opacity">@dimen/m3_sys_state_focus_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_primary_navigation_tab_inactive_hover_state_layer_opacity">@dimen/m3_sys_state_hover_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_primary_navigation_tab_inactive_pressed_state_layer_opacity">@dimen/m3_sys_state_pressed_state_layer_opacity</item>
+    <dimen name="m3_comp_progress_indicator_circular_size">40.0dip</dimen>
+    <dimen name="m3_comp_progress_indicator_circular_track_active_indicator_space">4.0dip</dimen>
+    <dimen name="m3_comp_progress_indicator_circular_track_thickness">4.0dip</dimen>
+    <dimen name="m3_comp_progress_indicator_linear_stop_indicator_size">4.0dip</dimen>
+    <dimen name="m3_comp_progress_indicator_linear_track_active_indicator_space">4.0dip</dimen>
+    <dimen name="m3_comp_progress_indicator_linear_track_thickness">4.0dip</dimen>
+    <item type="dimen" name="m3_comp_radio_button_disabled_selected_icon_opacity">0.38</item>
+    <item type="dimen" name="m3_comp_radio_button_disabled_unselected_icon_opacity">0.38</item>
+    <item type="dimen" name="m3_comp_radio_button_selected_focus_state_layer_opacity">@dimen/m3_sys_state_focus_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_radio_button_selected_hover_state_layer_opacity">@dimen/m3_sys_state_hover_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_radio_button_selected_pressed_state_layer_opacity">@dimen/m3_sys_state_pressed_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_radio_button_unselected_focus_state_layer_opacity">@dimen/m3_sys_state_focus_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_radio_button_unselected_hover_state_layer_opacity">@dimen/m3_sys_state_hover_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_radio_button_unselected_pressed_state_layer_opacity">@dimen/m3_sys_state_pressed_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_scrim_container_opacity">0.32</item>
+    <item type="dimen" name="m3_comp_search_bar_container_elevation">@dimen/m3_sys_elevation_level3</item>
+    <dimen name="m3_comp_search_bar_container_height">56.0dip</dimen>
+    <item type="dimen" name="m3_comp_search_view_container_elevation">@dimen/m3_sys_elevation_level3</item>
+    <dimen name="m3_comp_search_view_full_screen_header_container_height">72.0dip</dimen>
+    <dimen name="m3_comp_secondary_navigation_tab_active_indicator_height">2.0dip</dimen>
+    <item type="dimen" name="m3_comp_secondary_navigation_tab_focus_state_layer_opacity">@dimen/m3_sys_state_focus_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_secondary_navigation_tab_hover_state_layer_opacity">@dimen/m3_sys_state_hover_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_secondary_navigation_tab_pressed_state_layer_opacity">@dimen/m3_sys_state_pressed_state_layer_opacity</item>
+    <dimen name="m3_comp_sheet_bottom_docked_drag_handle_height">4.0dip</dimen>
+    <dimen name="m3_comp_sheet_bottom_docked_drag_handle_width">32.0dip</dimen>
+    <dimen name="m3_comp_sheet_side_docked_container_width">256.0dip</dimen>
+    <item type="dimen" name="m3_comp_sheet_side_docked_modal_container_elevation">@dimen/m3_sys_elevation_level1</item>
+    <item type="dimen" name="m3_comp_sheet_side_docked_standard_container_elevation">@dimen/m3_sys_elevation_level0</item>
+    <dimen name="m3_comp_slider_active_handle_height">44.0dip</dimen>
+    <dimen name="m3_comp_slider_active_handle_leading_space">6.0dip</dimen>
+    <dimen name="m3_comp_slider_active_handle_width">4.0dip</dimen>
+    <item type="dimen" name="m3_comp_slider_active_stop_indicator_container_opacity">1.0</item>
+    <item type="dimen" name="m3_comp_slider_disabled_active_track_opacity">0.38</item>
+    <item type="dimen" name="m3_comp_slider_disabled_handle_opacity">0.38</item>
+    <item type="dimen" name="m3_comp_slider_disabled_inactive_track_opacity">0.12</item>
+    <item type="dimen" name="m3_comp_slider_inactive_stop_indicator_container_opacity">1.0</item>
+    <dimen name="m3_comp_slider_inactive_track_height">16.0dip</dimen>
+    <dimen name="m3_comp_slider_stop_indicator_size">4.0dip</dimen>
+    <dimen name="m3_comp_slider_value_indicator_active_bottom_space">12.0dip</dimen>
+    <item type="dimen" name="m3_comp_snackbar_container_elevation">@dimen/m3_sys_elevation_level3</item>
+    <item type="dimen" name="m3_comp_switch_disabled_selected_handle_opacity">1.0</item>
+    <item type="dimen" name="m3_comp_switch_disabled_selected_icon_opacity">0.38</item>
+    <item type="dimen" name="m3_comp_switch_disabled_track_opacity">0.12</item>
+    <item type="dimen" name="m3_comp_switch_disabled_unselected_handle_opacity">0.38</item>
+    <item type="dimen" name="m3_comp_switch_disabled_unselected_icon_opacity">0.38</item>
+    <dimen name="m3_comp_switch_track_height">32.0dip</dimen>
+    <dimen name="m3_comp_switch_track_width">52.0dip</dimen>
+    <dimen name="m3_comp_time_input_time_input_field_focus_outline_width">2.0dip</dimen>
+    <item type="dimen" name="m3_comp_time_picker_container_elevation">@dimen/m3_sys_elevation_level3</item>
+    <item type="dimen" name="m3_comp_time_picker_period_selector_focus_state_layer_opacity">@dimen/m3_sys_state_focus_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_time_picker_period_selector_hover_state_layer_opacity">@dimen/m3_sys_state_hover_state_layer_opacity</item>
+    <dimen name="m3_comp_time_picker_period_selector_outline_width">1.0dip</dimen>
+    <item type="dimen" name="m3_comp_time_picker_period_selector_pressed_state_layer_opacity">@dimen/m3_sys_state_pressed_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_time_picker_time_selector_focus_state_layer_opacity">@dimen/m3_sys_state_focus_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_time_picker_time_selector_hover_state_layer_opacity">@dimen/m3_sys_state_hover_state_layer_opacity</item>
+    <item type="dimen" name="m3_comp_time_picker_time_selector_pressed_state_layer_opacity">@dimen/m3_sys_state_pressed_state_layer_opacity</item>
+    <dimen name="m3_comp_top_app_bar_large_container_height">152.0dip</dimen>
+    <dimen name="m3_comp_top_app_bar_medium_container_height">112.0dip</dimen>
+    <item type="dimen" name="m3_comp_top_app_bar_small_container_elevation">@dimen/m3_sys_elevation_level0</item>
+    <dimen name="m3_comp_top_app_bar_small_container_height">64.0dip</dimen>
+    <item type="dimen" name="m3_comp_top_app_bar_small_on_scroll_container_elevation">@dimen/m3_sys_elevation_level2</item>
+    <item type="dimen" name="m3_datepicker_elevation">@dimen/m3_sys_elevation_level3</item>
+    <dimen name="m3_divider_heavy_thickness">8.0dip</dimen>
+    <dimen name="m3_extended_fab_bottom_padding">8.0dip</dimen>
+    <dimen name="m3_extended_fab_end_padding">20.0dip</dimen>
+    <dimen name="m3_extended_fab_icon_padding">12.0dip</dimen>
+    <dimen name="m3_extended_fab_start_padding">16.0dip</dimen>
+    <dimen name="m3_extended_fab_top_padding">8.0dip</dimen>
+    <dimen name="m3_fab_border_width">0.0dip</dimen>
+    <dimen name="m3_large_text_vertical_offset_adjustment">4.0dip</dimen>
+    <item type="dimen" name="m3_menu_elevation">@dimen/m3_comp_menu_container_elevation</item>
+    <dimen name="m3_nav_badge_with_text_vertical_offset">14.0dip</dimen>
+    <dimen name="m3_navigation_drawer_layout_corner_size">16.0dip</dimen>
+    <dimen name="m3_navigation_item_active_indicator_label_padding">4.0dip</dimen>
+    <dimen name="m3_navigation_item_horizontal_padding">28.0dip</dimen>
+    <dimen name="m3_navigation_item_icon_padding">12.0dip</dimen>
+    <dimen name="m3_navigation_item_shape_inset_bottom">0.0dip</dimen>
+    <dimen name="m3_navigation_item_shape_inset_end">12.0dip</dimen>
+    <dimen name="m3_navigation_item_shape_inset_start">12.0dip</dimen>
+    <dimen name="m3_navigation_item_shape_inset_top">0.0dip</dimen>
+    <dimen name="m3_navigation_item_vertical_padding">4.0dip</dimen>
+    <dimen name="m3_navigation_menu_divider_horizontal_padding">28.0dip</dimen>
+    <dimen name="m3_navigation_menu_headline_horizontal_padding">28.0dip</dimen>
+    <item type="dimen" name="m3_navigation_rail_default_width">@dimen/m3_comp_navigation_rail_container_width</item>
+    <item type="dimen" name="m3_navigation_rail_elevation">@dimen/m3_comp_navigation_rail_container_elevation</item>
+    <dimen name="m3_navigation_rail_expanded_active_indicator_height">56.0dip</dimen>
+    <dimen name="m3_navigation_rail_expanded_leading_trailing_space">20.0dip</dimen>
+    <dimen name="m3_navigation_rail_icon_label_horizontal_padding">8.0dip</dimen>
+    <dimen name="m3_navigation_rail_icon_label_padding">4.0dip</dimen>
+    <item type="dimen" name="m3_navigation_rail_item_active_indicator_height">@dimen/m3_comp_navigation_rail_active_indicator_height</item>
+    <dimen name="m3_navigation_rail_item_active_indicator_margin_horizontal">4.0dip</dimen>
+    <item type="dimen" name="m3_navigation_rail_item_active_indicator_width">@dimen/m3_comp_navigation_rail_active_indicator_width</item>
+    <dimen name="m3_navigation_rail_item_min_height">60.0dip</dimen>
+    <dimen name="m3_navigation_rail_item_padding_bottom">12.0dip</dimen>
+    <dimen name="m3_navigation_rail_item_padding_top">4.0dip</dimen>
+    <item type="dimen" name="m3_ripple_default_alpha">@dimen/m3_sys_state_dragged_state_layer_opacity</item>
+    <item type="dimen" name="m3_ripple_focused_alpha">@dimen/m3_sys_state_focus_state_layer_opacity</item>
+    <item type="dimen" name="m3_ripple_hovered_alpha">@dimen/m3_sys_state_hover_state_layer_opacity</item>
+    <item type="dimen" name="m3_ripple_pressed_alpha">@dimen/m3_sys_state_pressed_state_layer_opacity</item>
+    <item type="dimen" name="m3_ripple_selectable_pressed_alpha">@dimen/m3_sys_state_pressed_state_layer_opacity</item>
+    <item type="dimen" name="m3_searchbar_elevation">@dimen/m3_comp_search_bar_container_elevation</item>
+    <item type="dimen" name="m3_searchbar_height">@dimen/m3_comp_search_bar_container_height</item>
+    <dimen name="m3_searchbar_padding_start">4.0dip</dimen>
+    <dimen name="m3_searchbar_text_size">16.0sp</dimen>
+    <item type="dimen" name="m3_searchview_elevation">@dimen/m3_comp_search_view_container_elevation</item>
+    <item type="dimen" name="m3_searchview_height">@dimen/m3_comp_search_view_full_screen_header_container_height</item>
+    <item type="dimen" name="m3_side_sheet_modal_elevation">@dimen/m3_comp_sheet_side_docked_modal_container_elevation</item>
+    <item type="dimen" name="m3_side_sheet_standard_elevation">@dimen/m3_comp_sheet_side_docked_standard_container_elevation</item>
+    <item type="dimen" name="m3_side_sheet_width">@dimen/m3_comp_sheet_side_docked_container_width</item>
+    <item type="dimen" name="m3_simple_item_color_hovered_alpha">0.08</item>
+    <item type="dimen" name="m3_simple_item_color_selected_alpha">0.12</item>
+    <item type="dimen" name="m3_snackbar_action_text_color_alpha">1.0</item>
+    <dimen name="m3_snackbar_margin">8.0dip</dimen>
+    <dimen name="m3_sys_elevation_level0">0.0dip</dimen>
+    <dimen name="m3_sys_elevation_level1">1.0dip</dimen>
+    <dimen name="m3_sys_elevation_level2">3.0dip</dimen>
+    <dimen name="m3_sys_elevation_level3">6.0dip</dimen>
+    <dimen name="m3_sys_elevation_level4">8.0dip</dimen>
+    <item type="dimen" name="m3_sys_motion_easing_emphasized_accelerate_control_x1">0.3</item>
+    <item type="dimen" name="m3_sys_motion_easing_emphasized_accelerate_control_x2">0.8</item>
+    <item type="dimen" name="m3_sys_motion_easing_emphasized_accelerate_control_y1">0.0</item>
+    <item type="dimen" name="m3_sys_motion_easing_emphasized_accelerate_control_y2">0.2</item>
+    <item type="dimen" name="m3_sys_motion_easing_emphasized_decelerate_control_x1">0.1</item>
+    <item type="dimen" name="m3_sys_motion_easing_emphasized_decelerate_control_x2">0.1</item>
+    <item type="dimen" name="m3_sys_motion_easing_emphasized_decelerate_control_y1">0.7</item>
+    <item type="dimen" name="m3_sys_motion_easing_emphasized_decelerate_control_y2">1.0</item>
+    <item type="dimen" name="m3_sys_motion_easing_linear_control_x1">0.0</item>
+    <item type="dimen" name="m3_sys_motion_easing_linear_control_x2">1.0</item>
+    <item type="dimen" name="m3_sys_motion_easing_linear_control_y1">0.0</item>
+    <item type="dimen" name="m3_sys_motion_easing_linear_control_y2">1.0</item>
+    <item type="dimen" name="m3_sys_motion_easing_standard_accelerate_control_x1">0.3</item>
+    <item type="dimen" name="m3_sys_motion_easing_standard_accelerate_control_x2">1.0</item>
+    <item type="dimen" name="m3_sys_motion_easing_standard_accelerate_control_y1">0.0</item>
+    <item type="dimen" name="m3_sys_motion_easing_standard_accelerate_control_y2">1.0</item>
+    <item type="dimen" name="m3_sys_motion_easing_standard_control_x1">0.2</item>
+    <item type="dimen" name="m3_sys_motion_easing_standard_control_x2">0.0</item>
+    <item type="dimen" name="m3_sys_motion_easing_standard_control_y1">0.0</item>
+    <item type="dimen" name="m3_sys_motion_easing_standard_control_y2">1.0</item>
+    <item type="dimen" name="m3_sys_motion_easing_standard_decelerate_control_x1">0.0</item>
+    <item type="dimen" name="m3_sys_motion_easing_standard_decelerate_control_x2">0.0</item>
+    <item type="dimen" name="m3_sys_motion_easing_standard_decelerate_control_y1">0.0</item>
+    <item type="dimen" name="m3_sys_motion_easing_standard_decelerate_control_y2">1.0</item>
+    <item type="dimen" name="m3_sys_state_dragged_state_layer_opacity">0.16</item>
+    <item type="dimen" name="m3_sys_state_focus_state_layer_opacity">0.17</item>
+    <item type="dimen" name="m3_sys_state_hover_state_layer_opacity">0.4</item>
+    <item type="dimen" name="m3_sys_state_pressed_state_layer_opacity">0.1</item>
+    <item type="dimen" name="m3_timepicker_window_elevation">@dimen/m3_comp_time_picker_container_elevation</item>
+    <dimen name="material_bottom_sheet_max_width">640.0dip</dimen>
+    <dimen name="material_divider_thickness">1.0dip</dimen>
+    <item type="dimen" name="material_emphasis_disabled">0.38</item>
+    <item type="dimen" name="material_emphasis_disabled_background">0.12</item>
+    <item type="dimen" name="material_emphasis_high_type">0.87</item>
+    <item type="dimen" name="material_emphasis_medium">0.6</item>
+    <dimen name="material_textinput_max_width">488.0dip</dimen>
+    <dimen name="material_textinput_min_width">56.0dip</dimen>
+    <dimen name="min_touch_area_size">48.0dip</dimen>
+    <dimen name="mtrl_alert_dialog_background_inset_bottom">10.0dip</dimen>
+    <dimen name="mtrl_alert_dialog_background_inset_end">10.0dip</dimen>
+    <dimen name="mtrl_alert_dialog_background_inset_start">10.0dip</dimen>
+    <dimen name="mtrl_alert_dialog_background_inset_top">10.0dip</dimen>
+    <dimen name="mtrl_badge_long_text_horizontal_padding">4.0dip</dimen>
+    <dimen name="mtrl_badge_size">8.0dip</dimen>
+    <dimen name="mtrl_badge_text_size">10.0sp</dimen>
+    <dimen name="mtrl_badge_with_text_size">16.0dip</dimen>
+    <dimen name="mtrl_bottomappbar_fab_cradle_margin">5.0dip</dimen>
+    <dimen name="mtrl_bottomappbar_fab_cradle_rounded_corner_radius">8.0dip</dimen>
+    <dimen name="mtrl_bottomappbar_fab_cradle_vertical_offset">0.0dip</dimen>
+    <dimen name="mtrl_bottomappbar_height">56.0dip</dimen>
+    <dimen name="mtrl_btn_dialog_btn_min_width">64.0dip</dimen>
+    <dimen name="mtrl_btn_disabled_elevation">0.0dip</dimen>
+    <dimen name="mtrl_btn_disabled_z">0.0dip</dimen>
+    <dimen name="mtrl_btn_elevation">2.0dip</dimen>
+    <dimen name="mtrl_btn_focused_z">2.0dip</dimen>
+    <dimen name="mtrl_btn_hovered_z">2.0dip</dimen>
+    <dimen name="mtrl_btn_icon_padding">8.0dip</dimen>
+    <dimen name="mtrl_btn_inset">6.0dip</dimen>
+    <dimen name="mtrl_btn_max_width">320.0dip</dimen>
+    <dimen name="mtrl_btn_padding_bottom">4.0dip</dimen>
+    <dimen name="mtrl_btn_padding_left">16.0dip</dimen>
+    <dimen name="mtrl_btn_padding_right">16.0dip</dimen>
+    <dimen name="mtrl_btn_padding_top">4.0dip</dimen>
+    <dimen name="mtrl_btn_pressed_z">6.0dip</dimen>
+    <dimen name="mtrl_btn_stroke_size">1.0dip</dimen>
+    <dimen name="mtrl_btn_text_btn_icon_padding">4.0dip</dimen>
+    <dimen name="mtrl_btn_text_btn_padding_left">8.0dip</dimen>
+    <dimen name="mtrl_btn_text_btn_padding_right">8.0dip</dimen>
+    <dimen name="mtrl_btn_z">0.0dip</dimen>
+    <dimen name="mtrl_calendar_day_corner">15.0dip</dimen>
+    <dimen name="mtrl_calendar_day_height">32.0dip</dimen>
+    <dimen name="mtrl_calendar_day_horizontal_padding">3.0dip</dimen>
+    <dimen name="mtrl_calendar_day_today_stroke">1.0dip</dimen>
+    <dimen name="mtrl_calendar_day_vertical_padding">1.0dip</dimen>
+    <dimen name="mtrl_calendar_day_width">36.0dip</dimen>
+    <dimen name="mtrl_calendar_header_height">120.0dip</dimen>
+    <dimen name="mtrl_calendar_header_height_fullscreen">128.0dip</dimen>
+    <dimen name="mtrl_calendar_year_corner">18.0dip</dimen>
+    <dimen name="mtrl_calendar_year_height">52.0dip</dimen>
+    <dimen name="mtrl_calendar_year_horizontal_padding">8.0dip</dimen>
+    <dimen name="mtrl_calendar_year_vertical_padding">8.0dip</dimen>
+    <dimen name="mtrl_calendar_year_width">88.0dip</dimen>
+    <dimen name="mtrl_card_checked_icon_margin">8.0dip</dimen>
+    <dimen name="mtrl_card_checked_icon_size">24.0dip</dimen>
+    <dimen name="mtrl_card_dragged_z">5.0dip</dimen>
+    <dimen name="mtrl_card_elevation">1.0dip</dimen>
+    <dimen name="mtrl_chip_pressed_translation_z">3.0dip</dimen>
+    <dimen name="mtrl_exposed_dropdown_menu_popup_elevation">8.0dip</dimen>
+    <dimen name="mtrl_exposed_dropdown_menu_popup_vertical_offset">1.0dip</dimen>
+    <dimen name="mtrl_extended_fab_bottom_padding">12.0dip</dimen>
+    <dimen name="mtrl_extended_fab_disabled_elevation">0.0dip</dimen>
+    <dimen name="mtrl_extended_fab_disabled_translation_z">0.0dip</dimen>
+    <dimen name="mtrl_extended_fab_elevation">6.0dip</dimen>
+    <dimen name="mtrl_extended_fab_end_padding">20.0dip</dimen>
+    <dimen name="mtrl_extended_fab_end_padding_icon">20.0dip</dimen>
+    <dimen name="mtrl_extended_fab_icon_size">24.0dip</dimen>
+    <dimen name="mtrl_extended_fab_icon_text_spacing">12.0dip</dimen>
+    <dimen name="mtrl_extended_fab_min_height">48.0dip</dimen>
+    <dimen name="mtrl_extended_fab_min_width">120.0dip</dimen>
+    <dimen name="mtrl_extended_fab_start_padding">20.0dip</dimen>
+    <dimen name="mtrl_extended_fab_start_padding_icon">12.0dip</dimen>
+    <dimen name="mtrl_extended_fab_top_padding">12.0dip</dimen>
+    <dimen name="mtrl_extended_fab_translation_z_base">0.0dip</dimen>
+    <dimen name="mtrl_extended_fab_translation_z_hovered_focused">2.0dip</dimen>
+    <dimen name="mtrl_extended_fab_translation_z_pressed">6.0dip</dimen>
+    <dimen name="mtrl_fab_elevation">6.0dip</dimen>
+    <dimen name="mtrl_fab_min_touch_target">48.0dip</dimen>
+    <dimen name="mtrl_fab_translation_z_hovered_focused">2.0dip</dimen>
+    <dimen name="mtrl_fab_translation_z_pressed">6.0dip</dimen>
+    <dimen name="mtrl_floating_speed_dial_elevation">4.0dip</dimen>
+    <item type="dimen" name="mtrl_high_ripple_default_alpha">0.24</item>
+    <item type="dimen" name="mtrl_high_ripple_focused_alpha">0.4</item>
+    <item type="dimen" name="mtrl_high_ripple_hovered_alpha">0.4</item>
+    <item type="dimen" name="mtrl_high_ripple_pressed_alpha">0.24</item>
+    <dimen name="mtrl_internal_floating_speed_dial_mini_fab_elevation">4.0dip</dimen>
+    <dimen name="mtrl_internal_floating_speed_dial_mini_fab_pressed_translation_z">4.0dip</dimen>
+    <item type="dimen" name="mtrl_low_ripple_default_alpha">0.12</item>
+    <item type="dimen" name="mtrl_low_ripple_focused_alpha">0.2</item>
+    <item type="dimen" name="mtrl_low_ripple_hovered_alpha">0.2</item>
+    <item type="dimen" name="mtrl_low_ripple_pressed_alpha">0.12</item>
+    <dimen name="mtrl_min_touch_target_size">48.0dip</dimen>
+    <dimen name="mtrl_navigation_item_horizontal_padding">22.0dip</dimen>
+    <dimen name="mtrl_navigation_item_icon_padding">14.0dip</dimen>
+    <dimen name="mtrl_navigation_item_icon_size">24.0dip</dimen>
+    <dimen name="mtrl_navigation_item_shape_horizontal_margin">8.0dip</dimen>
+    <dimen name="mtrl_navigation_item_shape_vertical_margin">4.0dip</dimen>
+    <dimen name="mtrl_navigation_rail_default_width">72.0dip</dimen>
+    <dimen name="mtrl_navigation_rail_elevation">8.0dip</dimen>
+    <dimen name="mtrl_navigation_rail_icon_margin">14.0dip</dimen>
+    <dimen name="mtrl_navigation_rail_icon_size">24.0dip</dimen>
+    <dimen name="mtrl_navigation_rail_margin">8.0dip</dimen>
+    <dimen name="mtrl_navigation_rail_text_bottom_margin">16.0dip</dimen>
+    <dimen name="mtrl_progress_circular_inset_medium">4.0dip</dimen>
+    <dimen name="mtrl_progress_circular_size_medium">40.0dip</dimen>
+    <dimen name="mtrl_progress_circular_track_thickness_medium">4.0dip</dimen>
+    <dimen name="mtrl_progress_track_thickness">4.0dip</dimen>
+    <dimen name="mtrl_shape_corner_size_large_component">0.0dip</dimen>
+    <dimen name="mtrl_shape_corner_size_medium_component">4.0dip</dimen>
+    <dimen name="mtrl_shape_corner_size_small_component">4.0dip</dimen>
+    <dimen name="mtrl_slider_halo_radius">24.0dip</dimen>
+    <dimen name="mtrl_slider_thumb_elevation">1.0dip</dimen>
+    <dimen name="mtrl_slider_thumb_radius">10.0dip</dimen>
+    <dimen name="mtrl_slider_tick_radius">1.0dip</dimen>
+    <dimen name="mtrl_slider_track_height">4.0dip</dimen>
+    <item type="dimen" name="mtrl_snackbar_action_text_color_alpha">0.5</item>
+    <dimen name="mtrl_snackbar_background_corner_radius">4.0dip</dimen>
+    <item type="dimen" name="mtrl_snackbar_background_overlay_color_alpha">0.8</item>
+    <dimen name="mtrl_snackbar_margin">8.0dip</dimen>
+    <dimen name="mtrl_snackbar_message_margin_horizontal">8.0dip</dimen>
+    <dimen name="mtrl_snackbar_padding_horizontal">8.0dip</dimen>
+    <dimen name="mtrl_switch_text_padding">16.0dip</dimen>
+    <dimen name="mtrl_switch_thumb_icon_size">16.0dip</dimen>
+    <dimen name="mtrl_switch_thumb_size">32.0dip</dimen>
+    <item type="dimen" name="mtrl_switch_track_height">@dimen/m3_comp_switch_track_height</item>
+    <item type="dimen" name="mtrl_switch_track_width">@dimen/m3_comp_switch_track_width</item>
+    <dimen name="mtrl_textinput_box_corner_radius_small">0.0dip</dimen>
+    <item type="dimen" name="mtrl_textinput_box_stroke_width_default">@dimen/m3_comp_outlined_text_field_outline_width</item>
+    <item type="dimen" name="mtrl_textinput_box_stroke_width_focused">@dimen/m3_comp_outlined_text_field_focus_outline_width</item>
+    <dimen name="mtrl_toolbar_default_height">56.0dip</dimen>
+    <dimen name="mtrl_tooltip_minHeight">32.0dip</dimen>
+    <dimen name="mtrl_tooltip_minWidth">32.0dip</dimen>
+    <dimen name="mtrl_tooltip_padding">12.0dip</dimen>
+    <dimen name="multilang_box_overflow_menu_height_without_preferences">200.0dip</dimen>
+    <dimen name="overflow_menu_item_height">56.0dip</dimen>
+    <dimen name="preference_dropdown_padding_start">72.0dip</dimen>
+    <dimen name="preference_icon_minWidth">0.0dip</dimen>
+    <dimen name="preference_seekbar_padding_horizontal">0.0dip</dimen>
+    <dimen name="preference_seekbar_padding_vertical">15.0dip</dimen>
+    <dimen name="preference_seekbar_value_minWidth">36.0dip</dimen>
+    <dimen name="resize_drag_bar_extended_height">48.0dip</dimen>
+    <dimen name="resize_drag_bar_height">4.0dip</dimen>
+    <dimen name="resize_drag_bar_margin_top">14.0dip</dimen>
+    <dimen name="resize_drag_bar_width">60.0dip</dimen>
+    <dimen name="settingslib_dialogCornerRadius">28.0dip</dimen>
+    <dimen name="settingslib_illustration_height">300.0dip</dimen>
+    <dimen name="settingslib_illustration_padding">16.0dip</dimen>
+    <dimen name="settingslib_illustration_width">412.0dip</dimen>
+    <dimen name="settingslib_listPreferredItemPaddingStart">24.0dip</dimen>
+    <dimen name="settingslib_min_switch_bar_height">72.0dip</dimen>
+    <dimen name="settingslib_preferred_minimum_touch_target">48.0dip</dimen>
+    <dimen name="settingslib_scrim_visible_height_trigger">137.0dip</dimen>
+    <dimen name="settingslib_spinner_height">36.0dip</dimen>
+    <dimen name="settingslib_switch_bar_radius">28.0dip</dimen>
+    <dimen name="settingslib_switch_title_margin">24.0dip</dimen>
+    <dimen name="settingslib_switchbar_margin">16.0dip</dimen>
+    <dimen name="settingslib_switchbar_padding_left">20.0dip</dimen>
+    <dimen name="settingslib_switchbar_padding_right">20.0dip</dimen>
+    <dimen name="settingslib_toolbar_layout_height">179.0dip</dimen>
+    <dimen name="setup_button_corner_radius">8.0dip</dimen>
+    <dimen name="setup_wizard_dialog_v2_capability_img_size">24.0dip</dimen>
+    <dimen name="setup_wizard_dialog_v2_capability_margin">16.0dip</dimen>
+    <dimen name="setup_wizard_dialog_v2_capability_text_size">16.0sp</dimen>
+    <dimen name="setup_wizard_dialog_v2_margin">24.0dip</dimen>
+    <dimen name="setup_wizard_dialog_v2_title">24.0sp</dimen>
+    <dimen name="sud_account_avatar_margin_end">8.0dip</dimen>
+    <dimen name="sud_account_avatar_max_height">24.0dip</dimen>
+    <dimen name="sud_account_name_text_size">14.0sp</dimen>
+    <dimen name="sud_content_frame_padding_bottom">16.0dip</dimen>
+    <dimen name="sud_content_frame_padding_top">0.0dip</dimen>
+    <dimen name="sud_content_illustration_max_height">312.0dip</dimen>
+    <dimen name="sud_content_illustration_max_width">312.0dip</dimen>
+    <dimen name="sud_content_illustration_min_height">172.0dip</dimen>
+    <dimen name="sud_content_illustration_min_width">172.0dip</dimen>
+    <dimen name="sud_content_illustration_padding_vertical">24.0dip</dimen>
+    <dimen name="sud_content_loading_frame_padding_bottom">144.0dip</dimen>
+    <dimen name="sud_content_loading_frame_padding_end">40.0dip</dimen>
+    <dimen name="sud_content_loading_frame_padding_start">40.0dip</dimen>
+    <dimen name="sud_content_loading_frame_padding_top">0.0dip</dimen>
+    <dimen name="sud_description_glif_margin_bottom_lists">24.0dip</dimen>
+    <dimen name="sud_description_glif_margin_top">3.0dip</dimen>
+    <dimen name="sud_description_line_spacing_extra">4.0sp</dimen>
+    <dimen name="sud_description_margin_bottom">12.0dip</dimen>
+    <dimen name="sud_description_margin_top">24.0dip</dimen>
+    <dimen name="sud_description_text_size">14.0sp</dimen>
+    <dimen name="sud_edit_text_corner_radius">28.0dip</dimen>
+    <dimen name="sud_expand_arrow_drawable_padding">4.0dip</dimen>
+    <dimen name="sud_glif_button_corner_radius">2.0dip</dimen>
+    <dimen name="sud_glif_button_min_height">48.0dip</dimen>
+    <dimen name="sud_glif_button_padding">16.0dip</dimen>
+    <dimen name="sud_glif_card_elevation">5.0dip</dimen>
+    <dimen name="sud_glif_card_height">672.0dip</dimen>
+    <dimen name="sud_glif_card_width">560.0dip</dimen>
+    <dimen name="sud_glif_content_padding_top">0.0dip</dimen>
+    <dimen name="sud_glif_description_margin_bottom">12.0dip</dimen>
+    <dimen name="sud_glif_description_margin_top">3.0dip</dimen>
+    <dimen name="sud_glif_expressive_back_button_height">48.0dip</dimen>
+    <dimen name="sud_glif_expressive_back_button_margin_top">8.0dip</dimen>
+    <dimen name="sud_glif_expressive_progress_indicator_margin_vertical">16.0dip</dimen>
+    <dimen name="sud_glif_expressive_progress_indicator_padding_bottom">7.0dip</dimen>
+    <dimen name="sud_glif_footer_bar_min_height">72.0dip</dimen>
+    <dimen name="sud_glif_footer_button_line_spacing_extra">8.0sp</dimen>
+    <dimen name="sud_glif_footer_button_text_size">14.0sp</dimen>
+    <dimen name="sud_glif_footer_middle_spacing">0.0dip</dimen>
+    <dimen name="sud_glif_footer_padding_end">20.0dip</dimen>
+    <dimen name="sud_glif_footer_padding_start">8.0dip</dimen>
+    <dimen name="sud_glif_footer_padding_vertical">8.0dip</dimen>
+    <dimen name="sud_glif_header_title_margin_bottom">2.0dip</dimen>
+    <dimen name="sud_glif_header_title_margin_top">16.0dip</dimen>
+    <dimen name="sud_glif_icon_margin_top">56.0dip</dimen>
+    <dimen name="sud_glif_icon_max_height">32.0dip</dimen>
+    <item type="dimen" name="sud_glif_land_content_area_weight">1.0</item>
+    <item type="dimen" name="sud_glif_land_header_area_weight">1.0</item>
+    <dimen name="sud_glif_land_middle_horizontal_spacing">48.0dip</dimen>
+    <dimen name="sud_glif_margin_end">24.0dip</dimen>
+    <dimen name="sud_glif_margin_start">24.0dip</dimen>
+    <dimen name="sud_glif_progress_bar_margin_vertical">7.0dip</dimen>
+    <dimen name="sud_glif_progress_bar_padding">40.0dip</dimen>
+    <dimen name="sud_header_container_margin_bottom">0.0dip</dimen>
+    <dimen name="sud_header_title_size">24.0sp</dimen>
+    <dimen name="sud_horizontal_icon_height">32.0dip</dimen>
+    <dimen name="sud_items_glif_icon_divider_inset">72.0dip</dimen>
+    <dimen name="sud_items_glif_text_divider_inset">24.0dip</dimen>
+    <dimen name="sud_items_icon_container_width">48.0dip</dimen>
+    <dimen name="sud_items_padding_bottom">15.0dip</dimen>
+    <dimen name="sud_items_padding_bottom_extra">1.0dip</dimen>
+    <dimen name="sud_items_padding_top">15.0dip</dimen>
+    <dimen name="sud_items_preferred_height">56.0dip</dimen>
+    <dimen name="sud_items_summary_text_size">14.0sp</dimen>
+    <dimen name="sud_items_title_text_size">16.0sp</dimen>
+    <dimen name="sud_loading_header_height">274.0dip</dimen>
+    <dimen name="sud_navbar_button_padding_sides">10.0dip</dimen>
+    <dimen name="sud_navbar_ic_intrinsic_size">24.0dip</dimen>
+    <dimen name="sud_navbar_padding_sides">24.0dip</dimen>
+    <dimen name="sud_navbar_text_size">16.0sp</dimen>
+    <dimen name="sud_progress_bar_margin_bottom">-7.0dip</dimen>
+    <dimen name="sud_progress_bar_margin_top">-7.0dip</dimen>
+    <dimen name="sud_progress_bar_margin_vertical">-7.0dip</dimen>
+    <dimen name="sud_switch_content_padding_end">16.0dip</dimen>
+    <dimen name="sud_switch_divider_height">32.0dip</dimen>
+    <dimen name="sud_switch_divider_padding_top">36.0dip</dimen>
+    <dimen name="sud_switch_padding_end">0.0dip</dimen>
+    <dimen name="sud_switch_padding_start">16.0dip</dimen>
+    <dimen name="sud_switch_padding_top">39.0dip</dimen>
+    <dimen name="suggestion_chip_line_height">20.0dip</dimen>
+    <dimen name="suggestion_chip_margin">8.0dip</dimen>
+    <dimen name="suggestion_chip_padding_horizontal">16.0dip</dimen>
+    <dimen name="suggestion_chip_radius">32.0dip</dimen>
+    <dimen name="survey_alertdialog_background_inset">5.0dip</dimen>
+    <item type="dimen" name="survey_alertdialog_button_right_margin">@dimen/google_marterial_alertdialog_buttons_right_margin</item>
+    <item type="dimen" name="survey_alertdialog_corner_radius">@dimen/google_material_corner_radius</item>
+    <item type="dimen" name="survey_answer_line_spacing_multiplier">1.1</item>
+    <dimen name="survey_answer_min_height_for_scrolling">96.0dip</dimen>
+    <dimen name="survey_answer_text_size">16.0sp</dimen>
+    <dimen name="survey_bottom_padding">16.0dip</dimen>
+    <dimen name="survey_button_accessibility_padding">6.0dip</dimen>
+    <dimen name="survey_button_min_width_size">88.0dip</dimen>
+    <dimen name="survey_card_vertical_margin">16.0dip</dimen>
+    <dimen name="survey_container_max_width_wide_screen">920.0dip</dimen>
+    <dimen name="survey_controls_view_elevation">35.0dip</dimen>
+    <dimen name="survey_display_logo_margin_bottom">12.0dip</dimen>
+    <dimen name="survey_display_logo_margin_top">16.0dip</dimen>
+    <dimen name="survey_display_logo_padding_top">0.0dip</dimen>
+    <dimen name="survey_divider_horizontal_margin">8.0dip</dimen>
+    <dimen name="survey_header_horizontal_padding">16.0dip</dimen>
+    <item type="dimen" name="survey_header_question_line_spacing_multiplier">1.1</item>
+    <dimen name="survey_legal_text_size">12.0sp</dimen>
+    <dimen name="survey_multiple_select_horizontal_padding">12.0dip</dimen>
+    <dimen name="survey_option_tap_minheight">48.0dip</dimen>
+    <dimen name="survey_other_option_horizontal_padding">0.0dip</dimen>
+    <dimen name="survey_pii_text_padding_bottom">0.0dip</dimen>
+    <dimen name="survey_pii_text_size">12.0sp</dimen>
+    <dimen name="survey_prompt_buttons_max_text_size">16.0dip</dimen>
+    <dimen name="survey_prompt_buttons_text_size">14.0sp</dimen>
+    <dimen name="survey_prompt_corner_radius">8.0dip</dimen>
+    <dimen name="survey_prompt_max_width">363.0dip</dimen>
+    <dimen name="survey_prompt_max_width_sw_240">208.0dip</dimen>
+    <dimen name="survey_prompt_max_width_sw_320">288.0dip</dimen>
+    <dimen name="survey_prompt_max_width_sw_380">361.0dip</dimen>
+    <dimen name="survey_prompt_max_width_sw_411">363.0dip</dimen>
+    <dimen name="survey_question_text_size">16.0sp</dimen>
+    <dimen name="survey_question_view_elevation">4.0dip</dimen>
+    <dimen name="survey_rating_container_margin">0.0dip</dimen>
+    <dimen name="survey_rating_horizontal_padding">6.0dip</dimen>
+    <dimen name="survey_rating_image_container_margin_bottom">0.0dip</dimen>
+    <dimen name="survey_rating_image_large_button_horizontal_padding">8.0dip</dimen>
+    <dimen name="survey_rating_number_large_button_horizontal_padding">8.0dip</dimen>
+    <dimen name="survey_rating_number_large_side_length">32.0dip</dimen>
+    <dimen name="survey_rating_number_text_size">14.0sp</dimen>
+    <dimen name="survey_rating_value_text_size">12.0sp</dimen>
+    <dimen name="survey_single_select_horizontal_padding">8.0dip</dimen>
+    <dimen name="survey_system_info_dialog_title_elevation">3.0dip</dimen>
+    <dimen name="survey_thank_you_url_start_margin_state_no_icon">16.0dip</dimen>
+    <dimen name="tooltip_corner_radius">2.0dip</dimen>
+    <dimen name="translate_box_downloading_chip_height">64.0dip</dimen>
+    <dimen name="translate_box_height_with_initial_dropdowns">204.0dip</dimen>
+    <dimen name="translate_chip_drawable_padding">18.0dip</dimen>
+    <dimen name="translate_chip_height">56.0dip</dimen>
+    <dimen name="translate_chip_horizontal_padding">13.0dip</dimen>
+    <dimen name="translate_chip_top_margin">12.0dip</dimen>
+    <dimen name="translate_language_picking_content_start_margin">16.0dip</dimen>
+    <item type="dimen" name="translate_lr_voices_settings_info_alpha">0.7</item>
+    <dimen name="translate_lr_voices_settings_info_bottom_margin">15.0dip</dimen>
+    <dimen name="translate_lr_voices_settings_info_height">40.0dip</dimen>
+    <dimen name="translate_lr_voices_settings_info_top_margin">5.0dip</dimen>
+    <dimen name="translate_outlined_button_height">36.0dip</dimen>
+    <dimen name="translate_outlined_button_horizontal_padding">15.0dip</dimen>
+    <dimen name="translate_outlined_button_radius">18.0dip</dimen>
+    <dimen name="translate_outlined_button_stroke_width">1.0dip</dimen>
+    <dimen name="translate_preference_views_additional_padding">8.0dip</dimen>
+    <dimen name="translate_preference_views_done_top_margin">6.0dip</dimen>
+    <dimen name="translate_preference_views_title_height">32.0dip</dimen>
+    <dimen name="two_target_min_width">72.0dip</dimen>
+    <dimen name="two_target_pref_medium_icon_size">32.0dip</dimen>
+    <dimen name="two_target_pref_small_icon_size">24.0dip</dimen>
+    <dimen name="typing_box_margin_top">12.0dip</dimen>
+    <dimen name="typing_edittext_margin_horizontal">8.0dip</dimen>
+    <dimen name="typing_edittext_margin_vertical">20.0dip</dimen>
+    <dimen name="typing_icons_width">51.0dip</dimen>
+    <dimen name="typing_suggestions_height">48.0dip</dimen>
+    <dimen name="voices_activity_content_margin_horizontal">24.0dip</dimen>
+    <dimen name="voices_list_check_width">50.0dip</dimen>
+    <dimen name="voices_list_end_padding">10.0dip</dimen>
+    <dimen name="voices_list_item_height">60.0dip</dimen>
+    <dimen name="voices_list_selected_image_margin_horizontal">14.0dip</dimen>
+    <dimen name="voices_list_start_padding">0.0dip</dimen>
+    <dimen name="APKTOOL_DUMMY_6" />
+    <dimen name="APKTOOL_DUMMY_7" />
+    <dimen name="APKTOOL_DUMMY_8" />
+    <dimen name="APKTOOL_DUMMY_9" />
+    <dimen name="APKTOOL_DUMMY_a" />
+    <dimen name="APKTOOL_DUMMY_b" />
+    <dimen name="APKTOOL_DUMMY_d" />
+    <dimen name="APKTOOL_DUMMY_e" />
+    <dimen name="APKTOOL_DUMMY_f" />
+    <dimen name="APKTOOL_DUMMY_1c" />
+    <dimen name="APKTOOL_DUMMY_1d" />
+    <dimen name="APKTOOL_DUMMY_1e" />
+    <dimen name="APKTOOL_DUMMY_1f" />
+    <dimen name="APKTOOL_DUMMY_27" />
+    <dimen name="APKTOOL_DUMMY_28" />
+    <dimen name="APKTOOL_DUMMY_36" />
+    <dimen name="APKTOOL_DUMMY_37" />
+    <dimen name="APKTOOL_DUMMY_38" />
+    <dimen name="APKTOOL_DUMMY_39" />
+    <dimen name="APKTOOL_DUMMY_3f" />
+    <dimen name="APKTOOL_DUMMY_40" />
+    <dimen name="APKTOOL_DUMMY_41" />
+    <dimen name="APKTOOL_DUMMY_42" />
+    <dimen name="APKTOOL_DUMMY_43" />
+    <dimen name="APKTOOL_DUMMY_44" />
+    <dimen name="APKTOOL_DUMMY_45" />
+    <dimen name="APKTOOL_DUMMY_46" />
+    <dimen name="APKTOOL_DUMMY_47" />
+    <dimen name="APKTOOL_DUMMY_48" />
+    <dimen name="APKTOOL_DUMMY_49" />
+    <dimen name="APKTOOL_DUMMY_4b" />
+    <dimen name="APKTOOL_DUMMY_4c" />
+    <dimen name="APKTOOL_DUMMY_4d" />
+    <dimen name="APKTOOL_DUMMY_4e" />
+    <dimen name="APKTOOL_DUMMY_4f" />
+    <dimen name="APKTOOL_DUMMY_50" />
+    <dimen name="APKTOOL_DUMMY_51" />
+    <dimen name="APKTOOL_DUMMY_52" />
+    <dimen name="APKTOOL_DUMMY_54" />
+    <dimen name="APKTOOL_DUMMY_55" />
+    <dimen name="APKTOOL_DUMMY_5f" />
+    <dimen name="APKTOOL_DUMMY_60" />
+    <dimen name="APKTOOL_DUMMY_61" />
+    <dimen name="APKTOOL_DUMMY_62" />
+    <dimen name="APKTOOL_DUMMY_63" />
+    <dimen name="APKTOOL_DUMMY_64" />
+    <dimen name="APKTOOL_DUMMY_6a" />
+    <dimen name="APKTOOL_DUMMY_72" />
+    <dimen name="APKTOOL_DUMMY_79" />
+    <dimen name="APKTOOL_DUMMY_7f" />
+    <dimen name="APKTOOL_DUMMY_80" />
+    <dimen name="APKTOOL_DUMMY_81" />
+    <dimen name="APKTOOL_DUMMY_8c" />
+    <dimen name="APKTOOL_DUMMY_8d" />
+    <dimen name="APKTOOL_DUMMY_8e" />
+    <dimen name="APKTOOL_DUMMY_8f" />
+    <dimen name="APKTOOL_DUMMY_90" />
+    <dimen name="APKTOOL_DUMMY_91" />
+    <dimen name="APKTOOL_DUMMY_92" />
+    <dimen name="APKTOOL_DUMMY_93" />
+    <dimen name="APKTOOL_DUMMY_94" />
+    <dimen name="APKTOOL_DUMMY_95" />
+    <dimen name="APKTOOL_DUMMY_96" />
+    <dimen name="APKTOOL_DUMMY_97" />
+    <dimen name="APKTOOL_DUMMY_9b" />
+    <dimen name="APKTOOL_DUMMY_9c" />
+    <dimen name="APKTOOL_DUMMY_9d" />
+    <dimen name="APKTOOL_DUMMY_a1" />
+    <dimen name="APKTOOL_DUMMY_a2" />
+    <dimen name="APKTOOL_DUMMY_a3" />
+    <dimen name="APKTOOL_DUMMY_a5" />
+    <dimen name="APKTOOL_DUMMY_a6" />
+    <dimen name="APKTOOL_DUMMY_b6" />
+    <dimen name="APKTOOL_DUMMY_b8" />
+    <dimen name="APKTOOL_DUMMY_b9" />
+    <dimen name="APKTOOL_DUMMY_c6" />
+    <dimen name="APKTOOL_DUMMY_c8" />
+    <dimen name="APKTOOL_DUMMY_c9" />
+    <dimen name="APKTOOL_DUMMY_d0" />
+    <dimen name="APKTOOL_DUMMY_d4" />
+    <dimen name="APKTOOL_DUMMY_d5" />
+    <dimen name="APKTOOL_DUMMY_da" />
+    <dimen name="APKTOOL_DUMMY_dc" />
+    <dimen name="APKTOOL_DUMMY_de" />
+    <dimen name="APKTOOL_DUMMY_e0" />
+    <dimen name="APKTOOL_DUMMY_e1" />
+    <dimen name="APKTOOL_DUMMY_e2" />
+    <dimen name="APKTOOL_DUMMY_e3" />
+    <dimen name="APKTOOL_DUMMY_e4" />
+    <dimen name="APKTOOL_DUMMY_e5" />
+    <dimen name="APKTOOL_DUMMY_e6" />
+    <dimen name="APKTOOL_DUMMY_e7" />
+    <dimen name="APKTOOL_DUMMY_e8" />
+    <dimen name="APKTOOL_DUMMY_e9" />
+    <dimen name="APKTOOL_DUMMY_ea" />
+    <dimen name="APKTOOL_DUMMY_eb" />
+    <dimen name="APKTOOL_DUMMY_ec" />
+    <dimen name="APKTOOL_DUMMY_ed" />
+    <dimen name="APKTOOL_DUMMY_ee" />
+    <dimen name="APKTOOL_DUMMY_ef" />
+    <dimen name="APKTOOL_DUMMY_f0" />
+    <dimen name="APKTOOL_DUMMY_f1" />
+    <dimen name="APKTOOL_DUMMY_f2" />
+    <dimen name="APKTOOL_DUMMY_f3" />
+    <dimen name="APKTOOL_DUMMY_f4" />
+    <dimen name="APKTOOL_DUMMY_f5" />
+    <dimen name="APKTOOL_DUMMY_f6" />
+    <dimen name="APKTOOL_DUMMY_fd" />
+    <dimen name="APKTOOL_DUMMY_fe" />
+    <dimen name="APKTOOL_DUMMY_ff" />
+    <dimen name="APKTOOL_DUMMY_100" />
+    <dimen name="APKTOOL_DUMMY_101" />
+    <dimen name="APKTOOL_DUMMY_102" />
+    <dimen name="APKTOOL_DUMMY_103" />
+    <dimen name="APKTOOL_DUMMY_104" />
+    <dimen name="APKTOOL_DUMMY_105" />
+    <dimen name="APKTOOL_DUMMY_106" />
+    <dimen name="APKTOOL_DUMMY_107" />
+    <dimen name="APKTOOL_DUMMY_108" />
+    <dimen name="APKTOOL_DUMMY_109" />
+    <dimen name="APKTOOL_DUMMY_10a" />
+    <dimen name="APKTOOL_DUMMY_10b" />
+    <dimen name="APKTOOL_DUMMY_10c" />
+    <dimen name="APKTOOL_DUMMY_10d" />
+    <dimen name="APKTOOL_DUMMY_10e" />
+    <dimen name="APKTOOL_DUMMY_10f" />
+    <dimen name="APKTOOL_DUMMY_110" />
+    <dimen name="APKTOOL_DUMMY_111" />
+    <dimen name="APKTOOL_DUMMY_112" />
+    <dimen name="APKTOOL_DUMMY_113" />
+    <dimen name="APKTOOL_DUMMY_114" />
+    <dimen name="APKTOOL_DUMMY_115" />
+    <dimen name="APKTOOL_DUMMY_116" />
+    <dimen name="APKTOOL_DUMMY_117" />
+    <dimen name="APKTOOL_DUMMY_118" />
+    <dimen name="APKTOOL_DUMMY_119" />
+    <dimen name="APKTOOL_DUMMY_11a" />
+    <dimen name="APKTOOL_DUMMY_11b" />
+    <dimen name="APKTOOL_DUMMY_11c" />
+    <dimen name="APKTOOL_DUMMY_11d" />
+    <dimen name="APKTOOL_DUMMY_11e" />
+    <dimen name="APKTOOL_DUMMY_11f" />
+    <dimen name="APKTOOL_DUMMY_120" />
+    <dimen name="APKTOOL_DUMMY_121" />
+    <dimen name="APKTOOL_DUMMY_122" />
+    <dimen name="APKTOOL_DUMMY_123" />
+    <dimen name="APKTOOL_DUMMY_124" />
+    <dimen name="APKTOOL_DUMMY_125" />
+    <dimen name="APKTOOL_DUMMY_126" />
+    <dimen name="APKTOOL_DUMMY_127" />
+    <dimen name="APKTOOL_DUMMY_128" />
+    <dimen name="APKTOOL_DUMMY_129" />
+    <dimen name="APKTOOL_DUMMY_12a" />
+    <dimen name="APKTOOL_DUMMY_12b" />
+    <dimen name="APKTOOL_DUMMY_12c" />
+    <dimen name="APKTOOL_DUMMY_12d" />
+    <dimen name="APKTOOL_DUMMY_12e" />
+    <dimen name="APKTOOL_DUMMY_12f" />
+    <dimen name="APKTOOL_DUMMY_130" />
+    <dimen name="APKTOOL_DUMMY_131" />
+    <dimen name="APKTOOL_DUMMY_132" />
+    <dimen name="APKTOOL_DUMMY_133" />
+    <dimen name="APKTOOL_DUMMY_134" />
+    <dimen name="APKTOOL_DUMMY_135" />
+    <dimen name="APKTOOL_DUMMY_136" />
+    <dimen name="APKTOOL_DUMMY_137" />
+    <dimen name="APKTOOL_DUMMY_138" />
+    <dimen name="APKTOOL_DUMMY_139" />
+    <dimen name="APKTOOL_DUMMY_13a" />
+    <dimen name="APKTOOL_DUMMY_13b" />
+    <dimen name="APKTOOL_DUMMY_13f" />
+    <dimen name="APKTOOL_DUMMY_140" />
+    <dimen name="APKTOOL_DUMMY_141" />
+    <dimen name="APKTOOL_DUMMY_142" />
+    <dimen name="APKTOOL_DUMMY_143" />
+    <dimen name="APKTOOL_DUMMY_144" />
+    <dimen name="APKTOOL_DUMMY_145" />
+    <dimen name="APKTOOL_DUMMY_146" />
+    <dimen name="APKTOOL_DUMMY_147" />
+    <dimen name="APKTOOL_DUMMY_148" />
+    <dimen name="APKTOOL_DUMMY_14c" />
+    <dimen name="APKTOOL_DUMMY_14d" />
+    <dimen name="APKTOOL_DUMMY_14e" />
+    <dimen name="APKTOOL_DUMMY_154" />
+    <dimen name="APKTOOL_DUMMY_15a" />
+    <dimen name="APKTOOL_DUMMY_15b" />
+    <dimen name="APKTOOL_DUMMY_15c" />
+    <dimen name="APKTOOL_DUMMY_15d" />
+    <dimen name="APKTOOL_DUMMY_15e" />
+    <dimen name="APKTOOL_DUMMY_15f" />
+    <dimen name="APKTOOL_DUMMY_160" />
+    <dimen name="APKTOOL_DUMMY_161" />
+    <dimen name="APKTOOL_DUMMY_162" />
+    <dimen name="APKTOOL_DUMMY_163" />
+    <dimen name="APKTOOL_DUMMY_164" />
+    <dimen name="APKTOOL_DUMMY_165" />
+    <dimen name="APKTOOL_DUMMY_166" />
+    <dimen name="APKTOOL_DUMMY_167" />
+    <dimen name="APKTOOL_DUMMY_168" />
+    <dimen name="APKTOOL_DUMMY_169" />
+    <dimen name="APKTOOL_DUMMY_16c" />
+    <dimen name="APKTOOL_DUMMY_16f" />
+    <dimen name="APKTOOL_DUMMY_170" />
+    <dimen name="APKTOOL_DUMMY_171" />
+    <dimen name="APKTOOL_DUMMY_172" />
+    <dimen name="APKTOOL_DUMMY_173" />
+    <dimen name="APKTOOL_DUMMY_174" />
+    <dimen name="APKTOOL_DUMMY_175" />
+    <dimen name="APKTOOL_DUMMY_176" />
+    <dimen name="APKTOOL_DUMMY_177" />
+    <dimen name="APKTOOL_DUMMY_17f" />
+    <dimen name="APKTOOL_DUMMY_180" />
+    <dimen name="APKTOOL_DUMMY_181" />
+    <dimen name="APKTOOL_DUMMY_182" />
+    <dimen name="APKTOOL_DUMMY_183" />
+    <dimen name="APKTOOL_DUMMY_184" />
+    <dimen name="APKTOOL_DUMMY_186" />
+    <dimen name="APKTOOL_DUMMY_188" />
+    <dimen name="APKTOOL_DUMMY_189" />
+    <dimen name="APKTOOL_DUMMY_18a" />
+    <dimen name="APKTOOL_DUMMY_18b" />
+    <dimen name="APKTOOL_DUMMY_18c" />
+    <dimen name="APKTOOL_DUMMY_18d" />
+    <dimen name="APKTOOL_DUMMY_18e" />
+    <dimen name="APKTOOL_DUMMY_18f" />
+    <dimen name="APKTOOL_DUMMY_190" />
+    <dimen name="APKTOOL_DUMMY_191" />
+    <dimen name="APKTOOL_DUMMY_192" />
+    <dimen name="APKTOOL_DUMMY_193" />
+    <dimen name="APKTOOL_DUMMY_194" />
+    <dimen name="APKTOOL_DUMMY_195" />
+    <dimen name="APKTOOL_DUMMY_196" />
+    <dimen name="APKTOOL_DUMMY_197" />
+    <dimen name="APKTOOL_DUMMY_198" />
+    <dimen name="APKTOOL_DUMMY_199" />
+    <dimen name="APKTOOL_DUMMY_19a" />
+    <dimen name="APKTOOL_DUMMY_19b" />
+    <dimen name="APKTOOL_DUMMY_19c" />
+    <dimen name="APKTOOL_DUMMY_19d" />
+    <dimen name="APKTOOL_DUMMY_19e" />
+    <dimen name="APKTOOL_DUMMY_19f" />
+    <dimen name="APKTOOL_DUMMY_1a0" />
+    <dimen name="APKTOOL_DUMMY_1a1" />
+    <dimen name="APKTOOL_DUMMY_1a2" />
+    <dimen name="APKTOOL_DUMMY_1a3" />
+    <dimen name="APKTOOL_DUMMY_1a4" />
+    <dimen name="APKTOOL_DUMMY_1a5" />
+    <dimen name="APKTOOL_DUMMY_1a6" />
+    <dimen name="APKTOOL_DUMMY_1a7" />
+    <dimen name="APKTOOL_DUMMY_1a8" />
+    <dimen name="APKTOOL_DUMMY_1a9" />
+    <dimen name="APKTOOL_DUMMY_1aa" />
+    <dimen name="APKTOOL_DUMMY_1ab" />
+    <dimen name="APKTOOL_DUMMY_1ac" />
+    <dimen name="APKTOOL_DUMMY_1ad" />
+    <dimen name="APKTOOL_DUMMY_1ae" />
+    <dimen name="APKTOOL_DUMMY_1af" />
+    <dimen name="APKTOOL_DUMMY_1b0" />
+    <dimen name="APKTOOL_DUMMY_1b1" />
+    <dimen name="APKTOOL_DUMMY_1b2" />
+    <dimen name="APKTOOL_DUMMY_1b3" />
+    <dimen name="APKTOOL_DUMMY_1b4" />
+    <dimen name="APKTOOL_DUMMY_1b5" />
+    <dimen name="APKTOOL_DUMMY_1b6" />
+    <dimen name="APKTOOL_DUMMY_1b7" />
+    <dimen name="APKTOOL_DUMMY_1b8" />
+    <dimen name="APKTOOL_DUMMY_1b9" />
+    <dimen name="APKTOOL_DUMMY_1ba" />
+    <dimen name="APKTOOL_DUMMY_1bb" />
+    <dimen name="APKTOOL_DUMMY_1bc" />
+    <dimen name="APKTOOL_DUMMY_1bd" />
+    <dimen name="APKTOOL_DUMMY_1c3" />
+    <dimen name="APKTOOL_DUMMY_1c6" />
+    <dimen name="APKTOOL_DUMMY_1c7" />
+    <dimen name="APKTOOL_DUMMY_1c8" />
+    <dimen name="APKTOOL_DUMMY_1ca" />
+    <dimen name="APKTOOL_DUMMY_1cb" />
+    <dimen name="APKTOOL_DUMMY_1cc" />
+    <dimen name="APKTOOL_DUMMY_1cd" />
+    <dimen name="APKTOOL_DUMMY_1ce" />
+    <dimen name="APKTOOL_DUMMY_1cf" />
+    <dimen name="APKTOOL_DUMMY_1d0" />
+    <dimen name="APKTOOL_DUMMY_1d1" />
+    <dimen name="APKTOOL_DUMMY_1d2" />
+    <dimen name="APKTOOL_DUMMY_1d3" />
+    <dimen name="APKTOOL_DUMMY_1d4" />
+    <dimen name="APKTOOL_DUMMY_1d5" />
+    <dimen name="APKTOOL_DUMMY_1d6" />
+    <dimen name="APKTOOL_DUMMY_1d7" />
+    <dimen name="APKTOOL_DUMMY_1db" />
+    <dimen name="APKTOOL_DUMMY_1dd" />
+    <dimen name="APKTOOL_DUMMY_1e0" />
+    <dimen name="APKTOOL_DUMMY_1e1" />
+    <dimen name="APKTOOL_DUMMY_1e2" />
+    <dimen name="APKTOOL_DUMMY_1e5" />
+    <dimen name="APKTOOL_DUMMY_1ee" />
+    <dimen name="APKTOOL_DUMMY_1ef" />
+    <dimen name="APKTOOL_DUMMY_1f0" />
+    <dimen name="APKTOOL_DUMMY_1f1" />
+    <dimen name="APKTOOL_DUMMY_1f2" />
+    <dimen name="APKTOOL_DUMMY_1f3" />
+    <dimen name="APKTOOL_DUMMY_1f4" />
+    <dimen name="APKTOOL_DUMMY_1f5" />
+    <dimen name="APKTOOL_DUMMY_1f6" />
+    <dimen name="APKTOOL_DUMMY_1f7" />
+    <dimen name="APKTOOL_DUMMY_1f8" />
+    <dimen name="APKTOOL_DUMMY_1f9" />
+    <dimen name="APKTOOL_DUMMY_211" />
+    <dimen name="APKTOOL_DUMMY_215" />
+    <dimen name="APKTOOL_DUMMY_216" />
+    <dimen name="APKTOOL_DUMMY_218" />
+    <dimen name="APKTOOL_DUMMY_219" />
+    <dimen name="APKTOOL_DUMMY_21a" />
+    <dimen name="APKTOOL_DUMMY_241" />
+    <dimen name="APKTOOL_DUMMY_24c" />
+    <dimen name="APKTOOL_DUMMY_24d" />
+    <dimen name="APKTOOL_DUMMY_251" />
+    <dimen name="APKTOOL_DUMMY_252" />
+    <dimen name="APKTOOL_DUMMY_253" />
+    <dimen name="APKTOOL_DUMMY_25e" />
+    <dimen name="APKTOOL_DUMMY_25f" />
+    <dimen name="APKTOOL_DUMMY_265" />
+    <dimen name="APKTOOL_DUMMY_279" />
+    <dimen name="APKTOOL_DUMMY_293" />
+    <dimen name="APKTOOL_DUMMY_296" />
+    <dimen name="APKTOOL_DUMMY_297" />
+    <dimen name="APKTOOL_DUMMY_29a" />
+    <dimen name="APKTOOL_DUMMY_29c" />
+    <dimen name="APKTOOL_DUMMY_29e" />
+    <dimen name="APKTOOL_DUMMY_2a0" />
+    <dimen name="APKTOOL_DUMMY_2a6" />
+    <dimen name="APKTOOL_DUMMY_2a7" />
+    <dimen name="APKTOOL_DUMMY_2ac" />
+    <dimen name="APKTOOL_DUMMY_2ad" />
+    <dimen name="APKTOOL_DUMMY_2ae" />
+    <dimen name="APKTOOL_DUMMY_2af" />
+    <dimen name="APKTOOL_DUMMY_2b0" />
+    <dimen name="APKTOOL_DUMMY_2b1" />
+    <dimen name="APKTOOL_DUMMY_2b2" />
+    <dimen name="APKTOOL_DUMMY_2b3" />
+    <dimen name="APKTOOL_DUMMY_2b6" />
+    <dimen name="APKTOOL_DUMMY_2b7" />
+    <dimen name="APKTOOL_DUMMY_2b8" />
+    <dimen name="APKTOOL_DUMMY_2b9" />
+    <dimen name="APKTOOL_DUMMY_2ba" />
+    <dimen name="APKTOOL_DUMMY_2bb" />
+    <dimen name="APKTOOL_DUMMY_2bc" />
+    <dimen name="APKTOOL_DUMMY_2bd" />
+    <dimen name="APKTOOL_DUMMY_2c1" />
+    <dimen name="APKTOOL_DUMMY_2c7" />
+    <dimen name="APKTOOL_DUMMY_2cd" />
+    <dimen name="APKTOOL_DUMMY_2cf" />
+    <dimen name="APKTOOL_DUMMY_2de" />
+    <dimen name="APKTOOL_DUMMY_2df" />
+    <dimen name="APKTOOL_DUMMY_2e2" />
+    <dimen name="APKTOOL_DUMMY_2e3" />
+    <dimen name="APKTOOL_DUMMY_2eb" />
+    <dimen name="APKTOOL_DUMMY_2ed" />
+    <dimen name="APKTOOL_DUMMY_2ee" />
+    <dimen name="APKTOOL_DUMMY_2ef" />
+    <dimen name="APKTOOL_DUMMY_2f0" />
+    <dimen name="APKTOOL_DUMMY_2f1" />
+    <dimen name="APKTOOL_DUMMY_2f2" />
+    <dimen name="APKTOOL_DUMMY_2f3" />
+    <dimen name="APKTOOL_DUMMY_2f4" />
+    <dimen name="APKTOOL_DUMMY_2f5" />
+    <dimen name="APKTOOL_DUMMY_2f6" />
+    <dimen name="APKTOOL_DUMMY_2fc" />
+    <dimen name="APKTOOL_DUMMY_30d" />
+    <dimen name="APKTOOL_DUMMY_30e" />
+    <dimen name="APKTOOL_DUMMY_30f" />
+    <dimen name="APKTOOL_DUMMY_310" />
+    <dimen name="APKTOOL_DUMMY_311" />
+    <dimen name="APKTOOL_DUMMY_312" />
+    <dimen name="APKTOOL_DUMMY_315" />
+    <dimen name="APKTOOL_DUMMY_316" />
+    <dimen name="APKTOOL_DUMMY_319" />
+    <dimen name="APKTOOL_DUMMY_32d" />
+    <dimen name="APKTOOL_DUMMY_32f" />
+    <dimen name="APKTOOL_DUMMY_330" />
+    <dimen name="APKTOOL_DUMMY_331" />
+    <dimen name="APKTOOL_DUMMY_332" />
+    <dimen name="APKTOOL_DUMMY_33d" />
+    <dimen name="APKTOOL_DUMMY_33e" />
+    <dimen name="APKTOOL_DUMMY_33f" />
+    <dimen name="APKTOOL_DUMMY_344" />
+    <dimen name="APKTOOL_DUMMY_346" />
+    <dimen name="APKTOOL_DUMMY_34e" />
+    <dimen name="APKTOOL_DUMMY_34f" />
+    <dimen name="APKTOOL_DUMMY_350" />
+    <dimen name="APKTOOL_DUMMY_351" />
+    <dimen name="APKTOOL_DUMMY_352" />
+    <dimen name="APKTOOL_DUMMY_355" />
+    <dimen name="APKTOOL_DUMMY_364" />
+    <dimen name="APKTOOL_DUMMY_369" />
+    <dimen name="APKTOOL_DUMMY_38e" />
+    <dimen name="APKTOOL_DUMMY_38f" />
+    <dimen name="APKTOOL_DUMMY_390" />
+    <dimen name="APKTOOL_DUMMY_391" />
+    <dimen name="APKTOOL_DUMMY_392" />
+    <dimen name="APKTOOL_DUMMY_398" />
+    <dimen name="APKTOOL_DUMMY_3c4" />
+    <dimen name="APKTOOL_DUMMY_3d4" />
+    <dimen name="APKTOOL_DUMMY_3d7" />
+    <dimen name="APKTOOL_DUMMY_3d8" />
+    <dimen name="APKTOOL_DUMMY_3da" />
+    <dimen name="APKTOOL_DUMMY_3e2" />
+    <dimen name="APKTOOL_DUMMY_3e3" />
+    <dimen name="APKTOOL_DUMMY_3f3" />
+    <dimen name="APKTOOL_DUMMY_3f4" />
+    <dimen name="APKTOOL_DUMMY_3f5" />
+    <dimen name="APKTOOL_DUMMY_3f6" />
+    <dimen name="APKTOOL_DUMMY_3f7" />
+    <dimen name="APKTOOL_DUMMY_3f8" />
+    <dimen name="APKTOOL_DUMMY_3f9" />
+    <dimen name="APKTOOL_DUMMY_3fa" />
+    <dimen name="APKTOOL_DUMMY_3fb" />
+    <dimen name="APKTOOL_DUMMY_3fc" />
+    <dimen name="APKTOOL_DUMMY_3fd" />
+    <dimen name="APKTOOL_DUMMY_3fe" />
+    <dimen name="APKTOOL_DUMMY_3ff" />
+    <dimen name="APKTOOL_DUMMY_400" />
+    <dimen name="APKTOOL_DUMMY_401" />
+    <dimen name="APKTOOL_DUMMY_402" />
+    <dimen name="APKTOOL_DUMMY_403" />
+    <dimen name="APKTOOL_DUMMY_404" />
+    <dimen name="APKTOOL_DUMMY_405" />
+    <dimen name="APKTOOL_DUMMY_406" />
+    <dimen name="APKTOOL_DUMMY_407" />
+    <dimen name="APKTOOL_DUMMY_408" />
+    <dimen name="APKTOOL_DUMMY_409" />
+    <dimen name="APKTOOL_DUMMY_40a" />
+    <dimen name="APKTOOL_DUMMY_40b" />
+    <dimen name="APKTOOL_DUMMY_40c" />
+    <dimen name="APKTOOL_DUMMY_40d" />
+    <dimen name="APKTOOL_DUMMY_40e" />
+    <dimen name="APKTOOL_DUMMY_40f" />
+    <dimen name="APKTOOL_DUMMY_410" />
+    <dimen name="APKTOOL_DUMMY_416" />
+    <dimen name="APKTOOL_DUMMY_417" />
+    <dimen name="APKTOOL_DUMMY_418" />
+    <dimen name="APKTOOL_DUMMY_41b" />
+    <dimen name="APKTOOL_DUMMY_41c" />
+    <dimen name="APKTOOL_DUMMY_41d" />
+    <dimen name="APKTOOL_DUMMY_431" />
+    <dimen name="APKTOOL_DUMMY_435" />
+    <dimen name="APKTOOL_DUMMY_436" />
+    <dimen name="APKTOOL_DUMMY_437" />
+    <dimen name="APKTOOL_DUMMY_438" />
+    <dimen name="APKTOOL_DUMMY_439" />
+    <dimen name="APKTOOL_DUMMY_43b" />
+    <dimen name="APKTOOL_DUMMY_43c" />
+    <dimen name="APKTOOL_DUMMY_43e" />
+    <dimen name="APKTOOL_DUMMY_442" />
+    <dimen name="APKTOOL_DUMMY_445" />
+    <dimen name="APKTOOL_DUMMY_450" />
+    <dimen name="APKTOOL_DUMMY_454" />
+    <dimen name="APKTOOL_DUMMY_45a" />
+    <dimen name="APKTOOL_DUMMY_45c" />
+    <dimen name="APKTOOL_DUMMY_45d" />
+    <dimen name="APKTOOL_DUMMY_45e" />
+    <dimen name="APKTOOL_DUMMY_45f" />
+    <dimen name="APKTOOL_DUMMY_460" />
+    <dimen name="APKTOOL_DUMMY_461" />
+    <dimen name="APKTOOL_DUMMY_462" />
+    <dimen name="APKTOOL_DUMMY_463" />
+    <dimen name="APKTOOL_DUMMY_46b" />
+    <dimen name="APKTOOL_DUMMY_46c" />
+    <dimen name="APKTOOL_DUMMY_46d" />
+    <dimen name="APKTOOL_DUMMY_46f" />
+    <dimen name="APKTOOL_DUMMY_471" />
+    <dimen name="APKTOOL_DUMMY_474" />
+    <dimen name="APKTOOL_DUMMY_47a" />
+    <dimen name="APKTOOL_DUMMY_47b" />
+    <dimen name="APKTOOL_DUMMY_47c" />
+    <dimen name="APKTOOL_DUMMY_47d" />
+    <dimen name="APKTOOL_DUMMY_485" />
+    <dimen name="APKTOOL_DUMMY_48e" />
+    <dimen name="APKTOOL_DUMMY_48f" />
+    <dimen name="APKTOOL_DUMMY_490" />
+    <dimen name="APKTOOL_DUMMY_491" />
+    <dimen name="APKTOOL_DUMMY_492" />
+    <dimen name="APKTOOL_DUMMY_493" />
+    <dimen name="APKTOOL_DUMMY_494" />
+    <dimen name="APKTOOL_DUMMY_495" />
+    <dimen name="APKTOOL_DUMMY_496" />
+    <dimen name="APKTOOL_DUMMY_497" />
+    <dimen name="APKTOOL_DUMMY_498" />
+    <dimen name="APKTOOL_DUMMY_499" />
+    <dimen name="APKTOOL_DUMMY_4ae" />
+    <dimen name="APKTOOL_DUMMY_4b0" />
+    <dimen name="APKTOOL_DUMMY_4b2" />
+    <dimen name="APKTOOL_DUMMY_4b3" />
+    <dimen name="APKTOOL_DUMMY_4b4" />
+    <dimen name="APKTOOL_DUMMY_4b5" />
+    <dimen name="APKTOOL_DUMMY_4b6" />
+    <dimen name="APKTOOL_DUMMY_4b7" />
+    <dimen name="APKTOOL_DUMMY_4b8" />
+    <dimen name="APKTOOL_DUMMY_4b9" />
+    <dimen name="APKTOOL_DUMMY_4ba" />
+    <dimen name="APKTOOL_DUMMY_4bb" />
+    <dimen name="APKTOOL_DUMMY_4bc" />
+    <dimen name="APKTOOL_DUMMY_4bd" />
+    <dimen name="APKTOOL_DUMMY_4be" />
+    <dimen name="APKTOOL_DUMMY_4bf" />
+    <dimen name="APKTOOL_DUMMY_4c0" />
+    <dimen name="APKTOOL_DUMMY_4c1" />
+    <dimen name="APKTOOL_DUMMY_4c7" />
+    <dimen name="APKTOOL_DUMMY_4c8" />
+    <dimen name="APKTOOL_DUMMY_4c9" />
+    <dimen name="APKTOOL_DUMMY_4ca" />
+    <dimen name="APKTOOL_DUMMY_4cb" />
+    <dimen name="APKTOOL_DUMMY_4cc" />
+    <dimen name="APKTOOL_DUMMY_4cd" />
+    <dimen name="APKTOOL_DUMMY_4ce" />
+    <dimen name="APKTOOL_DUMMY_4cf" />
+    <dimen name="APKTOOL_DUMMY_4d0" />
+    <dimen name="APKTOOL_DUMMY_4d1" />
+    <dimen name="APKTOOL_DUMMY_4d4" />
+    <dimen name="APKTOOL_DUMMY_4d5" />
+    <dimen name="APKTOOL_DUMMY_4d6" />
+    <dimen name="APKTOOL_DUMMY_4dc" />
+    <dimen name="APKTOOL_DUMMY_4dd" />
+    <dimen name="APKTOOL_DUMMY_4e0" />
+    <dimen name="APKTOOL_DUMMY_4e2" />
+    <dimen name="APKTOOL_DUMMY_4e3" />
+    <dimen name="APKTOOL_DUMMY_4e5" />
+    <dimen name="APKTOOL_DUMMY_4e6" />
+    <dimen name="APKTOOL_DUMMY_4eb" />
+    <dimen name="APKTOOL_DUMMY_4f2" />
+    <dimen name="APKTOOL_DUMMY_4f5" />
+    <dimen name="APKTOOL_DUMMY_4fc" />
+    <dimen name="APKTOOL_DUMMY_501" />
+    <dimen name="APKTOOL_DUMMY_503" />
+    <dimen name="APKTOOL_DUMMY_504" />
+    <dimen name="APKTOOL_DUMMY_505" />
+    <dimen name="APKTOOL_DUMMY_506" />
+    <dimen name="APKTOOL_DUMMY_507" />
+    <dimen name="APKTOOL_DUMMY_50e" />
+    <dimen name="APKTOOL_DUMMY_50f" />
+    <dimen name="APKTOOL_DUMMY_510" />
+    <dimen name="APKTOOL_DUMMY_511" />
+    <dimen name="APKTOOL_DUMMY_512" />
+    <dimen name="APKTOOL_DUMMY_515" />
+    <dimen name="APKTOOL_DUMMY_516" />
+    <dimen name="APKTOOL_DUMMY_517" />
+    <dimen name="APKTOOL_DUMMY_518" />
+    <dimen name="APKTOOL_DUMMY_519" />
+    <dimen name="APKTOOL_DUMMY_51a" />
+    <dimen name="APKTOOL_DUMMY_51b" />
+    <dimen name="APKTOOL_DUMMY_51c" />
+    <dimen name="APKTOOL_DUMMY_51d" />
+    <dimen name="APKTOOL_DUMMY_51e" />
+    <dimen name="APKTOOL_DUMMY_51f" />
+    <dimen name="APKTOOL_DUMMY_520" />
+    <dimen name="APKTOOL_DUMMY_521" />
+    <dimen name="APKTOOL_DUMMY_522" />
+    <dimen name="APKTOOL_DUMMY_523" />
+    <dimen name="APKTOOL_DUMMY_524" />
+    <dimen name="APKTOOL_DUMMY_525" />
+    <dimen name="APKTOOL_DUMMY_526" />
+    <dimen name="APKTOOL_DUMMY_52e" />
+    <dimen name="APKTOOL_DUMMY_531" />
+    <dimen name="APKTOOL_DUMMY_533" />
+    <dimen name="APKTOOL_DUMMY_536" />
+    <dimen name="APKTOOL_DUMMY_54c" />
+    <dimen name="APKTOOL_DUMMY_54d" />
+    <dimen name="APKTOOL_DUMMY_54e" />
+    <dimen name="APKTOOL_DUMMY_553" />
+    <dimen name="APKTOOL_DUMMY_556" />
+    <dimen name="APKTOOL_DUMMY_557" />
+    <dimen name="APKTOOL_DUMMY_558" />
+    <dimen name="APKTOOL_DUMMY_559" />
+    <dimen name="APKTOOL_DUMMY_55a" />
+    <dimen name="APKTOOL_DUMMY_55b" />
+    <dimen name="APKTOOL_DUMMY_55c" />
+    <dimen name="APKTOOL_DUMMY_55d" />
+    <dimen name="APKTOOL_DUMMY_55e" />
+    <dimen name="APKTOOL_DUMMY_55f" />
+    <dimen name="APKTOOL_DUMMY_560" />
+    <dimen name="APKTOOL_DUMMY_561" />
+    <dimen name="APKTOOL_DUMMY_562" />
+    <dimen name="APKTOOL_DUMMY_563" />
+    <dimen name="APKTOOL_DUMMY_564" />
+    <dimen name="APKTOOL_DUMMY_565" />
+    <dimen name="APKTOOL_DUMMY_56b" />
+    <dimen name="APKTOOL_DUMMY_56c" />
+    <dimen name="APKTOOL_DUMMY_56d" />
+    <dimen name="APKTOOL_DUMMY_573" />
+    <dimen name="APKTOOL_DUMMY_574" />
+    <dimen name="APKTOOL_DUMMY_57b" />
+    <dimen name="APKTOOL_DUMMY_57c" />
+    <dimen name="APKTOOL_DUMMY_57d" />
+    <dimen name="APKTOOL_DUMMY_57f" />
+    <dimen name="APKTOOL_DUMMY_580" />
+    <dimen name="APKTOOL_DUMMY_581" />
+    <dimen name="APKTOOL_DUMMY_582" />
+    <dimen name="APKTOOL_DUMMY_584" />
+    <dimen name="APKTOOL_DUMMY_585" />
+    <dimen name="APKTOOL_DUMMY_587" />
+    <dimen name="APKTOOL_DUMMY_588" />
+    <dimen name="APKTOOL_DUMMY_58a" />
+    <dimen name="APKTOOL_DUMMY_58f" />
+    <dimen name="APKTOOL_DUMMY_590" />
+    <dimen name="APKTOOL_DUMMY_591" />
+    <dimen name="APKTOOL_DUMMY_594" />
+    <dimen name="APKTOOL_DUMMY_597" />
+    <dimen name="APKTOOL_DUMMY_598" />
+    <dimen name="APKTOOL_DUMMY_5a0" />
+    <dimen name="APKTOOL_DUMMY_5a5" />
+    <dimen name="APKTOOL_DUMMY_5a7" />
+    <dimen name="APKTOOL_DUMMY_5aa" />
+    <dimen name="APKTOOL_DUMMY_5ab" />
+    <dimen name="APKTOOL_DUMMY_5ac" />
+    <dimen name="APKTOOL_DUMMY_5ad" />
+    <dimen name="APKTOOL_DUMMY_5af" />
+    <dimen name="APKTOOL_DUMMY_5b0" />
+    <dimen name="APKTOOL_DUMMY_5b4" />
+    <dimen name="APKTOOL_DUMMY_5b6" />
+    <dimen name="APKTOOL_DUMMY_5b7" />
+    <dimen name="APKTOOL_DUMMY_5b8" />
+    <dimen name="APKTOOL_DUMMY_5b9" />
+    <dimen name="APKTOOL_DUMMY_5ba" />
+    <dimen name="APKTOOL_DUMMY_5bb" />
+    <dimen name="APKTOOL_DUMMY_5bc" />
+    <dimen name="APKTOOL_DUMMY_5bd" />
+    <dimen name="APKTOOL_DUMMY_5be" />
+    <dimen name="APKTOOL_DUMMY_5bf" />
+    <dimen name="APKTOOL_DUMMY_5c0" />
+    <dimen name="APKTOOL_DUMMY_5c1" />
+    <dimen name="APKTOOL_DUMMY_5c2" />
+    <dimen name="APKTOOL_DUMMY_5c3" />
+    <dimen name="APKTOOL_DUMMY_5c4" />
+    <dimen name="APKTOOL_DUMMY_5c5" />
+    <dimen name="APKTOOL_DUMMY_5c6" />
+    <dimen name="APKTOOL_DUMMY_5c7" />
+    <dimen name="APKTOOL_DUMMY_5c8" />
+    <dimen name="APKTOOL_DUMMY_5c9" />
+    <dimen name="APKTOOL_DUMMY_5ca" />
+    <dimen name="APKTOOL_DUMMY_5cb" />
+    <dimen name="APKTOOL_DUMMY_5cd" />
+    <dimen name="APKTOOL_DUMMY_5ce" />
+    <dimen name="APKTOOL_DUMMY_5cf" />
+    <dimen name="APKTOOL_DUMMY_5d0" />
+    <dimen name="APKTOOL_DUMMY_5d1" />
+    <dimen name="APKTOOL_DUMMY_5d2" />
+    <dimen name="APKTOOL_DUMMY_5d3" />
+    <dimen name="APKTOOL_DUMMY_5d4" />
+    <dimen name="APKTOOL_DUMMY_5d5" />
+    <dimen name="APKTOOL_DUMMY_5d6" />
+    <dimen name="APKTOOL_DUMMY_5d7" />
+    <dimen name="APKTOOL_DUMMY_5d8" />
+    <dimen name="APKTOOL_DUMMY_5de" />
+    <dimen name="APKTOOL_DUMMY_5df" />
+    <dimen name="APKTOOL_DUMMY_5e0" />
+    <dimen name="APKTOOL_DUMMY_5e5" />
+    <dimen name="APKTOOL_DUMMY_5e6" />
+    <dimen name="APKTOOL_DUMMY_5e7" />
+    <dimen name="APKTOOL_DUMMY_5e8" />
+    <dimen name="APKTOOL_DUMMY_5e9" />
+    <dimen name="APKTOOL_DUMMY_5ea" />
+    <dimen name="APKTOOL_DUMMY_5eb" />
+    <dimen name="APKTOOL_DUMMY_5ec" />
+    <dimen name="APKTOOL_DUMMY_5ee" />
+    <dimen name="APKTOOL_DUMMY_5ef" />
+    <dimen name="APKTOOL_DUMMY_5f0" />
+    <dimen name="APKTOOL_DUMMY_5f1" />
+    <dimen name="APKTOOL_DUMMY_5f2" />
+    <dimen name="APKTOOL_DUMMY_5f3" />
+    <dimen name="APKTOOL_DUMMY_5f4" />
+    <dimen name="APKTOOL_DUMMY_5f5" />
+    <dimen name="APKTOOL_DUMMY_5f6" />
+    <dimen name="APKTOOL_DUMMY_5f7" />
+    <dimen name="APKTOOL_DUMMY_5f8" />
+    <dimen name="APKTOOL_DUMMY_5f9" />
+    <dimen name="APKTOOL_DUMMY_5fa" />
+    <dimen name="APKTOOL_DUMMY_5fb" />
+    <dimen name="APKTOOL_DUMMY_5fc" />
+    <dimen name="APKTOOL_DUMMY_5fd" />
+    <dimen name="APKTOOL_DUMMY_5fe" />
+    <dimen name="APKTOOL_DUMMY_601" />
+    <dimen name="APKTOOL_DUMMY_602" />
+    <dimen name="APKTOOL_DUMMY_604" />
+    <dimen name="APKTOOL_DUMMY_605" />
+    <dimen name="APKTOOL_DUMMY_607" />
+    <dimen name="APKTOOL_DUMMY_60a" />
+    <dimen name="APKTOOL_DUMMY_60d" />
+    <dimen name="APKTOOL_DUMMY_60e" />
+    <dimen name="APKTOOL_DUMMY_613" />
+    <dimen name="APKTOOL_DUMMY_616" />
+    <dimen name="APKTOOL_DUMMY_617" />
+    <dimen name="APKTOOL_DUMMY_618" />
+    <dimen name="APKTOOL_DUMMY_619" />
+    <dimen name="APKTOOL_DUMMY_622" />
+    <dimen name="APKTOOL_DUMMY_625" />
+    <dimen name="APKTOOL_DUMMY_626" />
+    <dimen name="APKTOOL_DUMMY_627" />
+    <dimen name="APKTOOL_DUMMY_628" />
+    <dimen name="APKTOOL_DUMMY_629" />
+    <dimen name="APKTOOL_DUMMY_62a" />
+    <dimen name="APKTOOL_DUMMY_62b" />
+    <dimen name="APKTOOL_DUMMY_62c" />
+    <dimen name="APKTOOL_DUMMY_630" />
+    <dimen name="APKTOOL_DUMMY_632" />
+    <dimen name="APKTOOL_DUMMY_633" />
+    <dimen name="APKTOOL_DUMMY_635" />
+    <dimen name="APKTOOL_DUMMY_636" />
+    <dimen name="APKTOOL_DUMMY_637" />
+    <dimen name="APKTOOL_DUMMY_638" />
+    <dimen name="APKTOOL_DUMMY_639" />
+    <dimen name="APKTOOL_DUMMY_63a" />
+    <dimen name="APKTOOL_DUMMY_63b" />
+    <dimen name="APKTOOL_DUMMY_63f" />
+    <dimen name="APKTOOL_DUMMY_640" />
+    <dimen name="APKTOOL_DUMMY_641" />
+    <dimen name="APKTOOL_DUMMY_642" />
+    <dimen name="APKTOOL_DUMMY_643" />
+    <dimen name="APKTOOL_DUMMY_644" />
+    <dimen name="APKTOOL_DUMMY_645" />
+    <dimen name="APKTOOL_DUMMY_646" />
+    <dimen name="APKTOOL_DUMMY_647" />
+    <dimen name="APKTOOL_DUMMY_648" />
+    <dimen name="APKTOOL_DUMMY_649" />
+    <dimen name="APKTOOL_DUMMY_64a" />
+    <dimen name="APKTOOL_DUMMY_64b" />
+    <dimen name="APKTOOL_DUMMY_64c" />
+    <dimen name="APKTOOL_DUMMY_64d" />
+    <dimen name="APKTOOL_DUMMY_64e" />
+    <dimen name="APKTOOL_DUMMY_64f" />
+    <dimen name="APKTOOL_DUMMY_650" />
+    <dimen name="APKTOOL_DUMMY_653" />
+    <dimen name="APKTOOL_DUMMY_654" />
+    <dimen name="APKTOOL_DUMMY_65a" />
+    <dimen name="APKTOOL_DUMMY_65b" />
+    <dimen name="APKTOOL_DUMMY_65c" />
+    <dimen name="APKTOOL_DUMMY_65d" />
+    <dimen name="APKTOOL_DUMMY_65e" />
+    <dimen name="APKTOOL_DUMMY_65f" />
+    <dimen name="APKTOOL_DUMMY_660" />
+    <dimen name="APKTOOL_DUMMY_661" />
+    <dimen name="APKTOOL_DUMMY_662" />
+    <dimen name="APKTOOL_DUMMY_663" />
+    <dimen name="APKTOOL_DUMMY_664" />
+    <dimen name="APKTOOL_DUMMY_665" />
+    <dimen name="APKTOOL_DUMMY_66a" />
+    <dimen name="APKTOOL_DUMMY_66b" />
+    <dimen name="APKTOOL_DUMMY_670" />
+    <dimen name="APKTOOL_DUMMY_671" />
+    <dimen name="APKTOOL_DUMMY_673" />
+    <dimen name="APKTOOL_DUMMY_676" />
+    <dimen name="APKTOOL_DUMMY_677" />
+    <dimen name="APKTOOL_DUMMY_679" />
+    <dimen name="APKTOOL_DUMMY_67a" />
+    <dimen name="APKTOOL_DUMMY_67b" />
+    <dimen name="APKTOOL_DUMMY_67c" />
+    <dimen name="APKTOOL_DUMMY_67e" />
+    <dimen name="APKTOOL_DUMMY_67f" />
+    <dimen name="APKTOOL_DUMMY_681" />
+    <dimen name="APKTOOL_DUMMY_687" />
+    <dimen name="APKTOOL_DUMMY_689" />
+    <dimen name="APKTOOL_DUMMY_68b" />
+    <dimen name="APKTOOL_DUMMY_68c" />
+    <dimen name="APKTOOL_DUMMY_68d" />
+    <dimen name="APKTOOL_DUMMY_68e" />
+    <dimen name="APKTOOL_DUMMY_68f" />
+    <dimen name="APKTOOL_DUMMY_692" />
+    <dimen name="APKTOOL_DUMMY_693" />
+    <dimen name="APKTOOL_DUMMY_694" />
+    <dimen name="APKTOOL_DUMMY_695" />
+    <dimen name="APKTOOL_DUMMY_696" />
+    <dimen name="APKTOOL_DUMMY_697" />
+    <dimen name="APKTOOL_DUMMY_698" />
+    <dimen name="APKTOOL_DUMMY_699" />
+    <dimen name="APKTOOL_DUMMY_69a" />
+    <dimen name="APKTOOL_DUMMY_69b" />
+    <dimen name="APKTOOL_DUMMY_69c" />
+    <dimen name="APKTOOL_DUMMY_69d" />
+    <dimen name="APKTOOL_DUMMY_69e" />
+    <dimen name="APKTOOL_DUMMY_69f" />
+    <dimen name="APKTOOL_DUMMY_6a0" />
+    <dimen name="APKTOOL_DUMMY_6a1" />
+    <dimen name="APKTOOL_DUMMY_6a2" />
+    <dimen name="APKTOOL_DUMMY_6a3" />
+    <dimen name="APKTOOL_DUMMY_6a4" />
+    <dimen name="APKTOOL_DUMMY_6a5" />
+    <dimen name="APKTOOL_DUMMY_6a6" />
+    <dimen name="APKTOOL_DUMMY_6a7" />
+    <dimen name="APKTOOL_DUMMY_6a8" />
+    <dimen name="APKTOOL_DUMMY_6a9" />
+    <dimen name="APKTOOL_DUMMY_6aa" />
+    <dimen name="APKTOOL_DUMMY_6ab" />
+    <dimen name="APKTOOL_DUMMY_6af" />
+    <dimen name="APKTOOL_DUMMY_6b0" />
+    <dimen name="APKTOOL_DUMMY_6b1" />
+    <dimen name="APKTOOL_DUMMY_6b2" />
+    <dimen name="APKTOOL_DUMMY_6b5" />
+    <dimen name="APKTOOL_DUMMY_6b8" />
+    <dimen name="APKTOOL_DUMMY_6ba" />
+    <dimen name="APKTOOL_DUMMY_6bd" />
+    <dimen name="APKTOOL_DUMMY_6bf" />
+    <dimen name="APKTOOL_DUMMY_6c0" />
+    <dimen name="APKTOOL_DUMMY_6c1" />
+    <dimen name="APKTOOL_DUMMY_6c3" />
+    <dimen name="APKTOOL_DUMMY_6c5" />
+    <dimen name="APKTOOL_DUMMY_6c9" />
+    <dimen name="APKTOOL_DUMMY_6cb" />
+    <dimen name="APKTOOL_DUMMY_6cc" />
+    <dimen name="APKTOOL_DUMMY_6ce" />
+    <dimen name="APKTOOL_DUMMY_6cf" />
+    <dimen name="APKTOOL_DUMMY_6d0" />
+    <dimen name="APKTOOL_DUMMY_6d1" />
+    <dimen name="APKTOOL_DUMMY_6d2" />
+    <dimen name="APKTOOL_DUMMY_6d5" />
+    <dimen name="APKTOOL_DUMMY_6d6" />
+    <dimen name="APKTOOL_DUMMY_6d8" />
+    <dimen name="APKTOOL_DUMMY_6d9" />
+    <dimen name="APKTOOL_DUMMY_6da" />
+    <dimen name="APKTOOL_DUMMY_6db" />
+    <dimen name="APKTOOL_DUMMY_6dc" />
+    <dimen name="APKTOOL_DUMMY_6dd" />
+    <dimen name="APKTOOL_DUMMY_6de" />
+    <dimen name="APKTOOL_DUMMY_6df" />
+    <dimen name="APKTOOL_DUMMY_6e0" />
+    <dimen name="APKTOOL_DUMMY_6e2" />
+    <dimen name="APKTOOL_DUMMY_6e4" />
+    <dimen name="APKTOOL_DUMMY_6e5" />
+    <dimen name="APKTOOL_DUMMY_6e6" />
+    <dimen name="APKTOOL_DUMMY_6e7" />
+    <dimen name="APKTOOL_DUMMY_6e8" />
+    <dimen name="APKTOOL_DUMMY_6ec" />
+    <dimen name="APKTOOL_DUMMY_6ed" />
+    <dimen name="APKTOOL_DUMMY_6f0" />
+    <dimen name="APKTOOL_DUMMY_6f2" />
+    <dimen name="APKTOOL_DUMMY_6f3" />
+    <dimen name="APKTOOL_DUMMY_6f5" />
+    <dimen name="APKTOOL_DUMMY_6f6" />
+    <dimen name="APKTOOL_DUMMY_6f8" />
+    <dimen name="APKTOOL_DUMMY_6f9" />
+    <dimen name="APKTOOL_DUMMY_6fa" />
+    <dimen name="APKTOOL_DUMMY_6fc" />
+    <dimen name="APKTOOL_DUMMY_6fd" />
+    <dimen name="APKTOOL_DUMMY_6fe" />
+    <dimen name="APKTOOL_DUMMY_6ff" />
+    <dimen name="APKTOOL_DUMMY_700" />
+    <dimen name="APKTOOL_DUMMY_702" />
+    <dimen name="APKTOOL_DUMMY_704" />
+    <dimen name="APKTOOL_DUMMY_709" />
+    <dimen name="APKTOOL_DUMMY_70b" />
+    <dimen name="APKTOOL_DUMMY_70d" />
+    <dimen name="APKTOOL_DUMMY_70e" />
+    <dimen name="APKTOOL_DUMMY_70f" />
+    <dimen name="APKTOOL_DUMMY_710" />
+    <dimen name="APKTOOL_DUMMY_711" />
+    <dimen name="APKTOOL_DUMMY_715" />
+    <dimen name="APKTOOL_DUMMY_719" />
+    <dimen name="APKTOOL_DUMMY_71a" />
+    <dimen name="APKTOOL_DUMMY_71b" />
+    <dimen name="APKTOOL_DUMMY_71c" />
+    <dimen name="APKTOOL_DUMMY_71d" />
+    <dimen name="APKTOOL_DUMMY_71e" />
+    <dimen name="APKTOOL_DUMMY_722" />
+    <dimen name="APKTOOL_DUMMY_750" />
+    <dimen name="APKTOOL_DUMMY_752" />
+    <dimen name="APKTOOL_DUMMY_753" />
+    <dimen name="APKTOOL_DUMMY_754" />
+    <dimen name="APKTOOL_DUMMY_755" />
+    <dimen name="APKTOOL_DUMMY_757" />
+    <dimen name="APKTOOL_DUMMY_758" />
+    <dimen name="APKTOOL_DUMMY_759" />
+    <dimen name="APKTOOL_DUMMY_75a" />
+    <dimen name="APKTOOL_DUMMY_75b" />
+    <dimen name="APKTOOL_DUMMY_75c" />
+    <dimen name="APKTOOL_DUMMY_75d" />
+    <dimen name="APKTOOL_DUMMY_760" />
+    <dimen name="APKTOOL_DUMMY_761" />
+    <dimen name="APKTOOL_DUMMY_766" />
+    <dimen name="APKTOOL_DUMMY_767" />
+    <dimen name="APKTOOL_DUMMY_768" />
+    <dimen name="APKTOOL_DUMMY_769" />
+    <dimen name="APKTOOL_DUMMY_76a" />
+    <dimen name="APKTOOL_DUMMY_76b" />
+    <dimen name="APKTOOL_DUMMY_76c" />
+    <dimen name="APKTOOL_DUMMY_77d" />
+    <dimen name="APKTOOL_DUMMY_786" />
+</resources>

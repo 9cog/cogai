@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:top="4dp" android:bottom="4dp" android:start="16dp" android:end="16dp">
+        <shape>
+            <size android:height="40dp" android:width="32dp"/>
+            <solid android:color="@color/settingslib_materialColorSurfaceContainerHighest"/>
+            <corners android:radius="100dp"/>
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="24dp" android:width="24dp" android:top="4dp" android:bottom="4dp" android:start="16dp" android:end="16dp">
+        <vector android:tint="@color/settingslib_materialColorOnSurfaceVariant" android:height="24dp" android:width="24dp" android:autoMirrored="true" android:viewportWidth="960" android:viewportHeight="960">
+            <path android:fillColor="@android:color/white" android:pathData="M313,520L537,744L480,800L160,480L480,160L537,216L313,440L800,440L800,520L313,520Z"/>
+        </vector>
+    </item>
+</layer-list>

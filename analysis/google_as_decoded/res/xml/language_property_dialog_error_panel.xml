@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/language_download_error_info" android:background="@drawable/bg_language_property_size_panel" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/language_dialog_title_padding" android:layout_marginBottom="@dimen/language_dialog_item_padding" android:baselineAligned="false" android:layout_marginStart="@dimen/auto_translate_setting_inter_padding" android:layout_marginEnd="@dimen/auto_translate_setting_inter_padding">
+        <RelativeLayout android:layout_gravity="center_vertical" android:layout_width="@dimen/default_touch_target" android:layout_height="@dimen/default_touch_target">
+            <ImageView android:layout_width="@dimen/language_dialog_image_dimen" android:layout_height="@dimen/language_dialog_image_dimen" android:src="@drawable/quantum_gm_ic_report_problem_vd_theme_24" android:tint="@color/error_icon_color" android:layout_centerInParent="true" android:importantForAccessibility="no" />
+        </RelativeLayout>
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="@dimen/auto_translate_setting_inter_padding" android:layout_marginBottom="@dimen/auto_translate_setting_inter_padding" android:layout_weight="1.0" android:layout_marginEnd="@dimen/auto_translate_setting_inter_padding">
+            <TextView android:textSize="@dimen/language_dialog_language_size_text_size" android:textColor="?android:textColorPrimary" android:id="@id/language_error_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/can_not_download_label" />
+            <TextView android:textSize="@dimen/language_dialog_info_text_size" android:textColor="?android:textColorSecondary" android:id="@id/language_error_description" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/check_connection_description" />
+        </LinearLayout>
+    </LinearLayout>
+</merge>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="one">%d užblokuota programa</item>
+        <item quantity="few">%d užblokuotos programos</item>
+        <item quantity="many">%d užblokuotos programos</item>
+        <item quantity="other">%d užblokuotų programų</item>
+    </plurals>
+    <plurals name="survey_star_rating">
+        <item quantity="one">%1$d žvaigždutė iš %2$d</item>
+        <item quantity="few">%1$d žvaigždutės iš %2$d</item>
+        <item quantity="many">%1$d žvaigždutės iš %2$d</item>
+        <item quantity="other">%1$d žvaigždučių iš %2$d</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="one">Subtitrai %d kalba</item>
+        <item quantity="few">Subtitrai %d kalbomis</item>
+        <item quantity="many">Subtitrai %d kalbos</item>
+        <item quantity="other">Subtitrai %d kalbų</item>
+    </plurals>
+</resources>

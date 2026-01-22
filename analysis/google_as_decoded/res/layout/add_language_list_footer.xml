@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/language_to_translate_footer" android:background="?android:selectableItemBackground" android:clickable="true" android:layout_width="fill_parent" android:layout_height="@dimen/default_touch_target" android:layout_marginTop="@dimen/language_dialog_title_top_padding"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="?android:textAppearanceListItem" android:textColor="?android:textColorPrimary" android:layout_gravity="center_vertical" android:id="@id/add_language_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/add_language_label" android:singleLine="true" android:drawablePadding="@dimen/auto_translate_setting_drawable_text_padding" android:drawableStart="@drawable/quantum_gm_ic_add_gm_grey_24" android:paddingStart="?android:listPreferredItemPaddingStart" android:paddingEnd="?android:listPreferredItemPaddingEnd" android:drawableTint="?android:textColorPrimary" />
+</LinearLayout>

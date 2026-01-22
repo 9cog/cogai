@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:paddingTop="4dp" android:paddingBottom="4dp" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="4dp" android:paddingEnd="4dp">
+    <LinearLayout android:orientation="horizontal" android:background="@drawable/suggestion_chip" android:layout_width="wrap_content" android:layout_height="56dp" android:paddingStart="12dp" android:paddingEnd="12dp" android:elevation="4dp">
+        <ImageView android:layout_gravity="center" android:id="@+id/suggestion_icon" android:layout_width="24dp" android:layout_height="24dp" android:tint="?attr/colorSuggestionIconTint" android:contentDescription="@string/autofill_suggestion_icon"/>
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:paddingStart="8dp" android:paddingEnd="20dp">
+            <TextView android:ellipsize="end" android:gravity="center_vertical" android:id="@+id/suggestion_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" style="@style/EntityTitle"/>
+            <TextView android:ellipsize="end" android:gravity="center_vertical" android:id="@+id/suggestion_attribution" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" style="@style/EntityAttribution"/>
+        </LinearLayout>
+        <ImageView android:layout_gravity="center" android:id="@+id/suggestion_dismiss" android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/quantum_ic_clear_white_24" android:tint="?attr/colorDismissIconTint" android:contentDescription="@string/dismiss_autofill_suggestion"/>
+    </LinearLayout>
+</FrameLayout>

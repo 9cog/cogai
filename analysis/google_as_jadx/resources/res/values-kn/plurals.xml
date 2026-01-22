@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="one">%d ನಿರ್ಬಂಧಿಸಲಾದ ಆ್ಯಪ್‌ಗಳು</item>
+        <item quantity="other">%d ನಿರ್ಬಂಧಿಸಲಾದ ಆ್ಯಪ್‌ಗಳು</item>
+    </plurals>
+    <plurals name="survey_star_rating">
+        <item quantity="one">%2$d ರಲ್ಲಿ %1$d ಸ್ಟಾರ್‌ಗಳು</item>
+        <item quantity="other">%2$d ರಲ್ಲಿ %1$d ಸ್ಟಾರ್‌ಗಳು</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="one">%d ಭಾಷೆಗಳಲ್ಲಿ ಕ್ಯಾಪ್ಶನ್‌ಗಳು</item>
+        <item quantity="other">%d ಭಾಷೆಗಳಲ್ಲಿ ಕ್ಯಾಪ್ಶನ್‌ಗಳು</item>
+    </plurals>
+</resources>

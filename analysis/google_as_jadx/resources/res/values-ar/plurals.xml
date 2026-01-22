@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="zero">%d تطبيق محظور</item>
+        <item quantity="one">تطبيق واحد (%d) محظور</item>
+        <item quantity="two">تطبيقان (%d) محظوران</item>
+        <item quantity="few">%d تطبيقات محظورة</item>
+        <item quantity="many">%d تطبيقًا محظورًا</item>
+        <item quantity="other">%d تطبيق محظور</item>
+    </plurals>
+    <plurals name="survey_star_rating">
+        <item quantity="zero">%1$d نجمة من أصل %2$d</item>
+        <item quantity="one">نجمة واحدة (%1$d) من أصل %2$d</item>
+        <item quantity="two">نجمتان (%1$d) من أصل %2$d</item>
+        <item quantity="few">%1$d نجوم من أصل %2$d</item>
+        <item quantity="many">%1$d نجمةً من أصل %2$d</item>
+        <item quantity="other">%1$d نجمة من أصل %2$d</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="zero">الشرح بـ %d لغة</item>
+        <item quantity="one">الشرح بلغة واحدة (%d)</item>
+        <item quantity="two">الشرح بلغتين (%d)</item>
+        <item quantity="few">الشرح بـ %d لغات</item>
+        <item quantity="many">الشرح بـ %d لغة</item>
+        <item quantity="other">الشرح بـ %d لغة</item>
+    </plurals>
+</resources>

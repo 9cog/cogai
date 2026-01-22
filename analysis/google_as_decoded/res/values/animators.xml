@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <animator name="APKTOOL_DUMMY_0" />
+    <animator name="APKTOOL_DUMMY_1" />
+    <animator name="APKTOOL_DUMMY_b" />
+    <animator name="APKTOOL_DUMMY_c" />
+    <animator name="APKTOOL_DUMMY_10" />
+    <animator name="APKTOOL_DUMMY_19" />
+    <animator name="APKTOOL_DUMMY_1f" />
+    <animator name="APKTOOL_DUMMY_20" />
+    <animator name="APKTOOL_DUMMY_21" />
+    <animator name="APKTOOL_DUMMY_26" />
+    <animator name="APKTOOL_DUMMY_27" />
+    <animator name="APKTOOL_DUMMY_28" />
+    <animator name="APKTOOL_DUMMY_29" />
+</resources>

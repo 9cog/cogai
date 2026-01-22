@@ -1,0 +1,26 @@
+package defpackage;
+
+import j$.util.function.Consumer$CC;
+import java.util.function.Consumer;
+/* compiled from: PG */
+/* renamed from: fjt  reason: default package */
+/* loaded from: classes.dex */
+public final /* synthetic */ class fjt implements Consumer {
+    private final /* synthetic */ int a;
+
+    @Override // java.util.function.Consumer
+    public final void accept(Object obj) {
+        if (this.a != 0) {
+            ((ffs) obj).j();
+        } else {
+            ((ffs) obj).e();
+        }
+    }
+
+    public final /* synthetic */ Consumer andThen(Consumer consumer) {
+        if (this.a != 0) {
+            return Consumer$CC.$default$andThen(this, consumer);
+        }
+        return Consumer$CC.$default$andThen(this, consumer);
+    }
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="one">%d блокирана апликација</item>
+        <item quantity="other">%d блокирани апликации</item>
+    </plurals>
+    <plurals name="survey_star_rating">
+        <item quantity="one">%1$d од %2$d ѕвезди</item>
+        <item quantity="other">%1$d од %2$d ѕвезди</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="one">Титлови на %d јазик</item>
+        <item quantity="other">Титлови на %d јазици</item>
+    </plurals>
+</resources>

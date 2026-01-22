@@ -1,0 +1,55 @@
+package defpackage;
+/* compiled from: PG */
+/* renamed from: hhy  reason: default package */
+/* loaded from: classes.dex */
+public final class hhy extends mnz implements mpl {
+    public static final hhy a;
+    private static volatile mpr f;
+    public int b;
+    public hhu c;
+    public moo d = emptyProtobufList();
+    public int e;
+
+    static {
+        hhy hhyVar = new hhy();
+        a = hhyVar;
+        mnz.registerDefaultInstance(hhy.class, hhyVar);
+    }
+
+    private hhy() {
+    }
+
+    @Override // defpackage.mnz
+    protected final Object dynamicMethod(mny mnyVar, Object obj, Object obj2) {
+        int ordinal = mnyVar.ordinal();
+        if (ordinal != 0) {
+            if (ordinal != 2) {
+                if (ordinal != 3) {
+                    if (ordinal != 4) {
+                        if (ordinal != 5) {
+                            if (ordinal == 6) {
+                                mpr mprVar = f;
+                                if (mprVar == null) {
+                                    synchronized (hhy.class) {
+                                        mprVar = f;
+                                        if (mprVar == null) {
+                                            mprVar = new mnt(a);
+                                            f = mprVar;
+                                        }
+                                    }
+                                }
+                                return mprVar;
+                            }
+                            throw null;
+                        }
+                        return a;
+                    }
+                    return new mns(a);
+                }
+                return new hhy();
+            }
+            return newMessageInfo(a, "\u0004\u0003\u0000\u0001\u0001\u0003\u0003\u0000\u0001\u0000\u0001ဉ\u0000\u0002\u001b\u0003ဌ\u0001", new Object[]{"b", "c", "d", hib.class, "e"});
+        }
+        return (byte) 1;
+    }
+}

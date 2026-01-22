@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="one">%d బ్లాక్ చేసిన యాప్</item>
+        <item quantity="other">%d బ్లాక్ చేసిన యాప్‌లు</item>
+    </plurals>
+    <plurals name="survey_star_rating">
+        <item quantity="one">%2$dకి %1$d నక్షత్రం ఇవ్వబడింది</item>
+        <item quantity="other">%2$dకి %1$d నక్షత్రాలు ఇవ్వబడ్డాయి</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="one">%d భాషలో క్యాప్షన్‌లు</item>
+        <item quantity="other">%d భాషలలో క్యాప్షన్‌లు</item>
+    </plurals>
+</resources>

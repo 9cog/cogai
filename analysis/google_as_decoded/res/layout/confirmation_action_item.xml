@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="yes"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:theme="@style/Theme.Captions.DynamicColors" android:textSize="@dimen/dialog_button_text_size" android:textColor="?colorPrimary" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:foreground="?android:selectableItemBackgroundBorderless" android:minWidth="0.0dip" android:minHeight="0.0dip" android:paddingHorizontal="@dimen/dialog_button_padding_horizontal" android:paddingVertical="@dimen/dialog_button_padding_vertical" style="?android:borderlessButtonStyle" />
+</LinearLayout>

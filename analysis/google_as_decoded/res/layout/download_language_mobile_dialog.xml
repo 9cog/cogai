@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:contentDescription="@string/download_with_mobile"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:id="@id/scroll_view" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center_horizontal" android:layout_width="@dimen/language_dialog_image_dimen" android:layout_height="@dimen/language_dialog_image_dimen" android:layout_marginTop="@dimen/language_dialog_title_top_padding" android:src="@drawable/quantum_gm_ic_file_download_gm_grey_24" android:scaleType="fitCenter" android:tint="?android:colorAccent" android:importantForAccessibility="no" />
+            <TextView android:textSize="@dimen/language_dialog_title_text_size" android:textColor="?android:textColorPrimary" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/download_mobile_data_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/language_dialog_title_top_padding" android:text="@string/download_with_mobile" />
+            <TextView android:textSize="@dimen/language_dialog_info_text_size" android:textColor="?android:textColorSecondary" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/download_mobile_data_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/language_dialog_title_top_padding" android:text="@string/download_with_mobile_description" android:paddingStart="?android:listPreferredItemPaddingStart" android:paddingEnd="?android:listPreferredItemPaddingEnd" />
+        </LinearLayout>
+    </ScrollView>
+    <include android:id="@id/property_button_panel" layout="@xml/language_property_dialog_button_panel" />
+</LinearLayout>

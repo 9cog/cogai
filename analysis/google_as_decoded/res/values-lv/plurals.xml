@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="other">%d bloķētas lietotnes</item>
+        <item quantity="zero">%d bloķētu lietotņu</item>
+        <item quantity="one">%d bloķēta lietotne</item>
+    </plurals>
+    <plurals name="survey_star_rating">
+        <item quantity="other">Zvaigznīšu skaits: %1$d no %2$d</item>
+        <item quantity="zero">Zvaigznīšu skaits: %1$d no %2$d</item>
+        <item quantity="one">Zvaigznīšu skaits: %1$d no %2$d</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="other">Subtitri %d valodās</item>
+        <item quantity="zero">Subtitri %d valodās</item>
+        <item quantity="one">Subtitri %d valodā</item>
+    </plurals>
+</resources>

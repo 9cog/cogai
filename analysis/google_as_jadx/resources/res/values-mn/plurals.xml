@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="one">%d хориглосон апп</item>
+        <item quantity="other">%d хориглосон апп</item>
+    </plurals>
+    <plurals name="survey_star_rating">
+        <item quantity="one">%2$d-с %1$d од</item>
+        <item quantity="other">%2$d-с %1$d од</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="one">Тайлбар %d хэлээр байна</item>
+        <item quantity="other">Тайлбар %d хэлээр байна</item>
+    </plurals>
+</resources>

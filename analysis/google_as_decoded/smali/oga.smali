@@ -1,0 +1,11 @@
+.class public interface abstract Loga;
+.super Ljava/lang/Object;
+.source "PG"
+
+# interfaces
+.implements Lobu;
+
+
+# virtual methods
+.method public abstract a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+.end method

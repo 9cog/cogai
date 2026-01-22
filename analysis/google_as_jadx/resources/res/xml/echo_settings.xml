@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.SwitchPreference android:title="@string/echo_oem_apps_pref_title" android:key="@string/echo_pref_key_master_suggestions_enabled" android:summary="@string/echo_oem_apps_pref_desc" android:iconSpaceReserved="true" app:isPreferenceVisible="false"/>
+    <androidx.preference.PreferenceCategory android:title="@string/echo_app_suggestions_category_title" android:key="@string/echo_preference_category_title" android:iconSpaceReserved="false">
+        <androidx.preference.SwitchPreference android:title="@string/echo_pref_title_all_apps" android:key="@string/echo_pref_key_all_apps_suggestions_enabled" android:defaultValue="true" android:iconSpaceReserved="true"/>
+        <androidx.preference.SwitchPreference android:title="@string/echo_pref_title_hotseat" android:key="@string/echo_pref_key_hotseat_suggestions_enabled" android:summary="@string/echo_pref_desc_hotseat" android:defaultValue="true" android:iconSpaceReserved="true"/>
+        <com.google.android.apps.miphone.aiai.echo.settings.ui.legacy.BlockedAppMultiSelectListPreference android:key="@string/echo_pref_key_blocked_apps_multi_select" android:positiveButtonText="@string/dialog_preference_positive" android:negativeButtonText="@string/dialog_preference_negative" android:layout_marginVertical="16dp" android:iconSpaceReserved="true" app:allowDividerBelow="true"/>
+        <androidx.preference.Preference android:icon="@drawable/ic_info_outline_24px" android:key="@string/echo_pref_explanation" android:summary="@string/echo_settings_explanation" android:layout_marginVertical="16dp" android:iconSpaceReserved="true" app:allowDividerAbove="true" app:allowDividerBelow="true"/>
+    </androidx.preference.PreferenceCategory>
+</androidx.preference.PreferenceScreen>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="settingslib_expressive_space_extrasmall6">12.0dip</dimen>
+    <dimen name="settingslib_expressive_space_extrasmall7">14.0dip</dimen>
+    <dimen name="settingslib_expressive_space_large3">72.0dip</dimen>
+    <dimen name="settingslib_expressive_space_medium1">32.0dip</dimen>
+    <dimen name="settingslib_expressive_space_medium3">40.0dip</dimen>
+    <dimen name="settingslib_expressive_space_medium4">48.0dip</dimen>
+    <dimen name="settingslib_expressive_space_none">0.0dip</dimen>
+    <dimen name="settingslib_expressive_space_small1">16.0dip</dimen>
+    <dimen name="settingslib_expressive_space_small4">24.0dip</dimen>
+</resources>

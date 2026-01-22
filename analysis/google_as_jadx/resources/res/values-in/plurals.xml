@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="one">%d aplikasi diblokir</item>
+        <item quantity="other">%d aplikasi diblokir</item>
+    </plurals>
+    <plurals name="survey_star_rating">
+        <item quantity="one">%1$d dari %2$d bintang</item>
+        <item quantity="other">%1$d dari %2$d bintang</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="one">Teks dalam %d bahasa</item>
+        <item quantity="other">Teks dalam %d bahasa</item>
+    </plurals>
+</resources>

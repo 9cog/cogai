@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.settingslib.widget.TopIntroPreference android:title="@string/expressive_captions_settings_top_intro" android:key="@string/expressive_captions_settings_top_intro_key"/>
+    <com.android.settingslib.widget.IllustrationPreference android:key="@string/expressive_captions_settings_illustration_key" app:dynamicColor="true" app:lottie_rawRes="@raw/ec_intensity_soundlabels"/>
+    <com.android.settingslib.widget.MainSwitchPreference android:title="@string/expressive_captions_main_switch" android:key="@string/captions_settings_ec_effects_switch_key"/>
+    <androidx.preference.SwitchPreference android:title="@string/captions_settings_emotion_intensity_switch_title" android:key="@string/captions_settings_emotion_intensity_switch_key" android:summary="@string/captions_settings_emotion_intensity_switch_summary" android:defaultValue="true"/>
+    <androidx.preference.SwitchPreference android:title="@string/captions_settings_sound_labels_switch_title" android:key="@string/captions_settings_sound_labels_switch_key" android:summary="@string/captions_settings_sound_labels_switch_summary" android:defaultValue="true"/>
+    <androidx.preference.SwitchPreference android:title="@string/captions_settings_emotion_emoji_icon_switch_title" android:key="@string/captions_settings_emotion_emoji_icon_switch_key" android:summary="@string/captions_settings_emotion_emoji_icon_switch_summary" android:defaultValue="false" app:isPreferenceVisible="false"/>
+    <androidx.preference.SwitchPreference android:title="@string/captions_settings_emotion_tag_switch_title" android:key="@string/captions_settings_emotion_tag_switch_key" android:summary="@string/captions_settings_emotion_tag_switch_summary" android:defaultValue="false" app:isPreferenceVisible="false"/>
+    <androidx.preference.SwitchPreference android:title="@string/captions_settings_word_duration_switch_title" android:key="@string/captions_settings_word_duration_switch_key" android:summary="@string/captions_settings_word_duration_switch_summary" android:defaultValue="false" app:isPreferenceVisible="false"/>
+</PreferenceScreen>

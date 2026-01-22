@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:theme="@style/Theme.Captions.TopElement" android:id="@+id/captions_caption_layout" android:focusable="true" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:keepScreenOn="true" android:contentDescription="@string/captions_live_caption_name" android:importantForAccessibility="yes" android:paddingVertical="?attr/rootViewPaddingAtRest">
+    <FrameLayout android:theme="@style/Theme.Captions.DynamicColors" android:id="@+id/captions_box" android:background="@drawable/captions_rounded_corners" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="?attr/captionsElevationAtRest" android:layout_marginHorizontal="?attr/captionsBoxHorizontalMargin" android:paddingHorizontal="?attr/captionsBoxHorizontalPadding" android:paddingVertical="?attr/captionsBoxVerticalPadding">
+        <include layout="@layout/media_scroll_view"/>
+    </FrameLayout>
+    <include layout="@layout/captions_change_display_button"/>
+</RelativeLayout>

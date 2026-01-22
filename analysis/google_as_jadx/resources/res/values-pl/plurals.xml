@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="one">%d aplikacja zablokowana</item>
+        <item quantity="few">%d aplikacje zablokowane</item>
+        <item quantity="many">%d aplikacji zablokowanych</item>
+        <item quantity="other">%d aplikacji zablokowanej</item>
+    </plurals>
+    <plurals name="survey_star_rating">
+        <item quantity="one">%1$d gwiazdka na %2$d</item>
+        <item quantity="few">%1$d gwiazdki na %2$d</item>
+        <item quantity="many">%1$d gwiazdek na %2$d</item>
+        <item quantity="other">%1$d gwiazdki na %2$d</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="one">Napisy w %d języku</item>
+        <item quantity="few">Napisy w %d językach</item>
+        <item quantity="many">Napisy w %d językach</item>
+        <item quantity="other">Napisy w %d języka</item>
+    </plurals>
+</resources>

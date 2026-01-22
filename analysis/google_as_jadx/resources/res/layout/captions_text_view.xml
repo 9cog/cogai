@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android" android:theme="@style/Theme.Captions.DynamicColors" android:textSize="@dimen/captions_text_size" android:textColor="?android:attr/textColorPrimary" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:includeFontPadding="false" android:fontFamily="?attr/themeFontFamilyContent" android:breakStrategy="simple"/>

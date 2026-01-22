@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="other">Mga caption sa %d na wika</item>
+        <item quantity="one">Mga caption sa %d wika</item>
+    </plurals>
+</resources>

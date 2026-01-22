@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="one">%d 個已封鎖應用程式</item>
+        <item quantity="other">%d 個已封鎖應用程式</item>
+    </plurals>
+    <plurals name="survey_star_rating">
+        <item quantity="one">%1$d 顆星 (最高分 %2$d 顆星)</item>
+        <item quantity="other">%1$d 顆星 (最高分 %2$d 顆星)</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="one">%d 種語言字幕</item>
+        <item quantity="other">%d 種語言字幕</item>
+    </plurals>
+</resources>

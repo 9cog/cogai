@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="survey_star_rating">
+        <item quantity="other">%1$d estrellas de %2$d</item>
+        <item quantity="one">%1$d estrella de %2$d</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="other">Subtítulos en %d idiomas</item>
+        <item quantity="one">Subtítulos en %d idioma</item>
+        <item quantity="many">Captions in %d languages</item>
+    </plurals>
+</resources>

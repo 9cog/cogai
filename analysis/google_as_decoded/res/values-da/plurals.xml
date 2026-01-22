@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="other">%d blokerede apps</item>
+        <item quantity="one">%d blokeret app</item>
+    </plurals>
+    <plurals name="survey_star_rating">
+        <item quantity="other">%1$d stjerner ud af %2$d</item>
+        <item quantity="one">%1$d stjerne ud af %2$d</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="other">Undertekster på %d sprog</item>
+        <item quantity="one">Undertekster på %d sprog</item>
+    </plurals>
+</resources>

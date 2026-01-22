@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.preference.Preference android:persistent="false" android:title="@string/privacy_hub_settings_info_title" android:key="@string/pref_learn_more" android:summary="@string/privacy_hub_settings_info" android:iconSpaceReserved="true"/>
+</androidx.preference.PreferenceScreen>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="one">%d заблакіраваная праграма</item>
+        <item quantity="few">%d заблакіраваныя праграмы</item>
+        <item quantity="many">%d заблакіраваных праграм</item>
+        <item quantity="other">%d заблакіраванай праграмы</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="one">Субцітры на %d мове</item>
+        <item quantity="few">Субцітры на %d мовах</item>
+        <item quantity="many">Субцітры на %d мовах</item>
+        <item quantity="other">Субцітры на %d мовы</item>
+    </plurals>
+</resources>

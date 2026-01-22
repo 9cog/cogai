@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="other">%d blokiranih aplikacija</item>
+        <item quantity="one">%d blokirana aplikacija</item>
+        <item quantity="few">%d blokirane aplikacije</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="other">Titlovi na %d jezika</item>
+        <item quantity="one">Titlovi na %d jeziku</item>
+        <item quantity="few">Titlovi na %d jezika</item>
+    </plurals>
+</resources>

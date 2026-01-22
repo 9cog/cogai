@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ImageButton xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/keyboard_button" android:background="@null" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/call_typing_box_height" android:src="@drawable/quantum_gm_ic_keyboard_white_24" android:contentDescription="@string/typing_keyboard_button"/>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.settingslib.widget.TopIntroPreference android:title="@string/captions_settings_top_intro" android:key="@string/captions_settings_top_intro_key" />
+    <com.android.settingslib.widget.IllustrationPreference android:key="@string/captions_settings_illustration_key" app:dynamicColor="true" app:lottie_rawRes="@raw/live_caption_lottie_animation" />
+    <com.android.settingslib.widget.MainSwitchPreference android:enabled="false" android:title="@string/captions_live_caption_main_switch" android:key="@string/captions_settings_service_enabled_switch_key" android:defaultValue="false" />
+    <com.android.settingslib.widget.BannerMessagePreference android:icon="@drawable/quantum_gm_ic_cloud_download_vd_theme_24" android:title="@string/captions_settings_download_summary" android:key="@string/captions_settings_download_banner_key" app:isPreferenceVisible="false" />
+    <com.android.settingslib.widget.BannerMessagePreference android:icon="@drawable/quantum_gm_ic_cloud_off_vd_theme_24" android:title="@string/captions_settings_model_not_available_description" android:key="@string/captions_settings_model_not_available_banner_key" app:isPreferenceVisible="false" />
+    <com.android.settingslib.widget.BannerMessagePreference android:title="@string/captions_settings_missing_permissions_summary" android:key="@string/captions_settings_missing_permissions_banner_key" app:isPreferenceVisible="false" />
+    <androidx.preference.PreferenceCategory android:title="@string/captions_settings_category_text">
+        <androidx.preference.Preference android:title="@string/captions_settings_language_chooser_title" android:key="@string/captions_settings_language_chooser_key" android:summary="@string/captions_settings_language_chooser_english_only_summary" />
+        <androidx.preference.Preference android:title="@string/captions_settings_caption_preferences_title" android:key="@string/captions_settings_caption_preferences_key" android:summary="@string/captions_settings_caption_preferences_summary" />
+        <com.android.settingslib.widget.TwoTargetSwitchPreference android:key="@string/captions_settings_ec_effects_switch_key" android:defaultValue="true" app:isPreferenceVisible="false" />
+        <androidx.preference.SwitchPreference android:title="@string/captions_settings_profanity_switch_title" android:key="@string/captions_settings_profanity_switch_key" android:summary="@string/captions_settings_profanity_switch_summary" android:defaultValue="false" />
+        <androidx.preference.SwitchPreference android:title="@string/captions_settings_sound_labels_switch_title" android:key="@string/captions_settings_sound_labels_switch_key" android:summary="@string/captions_settings_sound_labels_switch_summary" android:defaultValue="true" />
+        <androidx.preference.SwitchPreference android:title="@string/captions_settings_icon_in_volume_switch_title" android:key="@string/captions_settings_icon_in_volume_switch_key" android:defaultValue="false" />
+    </androidx.preference.PreferenceCategory>
+    <androidx.preference.PreferenceCategory android:title="@string/captions_calls_settings_category_text">
+        <androidx.preference.ListPreference android:persistent="true" android:entries="@array/captions_settings_enable_for_calls_choices_entries" android:title="@string/captions_settings_enable_for_calls_name" android:key="@string/captions_settings_enable_for_calls_key" android:defaultValue="@string/captions_settings_enable_for_calls_default" android:entryValues="@array/captions_settings_enable_for_calls_choices_values" app:useSimpleSummaryProvider="true" />
+        <SwitchPreference android:title="@string/captions_settings_enable_typed_input_title" android:key="@string/captions_settings_enable_typed_input_for_calls_key" android:summary="@string/captions_settings_enable_typed_input_description" android:defaultValue="@bool/captions_settings_enable_typed_input_for_calls_default" />
+        <com.google.android.apps.miphone.aiai.captions.settingsui.settingsfragments.typingimpl.common.TtsVoiceListPreference android:persistent="true" android:title="@string/captions_settings_tts_voice_select_title" android:key="@string/captions_settings_preferred_tts_voice_key" app:useSimpleSummaryProvider="true" />
+        <Preference android:title="@string/captions_settings_typing_voice_chooser_title" android:key="@string/captions_settings_typing_voice_chooser_key" />
+    </androidx.preference.PreferenceCategory>
+    <com.android.settingslib.widget.FooterPreference android:icon="@drawable/gs_info_vd_theme_24" android:selectable="false" android:key="@string/captions_settings_footer_key" />
+</androidx.preference.PreferenceScreen>

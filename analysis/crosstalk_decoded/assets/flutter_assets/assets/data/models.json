@@ -1,0 +1,1032 @@
+{
+  "version": 125,
+  "app": {
+    "version": 33,
+    "requiredVersion": 18,
+    "messages": [
+    ]
+  },
+  "setup": {
+    "models": [
+      {"p": 1, "m": "gpt-3.5-turbo", "n": "GPT-3.5"},
+      {"p": 1, "m": "gpt-4-turbo-preview", "n": "GPT-4"},
+      {"p": 1, "m": "gpt-4o", "n": "GPT-4o"},
+      {"p": 1, "m": "gpt-4o-mini", "n": "GPT-4o-mini"},
+      {"p": 2, "m": "claude-3-5-sonnet-20240620", "n": "Sonnet 3.5"},
+      {"p": 2, "m": "claude-3-opus-20240229", "n": "Opus"},
+      {"p": 2, "m": "claude-3-sonnet-20240229", "n": "Sonnet"},
+      {"p": 2, "m": "claude-3-haiku-20240307", "n": "Haiku"},
+      {"p": 4, "m": "llama3-70b-8192", "n": "Groq Llama-3"},
+      {"p": 4, "m": "mixtral-8x7b-32768", "n": "Groq Mixtral"},
+      {"p": 4, "m": "gemma-7b-it", "n": "Groq Gemma"},
+      {"p": 4, "m": "gemma2-9b-it", "n": "Groq Gemma 2 9B"},
+      {"p": 4, "m": "llama-3.1-8b-instant", "n": "Groq Llama-3.1-8B"},
+      {"p": 4, "m": "llama-3.1-70b-versatile", "n": "Groq Llama-3.1-70B"},
+      {"p": 4, "m": "llama-3.1-405b-reasoning", "n": "Groq Llama-3.1-405B"},
+      {"p": 5, "m": "gemini-pro", "n": "Gemini"},
+      {"p": 5, "m": "gemini-1.5-flash", "n": "Gemini Flash"},
+      {"p": 6, "m": "mistral-large-latest", "n": "Mistral Large"},
+      {"p": 6, "m": "mistral-medium-latest", "n": "Mistral Medium"},
+      {"p": 6, "m": "mistral-small-latest", "n": "Mistral Small"},
+      {"p": 6, "m": "open-mistral-nemo", "n": "Mistral Nemo"},
+      {"p": 6, "m": "open-mixtral-8x7b", "n": "Mixtral"},
+      {"p": 7, "m": "llama3.1", "n": "Ollama Llama3.1 8B"},
+      {"p": 7, "m": "llama3.1:70b", "n": "Ollama Llama3.1 70B"},
+      {"p": 7, "m": "gemma2", "n": "Ollama Gemma 2 9B"},
+      {"p": 7, "m": "gemma2:27b", "n": "Ollama Gemma 2 27B"},
+      {"p": 7, "m": "wizard-vicuna-uncensored", "n": "Wizard-Vicuna 7B"},
+      {"p": 7, "m": "llama3:instruct", "n": "Ollama Llama3 8B"},
+      {"p": 7, "m": "llama3:70b-instruct", "n": "Ollama Llama3 70B"},
+      {"p": 7, "m": "phi3:instruct", "n": "Ollama Phi-3 Mini"},
+      {"p": 7, "m": "wizardlm2:7b", "n": "Ollama WizardLM-2 7B"},
+      {"p": 7, "m": "wizardlm2:8x22b", "n": "Ollama WizardLM-2 8x22B"},
+      {"p": 7, "m": "mistral", "n": "Ollama Mistral"},
+      {"p": 7, "m": "gemma:7b", "n": "Ollama Gemma 7B"},
+      {"p": 7, "m": "gemma:2b", "n": "Ollama Gemma 2B"},
+      {"p": 7, "m": "mixtral", "n": "Ollama Mixtral"},
+      {"p": 7, "m": "codegemma:7b", "n": "Ollama CodeGemma 7B"},
+      {"p": 7, "m": "codegemma:2b", "n": "Ollama CodeGemma 2B"},
+      {"p": 7, "m": "llava:34b", "n": "Ollama LLaVa 34B"},
+      {"p": 7, "m": "llava:13b", "n": "Ollama LLaVa 13B"},
+      {"p": 7, "m": "llava", "n": "Ollama LLaVa 7B"},
+      {"p": 7, "m": "qwen:110b", "n": "Ollama Qwen-1.5 110B"},
+      {"p": 7, "m": "qwen:72b", "n": "Ollama Qwen-1.5 72B"},
+      {"p": 7, "m": "qwen:32b", "n": "Ollama Qwen-1.5 32B"},
+      {"p": 7, "m": "qwen:14b", "n": "Ollama Qwen-1.5 14B"},
+      {"p": 7, "m": "qwen:7b", "n": "Ollama Qwen-1.5 7B"},
+      {"p": 7, "m": "dolphin-mixtral", "n": "Ollama Dolphin-Mixtral"},
+      {"p": 8, "m": "generic2k", "n": "Ooba 2k"},
+      {"p": 8, "m": "generic4k", "n": "Ooba 4k"},
+      {"p": 8, "m": "generic8k", "n": "Ooba 8k"},
+      {"p": 8, "m": "generic16k", "n": "Ooba 16k"},
+      {"p": 9, "m": "generic2k", "n": "Llama.cpp 2k"},
+      {"p": 9, "m": "generic4k", "n": "Llama.cpp 4k"},
+      {"p": 9, "m": "generic8k", "n": "Llama.cpp 8k"},
+      {"p": 9, "m": "generic16k", "n": "Llama.cpp 16k"},
+      {"p": 15, "m": "crosstalk-free", "n": "Crosstalk Free"},
+      {"p": 15, "m": "crosstalk-small", "n": "Crosstalk Small"},
+      {"p": 15, "m": "crosstalk-large", "n": "Crosstalk Large"},
+      {"p": 15, "m": "sonnet-3.5", "n": "XT Sonnet 3.5"},
+      {"p": 15, "m": "gpt-4o-mini", "n": "XT GPT-4o-mini"},
+      {"p": 15, "m": "gpt-4o", "n": "XT GPT-4o"},
+      {"p": 15, "m": "gemini-pro-1.5", "n": "XT Gemini Pro 1.5"},
+      {"p": 15, "m": "haiku-3", "n": "XT Haiku 3"},
+      {"p": 15, "m": "gemma2-9b-it", "n": "XT Gemma2-9B"},
+      {"p": 15, "m": "gemma2-27b-it", "n": "XT Gemma2-27B"},
+      {"p": 15, "m": "roleplay-free", "n": "Roleplay Free"},
+      {"p": 15, "m": "roleplay", "n": "Roleplay"},
+      {"p": 15, "m": "llama3-70b", "n": "XT Llama-3-70B"},
+      {"p": 15, "m": "llama3.1-8b-free", "n": "XT Llama-3.1-8B Free"},
+      {"p": 15, "m": "llama3.1-8b", "n": "XT Llama-3.1-8B"},
+      {"p": 15, "m": "llama3.1-70b", "n": "XT Llama-3.1-70B"},
+      {"p": 15, "m": "llama3.1-405b", "n": "XT Llama-3.1-405B"},
+      {"p": 15, "m": "llama3-8b", "n": "XT Llama-3-8B"},
+      {"p": 15, "m": "phi3-medium-128k-instruct", "n": "XT Phi3 Medium"},
+      {"p": 15, "m": "mistral-large", "n": "XT Mistral Large"},
+      {"p": 15, "m": "mistral-nemo", "n": "XT Mistral Nemo"},
+      {"p": 15, "m": "mixtral", "n": "XT Mixtral"},
+      {"p": 15, "m": "dolphin-2.9-llama3-70b", "n": "XT Dolphin-2.9-Llama3-70B"},
+      {"p": 15, "m": "qwen-2-7b-instruct", "n": "XT Qwen 2 7B"},
+      {"p": 15, "m": "qwen-2-72b-instruct", "n": "XT Qwen 2 72B"},
+      {"p": 15, "m": "yi-large", "n": "XT Yi Large"},
+      {"p": 15, "m": "command-r", "n": "XT Command-R"},
+      {"p": 15, "m": "command-r-plus", "n": "XT Command-R+"},
+      {"p": 15, "m": "welcome", "n": "Welcome Bot"},
+      {"p": 16, "m": "gemma-2b", "n": "LocalAI Gemma 2B"},
+      {"p": 16, "m": "l3-8b-stheno-v3.2-iq-imatrix", "n": "LocalAI Stheno 3.2 8B"},
+      {"p": 16, "m": "dolphin-2.9-llama3-8b", "n": "LocalAI Dolphin 2.9 Llama 3 8B"}
+    ],
+    "tts": [
+      {"p": 1, "n": "Alloy", "s": true, "i": "input", "extra": {"model": "tts-1", "voice": "alloy"}},
+      {"p": 1, "n": "Alloy (fast)", "s": true, "i": "input", "extra": {"model": "tts-1", "voice": "alloy", "speed": "1.5"}},
+      {"p": 1, "n": "Echo", "s": true, "i": "input", "extra": {"model": "tts-1", "voice": "echo"}},
+      {"p": 1, "n": "Fable", "s": true, "i": "input", "extra": {"model": "tts-1", "voice": "fable"}},
+      {"p": 1, "n": "Onyx", "s": true, "i": "input", "extra": {"model": "tts-1", "voice": "fable"}},
+      {"p": 1, "n": "Nova", "s": true, "i": "input", "extra": {"model": "tts-1", "voice": "fable"}},
+      {"p": 1, "n": "Shimmer", "s": true, "i": "input", "extra": {"model": "tts-1", "voice": "fable"}},
+      {"p": 10, "n": "Cocqui-33", "s": false, "i": "text", "extra": {"voice": "coqui-tts:en_vctk#33"}},
+      {"p": 10, "n": "Cocqui-48", "s": false, "i": "text", "extra": {"voice": "coqui-tts:en_vctk#48"}},
+      {"p": 10, "n": "Cocqui-77", "s": false, "i": "text", "extra": {"voice": "coqui-tts:en_vctk#77"}},
+      {"p": 10, "n": "Cocqui-98", "s": false, "i": "text", "extra": {"voice": "coqui-tts:en_vctk#98"}},
+      {"p": 11, "n": "Adam", "s":  true, "i": "text", "extra": {
+        "@@voice": "pNInz6obpgDQGcFmaJgB",
+        "model_id": "eleven_multilingual_v2",
+        "\"voice_settings\"": "{\"stability\": 1,\"similarity_boost\":1}"
+      }},
+      {"p": 11, "n": "Brian", "s":  true, "i": "text", "extra": {
+        "@@voice": "nPczCjzI2devNBz1zQrb",
+        "model_id": "eleven_multilingual_v2",
+        "\"voice_settings\"": "{\"stability\": 1,\"similarity_boost\":1}"
+      }},
+      {"p": 11, "n": "Callum", "s":  true, "i": "text", "extra": {
+        "@@voice": "N2lVS1w4EtoT3dr4eOWO",
+        "model_id": "eleven_multilingual_v2",
+        "\"voice_settings\"": "{\"stability\": 1,\"similarity_boost\":1}"
+      }},
+      {"p": 11, "n": "Charlie", "s":  true, "i": "text", "extra": {
+        "@@voice": "IKne3meq5aSn9XLyUdCD",
+        "model_id": "eleven_multilingual_v2",
+        "\"voice_settings\"": "{\"stability\": 1,\"similarity_boost\":1}"
+      }},
+      {"p": 11, "n": "Charlotte", "s":  true, "i": "text", "extra": {
+        "@@voice": "XB0fDUnXU5powFXDhCwa",
+        "model_id": "eleven_multilingual_v2",
+        "\"voice_settings\"": "{\"stability\": 1,\"similarity_boost\":1}"
+      }},
+      {"p": 11, "n": "Chris", "s":  true, "i": "text", "extra": {
+        "@@voice": "iP95p4xoKVk53GoZ742B",
+        "model_id": "eleven_multilingual_v2",
+        "\"voice_settings\"": "{\"stability\": 1,\"similarity_boost\":1}"
+      }},
+      {"p": 11, "n": "Clyde", "s":  true, "i": "text", "extra": {
+        "@@voice": "2EiwWnXFnvU5JabPnv8n",
+        "model_id": "eleven_multilingual_v2",
+        "\"voice_settings\"": "{\"stability\": 1,\"similarity_boost\":1}"
+      }},
+      {"p": 11, "n": "Daniel", "s":  true, "i": "text", "extra": {
+        "@@voice": "onwK4e9ZLuTAKqWW03F9",
+        "model_id": "eleven_multilingual_v2",
+        "\"voice_settings\"": "{\"stability\": 1,\"similarity_boost\":1}"
+      }},
+      {"p": 11, "n": "Dorothy", "s":  true, "i": "text", "extra": {
+        "@@voice": "ThT5KcBeYPX3keUQqHPh",
+        "model_id": "eleven_multilingual_v2",
+        "\"voice_settings\"": "{\"stability\": 1,\"similarity_boost\":1}"
+      }},
+      {"p": 11, "n": "Emily", "s":  true, "i": "text", "extra": {
+        "@@voice": "LcfcDJNUP1GQjkzn1xUU",
+        "model_id": "eleven_multilingual_v2",
+        "\"voice_settings\"": "{\"stability\": 1,\"similarity_boost\":1}"
+      }},
+      {"p": 11, "n": "Fin", "s":  true, "i": "text", "extra": {
+        "@@voice": "D38z5RcWu1voky8WS1ja",
+        "model_id": "eleven_multilingual_v2",
+        "\"voice_settings\"": "{\"stability\": 1,\"similarity_boost\":1}"
+      }},
+      {"p": 11, "n": "Freya", "s":  true, "i": "text", "extra": {
+        "@@voice": "jsCqWAovK2LkecY7zXl4",
+        "model_id": "eleven_multilingual_v2",
+        "\"voice_settings\"": "{\"stability\": 1,\"similarity_boost\":1}"
+      }},
+      {"p": 11, "n": "George", "s":  true, "i": "text", "extra": {
+        "@@voice": "JBFqnCBsd6RMkjVDRZzb",
+        "model_id": "eleven_multilingual_v2",
+        "\"voice_settings\"": "{\"stability\": 1,\"similarity_boost\":1}"
+      }},
+      {"p": 11, "n": "Grace", "s":  true, "i": "text", "extra": {
+        "@@voice": "oWAxZDx7w5VEj9dCyTzz",
+        "model_id": "eleven_multilingual_v2",
+        "\"voice_settings\"": "{\"stability\": 1,\"similarity_boost\":1}"
+      }},
+      {"p": 11, "n": "Jessie", "s":  true, "i": "text", "extra": {
+        "@@voice": "t0jbNlBVZ17f02VDIeMI",
+        "model_id": "eleven_multilingual_v2",
+        "\"voice_settings\"": "{\"stability\": 1,\"similarity_boost\":1}"
+      }},
+      {"p": 11, "n": "Joseph", "s":  true, "i": "text", "extra": {
+        "@@voice": "Zlb1dXrM653N07WRdFW3",
+        "model_id": "eleven_multilingual_v2",
+        "\"voice_settings\"": "{\"stability\": 1,\"similarity_boost\":1}"
+      }},
+      {"p": 11, "n": "Josh", "s":  true, "i": "text", "extra": {
+        "@@voice": "TxGEqnHWrfWFTfGW9XjX",
+        "model_id": "eleven_multilingual_v2",
+        "\"voice_settings\"": "{\"stability\": 1,\"similarity_boost\":1}"
+      }},
+      {"p": 11, "n": "Lily", "s":  true, "i": "text", "extra": {
+        "@@voice": "pFZP5JQG7iQjIQuC4Bku",
+        "model_id": "eleven_multilingual_v2",
+        "\"voice_settings\"": "{\"stability\": 1,\"similarity_boost\":1}"
+      }},
+      {"p": 11, "n": "Matilda", "s":  true, "i": "text", "extra": {
+        "@@voice": "XrExE9yKIg1WjnnlVkGX",
+        "model_id": "eleven_multilingual_v2",
+        "\"voice_settings\"": "{\"stability\": 1,\"similarity_boost\":1}"
+      }},
+      {"p": 11, "n": "Michael", "s":  true, "i": "text", "extra": {
+        "@@voice": "flq6f7yk4E4fJM5XTYuZ",
+        "model_id": "eleven_multilingual_v2",
+        "\"voice_settings\"": "{\"stability\": 1,\"similarity_boost\":1}"
+      }},
+      {"p": 11, "n": "Nicole", "s":  true, "i": "text", "extra": {
+        "@@voice": "piTKgcLEGmPE4e6mEKli",
+        "model_id": "eleven_multilingual_v2",
+        "\"voice_settings\"": "{\"stability\": 1,\"similarity_boost\":1}"
+      }},
+      {"p": 11, "n": "Thomas", "s":  true, "i": "text", "extra": {
+        "@@voice": "GBv7mTt0atIp3Br8iCZE",
+        "model_id": "eleven_multilingual_v2",
+        "\"voice_settings\"": "{\"stability\": 1,\"similarity_boost\":1}"
+      }},
+      {"p": 17, "n": "en-GB-Neural2-A", "s":  false, "i": "", "extra": {
+        "\"input\"": "{\"text\":@@JSONTEXT}",
+        "\"voice\"": "{\"name\":\"en-GB-Neural2-A\",\"languageCode\":\"en-GB\"}",
+        "\"audioConfig\"": "{\"pitch\":0,\"speakingRate\":1.0,\"audioEncoding\":\"MP3\"}"
+      }},
+      {"p": 17, "n": "en-GB-Neural2-A fast", "s":  false, "i": "", "extra": {
+        "\"input\"": "{\"text\":@@JSONTEXT}",
+        "\"voice\"": "{\"name\":\"en-GB-Neural2-A\",\"languageCode\":\"en-GB\"}",
+        "\"audioConfig\"": "{\"pitch\":0,\"speakingRate\":1.5,\"audioEncoding\":\"MP3\"}"
+      }},
+      {"p": 17, "n": "en-GB-Neural2-B", "s":  false, "i": "", "extra": {
+        "\"input\"": "{\"text\":@@JSONTEXT}",
+        "\"voice\"": "{\"name\":\"en-GB-Neural2-B\",\"languageCode\":\"en-GB\"}",
+        "\"audioConfig\"": "{\"pitch\":0,\"speakingRate\":1.0,\"audioEncoding\":\"MP3\"}"
+      }},
+      {"p": 17, "n": "en-US-Neural2-A", "s":  false, "i": "", "extra": {
+        "\"input\"": "{\"text\":@@JSONTEXT}",
+        "\"voice\"": "{\"name\":\"en-US-Neural2-A\",\"languageCode\":\"en-US\"}",
+        "\"audioConfig\"": "{\"pitch\":0,\"speakingRate\":1.0,\"audioEncoding\":\"MP3\"}"
+      }},
+      {"p": 17, "n": "en-US-Neural2-C", "s":  false, "i": "", "extra": {
+        "\"input\"": "{\"text\":@@JSONTEXT}",
+        "\"voice\"": "{\"name\":\"en-US-Neural2-C\",\"languageCode\":\"en-US\"}",
+        "\"audioConfig\"": "{\"pitch\":0,\"speakingRate\":1.0,\"audioEncoding\":\"MP3\"}"
+      }},
+      {"p": 17, "n": "en-US-Neural2-C fast", "s":  false, "i": "", "extra": {
+        "\"input\"": "{\"text\":@@JSONTEXT}",
+        "\"voice\"": "{\"name\":\"en-US-Neural2-C\",\"languageCode\":\"en-US\"}",
+        "\"audioConfig\"": "{\"pitch\":0,\"speakingRate\":1.5,\"audioEncoding\":\"MP3\"}"
+      }}
+    ],
+    "functions": [
+      {
+        "title": "webSearch",
+        "apiStyle": 2,
+        "metadata": {
+          "description": "Search the web using Brave",
+          "userNotes": "An API key can be obtained free for personal use from https://api.search.brave.com/",
+          "url": "https://api.search.brave.com/res/v1/web/search",
+          "parameters": [
+            {
+              "name": "q",
+              "type": "string",
+              "description": "This is the search query as plain text",
+              "required": true
+            },
+            {
+              "name": "result_filter",
+              "type": "string",
+              "description": "A filter that specifies what type of information to search. It is a string containing a comma separated list of one or more of: news, videos, web.",
+              "required": false
+            },
+            {
+              "name": "count",
+              "type": "int",
+              "description": "An optional number of results to return. Maximum 20. Default 20.",
+              "required": false
+            }
+          ],
+          "extraHeaders": {
+            "Accept": "application/json",
+            "X-Subscription-Token": "<USER API KEY HERE>"
+          },
+          "extraVariables": {}
+        }
+      },
+      {
+        "title": "getWeather",
+        "apiStyle": 2,
+        "metadata": {
+          "description": "Get the current weather conditions for a given city.",
+          "userNotes": "You can get an API key from https://www.weatherapi.com/",
+          "url": "https://api.weatherapi.com/v1/current.json",
+          "parameters": [
+            {
+              "name": "q",
+              "type": "string",
+              "description": "The location name of the city or town to retrieve the weather for. It's a good idea to include the country name too, especially if there is any ambiguity. If not clear, ask the user to clarify first. Alternatively, you can pass a decimal latitude/longitude as a comma separated pair of numbers. You can also provide an IPV4 or IPV6 address which will be geolocated and used as the location.",
+              "required": true
+            }
+          ],
+          "extraHeaders": {},
+          "extraVariables": {
+            "key": "<USER API KEY HERE>",
+            "aqi": "false"
+          }
+        }
+      },
+      {
+        "title": "getIPAddress",
+        "apiStyle": 2,
+        "metadata": {
+          "description": "Retrieves the user's current public IP address and approximate location.",
+          "url": "https://www.trackip.net/ip?json",
+          "parameters": [],
+          "extraHeaders": {},
+          "extraVariables": {}
+        }
+      }
+    ]
+  },
+  "providers": {
+    "defaults": [
+      {
+        "p": 1,
+        "t": "OpenAI",
+        "url": "https://api.openai.com",
+        "apiStyle":  0,
+        "authStyle": 1,
+        "sysMsgStyle": 1,
+        "messagesPath": "v1/chat/completions",
+        "modelsPath":  "v1/models",
+        "ttsPath": "v1/audio/speech",
+        "sttPath": "v1/audio/transcriptions",
+        "attachmentStyle": 1,
+        "supportsStreamOptions": true,
+        "requiresUserMessageFirst": false,
+        "requiresStrictRoleAlternation": false,
+        "noDefaultVariables": false,
+        "supportsTemperature": true,
+        "supportsTopP": true,
+        "supportsRepetitionPenalty": false,
+        "ttsApiStyle": 0
+      },
+      {
+        "p": 2,
+        "t": "Anthropic",
+        "url": "https://api.anthropic.com",
+        "apiStyle":  0,
+        "authStyle": 2,
+        "sysMsgStyle":  2,
+        "messagesPath": "v1/messages",
+        "modelsPath":  "https://hamandmore.net/crosstalk/data/anthropic-models.json",
+        "ttsPath": "",
+        "sttPath": "",
+        "attachmentStyle": 2,
+        "requiresUserMessageFirst": true,
+        "requiresStrictRoleAlternation": true,
+        "noDefaultVariables": false,
+        "supportsTemperature": true,
+        "supportsTopP": true,
+        "supportsRepetitionPenalty": false,
+        "extraHeaders": {
+          "anthropic-version": "2023-06-01"
+        }
+      },
+      {
+        "p": 4,
+        "t": "Groq",
+        "url": "https://api.groq.com/openai",
+        "apiStyle":  0,
+        "authStyle": 1,
+        "sysMsgStyle":  1,
+        "messagesPath": "v1/chat/completions",
+        "modelsPath":  "v1/models",
+        "ttsPath": "",
+        "sttPath": "",
+        "attachmentStyle": 0,
+        "requiresUserMessageFirst": false,
+        "requiresStrictRoleAlternation": false,
+        "noDefaultVariables": false,
+        "supportsTemperature": true,
+        "supportsTopP": true,
+        "supportsRepetitionPenalty": false
+      },
+      {
+        "p": 5,
+        "t": "Google",
+        "url": "https://generativelanguage.googleapis.com",
+        "apiStyle":  4,
+        "authStyle": 3,
+        "sysMsgStyle":  1,
+        "messagesPath": "v1beta/models/@@MODEL:streamGenerateContent",
+        "modelsPath":  "v1beta/models",
+        "ttsPath": "",
+        "sttPath": "",
+        "attachmentStyle": 3,
+        "requiresUserMessageFirst": false,
+        "requiresStrictRoleAlternation": false,
+        "noDefaultVariables": false,
+        "supportsTemperature": true,
+        "supportsTopP": true,
+        "supportsRepetitionPenalty": false
+      },
+      {
+        "p": 6,
+        "t": "Mistral",
+        "url": "https://api.mistral.ai",
+        "apiStyle":  0,
+        "authStyle": 1,
+        "sysMsgStyle":  1,
+        "messagesPath": "v1/chat/completions",
+        "modelsPath":  "v1/models",
+        "ttsPath": "",
+        "sttPath": "",
+        "attachmentStyle": 0,
+        "requiresUserMessageFirst": false,
+        "requiresStrictRoleAlternation": false,
+        "noDefaultVariables": false,
+        "supportsTemperature": true,
+        "supportsTopP": true,
+        "supportsRepetitionPenalty": false
+      },
+      {
+        "p": 7,
+        "t": "Ollama (local)",
+        "url": "http://127.0.0.1:11434",
+        "apiStyle":  0,
+        "authStyle": 0,
+        "sysMsgStyle":  1,
+        "messagesPath": "api/chat",
+        "modelsPath":  "api/tags",
+        "ttsPath": "",
+        "sttPath": "",
+        "attachmentStyle": 4,
+        "requiresUserMessageFirst": false,
+        "requiresStrictRoleAlternation": false,
+        "noDefaultVariables": false,
+        "supportsTemperature": true,
+        "supportsTopP": true,
+        "supportsRepetitionPenalty": true
+      },
+      {
+        "p": 8,
+        "t": "Oobabooga text-generation-webui (local)",
+        "url": "http://127.0.0.1:5000",
+        "apiStyle":  0,
+        "authStyle": 0,
+        "sysMsgStyle":  1,
+        "messagesPath": "v1/chat/completions",
+        "modelsPath":  "v1/models",
+        "ttsPath": "",
+        "sttPath": "",
+        "attachmentStyle": 0,
+        "requiresUserMessageFirst": false,
+        "requiresStrictRoleAlternation": false,
+        "noDefaultVariables": false,
+        "supportsTemperature": true,
+        "supportsTopP": true,
+        "supportsRepetitionPenalty": true
+      },
+      {
+        "p": 9,
+        "t": "llama.cpp (local)",
+        "url": "http://127.0.0.1:8080",
+        "apiStyle":  0,
+        "authStyle": 0,
+        "sysMsgStyle":  1,
+        "messagesPath": "v1/chat/completions",
+        "modelsPath":  "v1/models",
+        "ttsPath": "",
+        "sttPath": "",
+        "attachmentStyle": 0,
+        "requiresUserMessageFirst": false,
+        "requiresStrictRoleAlternation": false,
+        "noDefaultVariables": false,
+        "supportsTemperature": true,
+        "supportsTopP": true,
+        "supportsRepetitionPenalty": false
+      },
+      {
+        "p": 10,
+        "t": "OpenTTS",
+        "url": "http://127.0.0.1:5500",
+        "apiStyle":  0,
+        "authStyle": 0,
+        "sysMsgStyle":  1,
+        "messagesPath": "",
+        "modelsPath":  "",
+        "ttsPath": "api/tts",
+        "sttPath": "",
+        "attachmentStyle": 0,
+        "requiresUserMessageFirst": false,
+        "requiresStrictRoleAlternation": false,
+        "noDefaultVariables": false,
+        "supportsTemperature": false,
+        "supportsTopP": false,
+        "supportsRepetitionPenalty": false,
+        "ttsApiStyle": 1
+      },
+      {
+        "p": 11,
+        "t": "ElevenLabs",
+        "url": "https://api.elevenlabs.io",
+        "apiStyle":  0,
+        "authStyle": 4,
+        "sysMsgStyle":  1,
+        "messagesPath": "",
+        "modelsPath":  "",
+        "ttsPath": "v1/text-to-speech/@@voice/stream?optimize_streaming_latency=1&output_format=mp3_44100_32",
+        "sttPath": "",
+        "attachmentStyle": 0,
+        "requiresUserMessageFirst": false,
+        "requiresStrictRoleAlternation": false,
+        "noDefaultVariables": false,
+        "supportsTemperature": false,
+        "supportsTopP": false,
+        "supportsRepetitionPenalty": false,
+        "ttsApiStyle": 0,
+        "extraHeaders": {
+          "xi-api-key": "@@APIKEY"
+        }
+      },
+      {
+        "p": 12,
+        "t": "OpenRouter",
+        "url": "https://openrouter.ai/api",
+        "apiStyle":  0,
+        "authStyle": 1,
+        "sysMsgStyle":  1,
+        "messagesPath": "v1/chat/completions",
+        "modelsPath":  "v1/models",
+        "ttsPath": "",
+        "sttPath": "",
+        "attachmentStyle": 0,
+        "requiresUserMessageFirst": false,
+        "requiresStrictRoleAlternation": false,
+        "noDefaultVariables": false,
+        "supportsTemperature": true,
+        "supportsTopP": true,
+        "supportsRepetitionPenalty": true,
+        "extraHeaders": {
+          "HTTP-Referer": "https://crosstalk.chat/",
+          "X-Title": "Crosstalk"
+        }
+      },
+      {
+        "p": 14,
+        "t": "XTTS2-Streaming",
+        "url": "http://127.0.0.1:8000",
+        "apiStyle":  0,
+        "authStyle": 0,
+        "sysMsgStyle":  1,
+        "messagesPath": "",
+        "modelsPath":  "",
+        "ttsPath": "tts_stream",
+        "sttPath": "",
+        "attachmentStyle": 0,
+        "requiresUserMessageFirst": false,
+        "requiresStrictRoleAlternation": false,
+        "noDefaultVariables": false,
+        "supportsTemperature": false,
+        "supportsTopP": false,
+        "supportsRepetitionPenalty": false,
+        "ttsApiStyle": 0
+      },
+      {
+        "p": 15,
+        "t": "Crosstalk",
+        "url": "https://hamandmore.net/api/crosstalk",
+        "apiStyle":  0,
+        "authStyle": 5,
+        "sysMsgStyle":  1,
+        "messagesPath": "v1/chat/completions",
+        "modelsPath":  "v1/models",
+        "ttsPath": "",
+        "sttPath": "",
+        "attachmentStyle": 2,
+        "requiresUserMessageFirst": false,
+        "requiresStrictRoleAlternation": false,
+        "noDefaultVariables": false,
+        "supportsTemperature": true,
+        "supportsTopP": true,
+        "supportsRepetitionPenalty": false,
+        "extraVariables": {
+          "\"funding_source\"": "{{fundsource}}"
+        }
+      },
+      {
+        "p": 16,
+        "t": "LocalAI (local)",
+        "url": "http://127.0.0.1:8080",
+        "apiStyle":  0,
+        "authStyle": 0,
+        "sysMsgStyle":  1,
+        "messagesPath": "v1/chat/completions",
+        "modelsPath":  "v1/models",
+        "ttsPath": "",
+        "sttPath": "",
+        "attachmentStyle": 0,
+        "requiresUserMessageFirst": false,
+        "requiresStrictRoleAlternation": false,
+        "noDefaultVariables": false,
+        "supportsTemperature": true,
+        "supportsTopP": true,
+        "supportsRepetitionPenalty": false
+      },
+      {
+        "p": 17,
+        "t": "Google Cloud TTS",
+        "url": "https://content-texttospeech.googleapis.com",
+        "apiStyle":  0,
+        "authStyle": 4,
+        "sysMsgStyle":  1,
+        "messagesPath": "",
+        "modelsPath":  "",
+        "ttsPath": "v1beta1/text:synthesize?alt=json&key=@@APIKEY",
+        "sttPath": "",
+        "attachmentStyle": 0,
+        "requiresUserMessageFirst": false,
+        "requiresStrictRoleAlternation": false,
+        "noDefaultVariables": false,
+        "supportsTemperature": false,
+        "supportsTopP": false,
+        "supportsRepetitionPenalty": false,
+        "ttsApiStyle": 0
+      }
+    ]
+  },
+  "models": {
+    "defaults": [
+      {"p": 1, "m": "gpt-3.5-turbo-0125",      "ctx":  16384, "to": 4096, "tok": 0, "iq": 110.0, "pmi":  0.50, "pmo":  1.50, "tps": 105.0},
+      {"p": 1, "m": "gpt-3.5-turbo",           "ctx":  16384, "to": 4096, "tok": 0, "iq": 112.0, "pmi":  0.50, "pmo":  1.50, "tps": 105.0},
+      {"p": 1, "m": "gpt-3.5-turbo-1106",      "ctx":  16384, "to": 4096, "tok": 0, "iq": 107.0, "pmi":  1.0,  "pmo":  2.0,  "tps": 105.0},
+      {"p": 1, "m": "gpt-3.5-turbo-instruct",  "ctx":   4096, "to": 2048, "tok": 0, "iq": 112.0, "pmi":  1.50, "pmo":  2.0,  "tps": 105.0},
+      {"p": 1, "m": "gpt-3.5-turbo-0301",      "ctx":  16384, "to": 4096, "tok": 0, "iq": 107.0, "pmi":  1.5,  "pmo":  2.0,  "tps": 105.0},
+      {"p": 1, "m": "gpt-3.5-turbo-16k",       "ctx":  16384, "to": 4096, "tok": 0, "iq": 112.0, "pmi":  3.0,  "pmo":  4.0,  "tps": 105.0},
+      {"p": 1, "m": "gpt-3.5-turbo-0613",      "ctx":   4096, "to": 1024, "tok": 0, "iq": 112.0, "pmi":  1.5,  "pmo":  2.0,  "tps": 105.0},
+      {"p": 1, "m": "gpt-3.5-turbo-16k-0613",  "ctx":  16384, "to": 4096, "tok": 0, "iq": 112.0, "pmi":  3.0,  "pmo":  4.0,  "tps": 105.0},
+      {"p": 1, "m": "gpt-4-0125-preview",      "ctx": 128000, "to": 4096, "tok": 0, "iq": 125.0, "pmi": 10.0,  "pmo": 30.0,  "tps":  12.5},
+      {"p": 1, "m": "gpt-4-turbo-preview",     "ctx": 128000, "to": 4096, "tok": 0, "iq": 125.0, "pmi": 10.0,  "pmo": 30.0,  "tps":  14.5},
+      {"p": 1, "m": "gpt-4-1106-preview",      "ctx": 128000, "to": 4096, "tok": 0, "iq": 125.0, "pmi": 10.0,  "pmo": 30.0,  "tps":  12.5},
+      {"p": 1, "m": "gpt-4-vision-preview",    "ctx": 128000, "to": 2048, "tok": 0, "iq": 100.0, "pmi": 10.0,  "pmo": 30.0,  "tps":  12.5,
+        "other": {
+          "supportsAudio": false,
+          "supportsImages": true,
+          "supportsVideo": false,
+          "functionAPIStyle": 2,
+          "imageProfiles": [
+            {
+              "name": "Small (512x512)",
+              "scaleWidth": 512,
+              "scaleHeight": 512,
+              "scaleQuality": 90.0,
+              "tokens": 85,
+              "variable": "detail",
+              "value": "low"
+            },
+            {
+              "name": "Large",
+              "scaleWidth": 2048,
+              "scaleHeight": 2048,
+              "scaleQuality": 90.0,
+              "tokens": 2805,
+              "variable": "detail",
+              "value": "high"
+            }
+          ]
+        }
+      },
+      {"p": 1, "m": "gpt-4",                   "ctx":   8192, "to": 2048, "tok": 0, "iq": 126.0, "pmi": 30.0,  "pmo": 60.0,  "tps":  12.5},
+      {"p": 1, "m": "gpt-4-0613",              "ctx":   8192, "to": 2048, "tok": 0, "iq": 119.0, "pmi": 30.0,  "pmo": 60.0,  "tps":  12.5},
+      {"p": 1, "m": "gpt-4o",                  "ctx": 128000, "to": 4096, "tok": 0, "iq": 126.0, "pmi":  5.0,  "pmo": 15.0,  "tps":  12.5,
+        "other": {
+          "supportsAudio": true,
+          "supportsImages": true,
+          "supportsVideo": true,
+          "functionAPIStyle": 2,
+          "imageProfiles": [
+            {
+              "name": "Small (512x512)",
+              "scaleWidth": 512,
+              "scaleHeight": 512,
+              "scaleQuality": 90.0,
+              "tokens": 85,
+              "variable": "detail",
+              "value": "low"
+            },
+            {
+              "name": "Large",
+              "scaleWidth": 2048,
+              "scaleHeight": 2048,
+              "scaleQuality": 90.0,
+              "tokens": 2805,
+              "variable": "detail",
+              "value": "high"
+            }
+          ]
+        }
+      },
+      {"p": 1, "m": "gpt-4o-mini",               "ctx": 128000, "to":16000, "tok": 0, "iq": 126.0, "pmi": 0.15,"pmo":  0.6,  "tps":  50,
+        "other": {
+          "supportsAudio": true,
+          "supportsImages": true,
+          "supportsVideo": true,
+          "functionAPIStyle": 2,
+          "imageProfiles": [
+            {
+              "name": "Small (512x512)",
+              "scaleWidth": 512,
+              "scaleHeight": 512,
+              "scaleQuality": 90.0,
+              "tokens": 85,
+              "variable": "detail",
+              "value": "low"
+            },
+            {
+              "name": "Large",
+              "scaleWidth": 2048,
+              "scaleHeight": 2048,
+              "scaleQuality": 90.0,
+              "tokens": 2805,
+              "variable": "detail",
+              "value": "high"
+            }
+          ]
+        }
+      },
+      {"p": 1, "m": "gpt-4o-mini-2024-07-18",    "ctx": 128000, "to":16000, "tok": 0, "iq": 126.0, "pmi": 0.15,"pmo":  0.6,  "tps":  50,
+        "other": {
+          "supportsAudio": true,
+          "supportsImages": true,
+          "supportsVideo": true,
+          "functionAPIStyle": 2,
+          "imageProfiles": [
+            {
+              "name": "Small (512x512)",
+              "scaleWidth": 512,
+              "scaleHeight": 512,
+              "scaleQuality": 90.0,
+              "tokens": 85,
+              "variable": "detail",
+              "value": "low"
+            },
+            {
+              "name": "Large",
+              "scaleWidth": 2048,
+              "scaleHeight": 2048,
+              "scaleQuality": 90.0,
+              "tokens": 2805,
+              "variable": "detail",
+              "value": "high"
+            }
+          ]
+        }
+      },
+      {"p": 2, "m": "claude-3-5-sonnet-20240620","ctx": 200000, "to": 4096, "tok": 4, "iq": 120.0, "pmi":  3.0,"pmo": 15.0,  "tps":  53.6,
+        "other": {
+          "supportsAudio": true,
+          "supportsImages": true,
+          "supportsVideo": true,
+          "functionAPIStyle": 3,
+          "imageProfiles": [
+            {
+              "name": "Tiny (256x256)",
+              "scaleWidth": 256,
+              "scaleHeight": 256,
+              "scaleQuality": 90.0,
+              "tokens": 88
+            },
+            {
+              "name": "Small (512x512)",
+              "scaleWidth": 512,
+              "scaleHeight": 512,
+              "scaleQuality": 90.0,
+              "tokens": 350
+            },
+            {
+              "name": "Large",
+              "scaleWidth": 1024,
+              "scaleHeight": 1024,
+              "scaleQuality": 90.0,
+              "tokens": 1399
+            },
+            {
+              "name": "Large Wide",
+              "scaleWidth": 1456,
+              "scaleHeight": 819,
+              "scaleQuality": 90.0,
+              "tokens": 1590
+            },
+            {
+              "name": "Large Tall",
+              "scaleWidth": 819,
+              "scaleHeight": 1456,
+              "scaleQuality": 90.0,
+              "tokens": 1590
+            }
+          ]
+        }
+      },
+      {"p": 2, "m": "claude-3-opus-20240229",  "ctx": 200000, "to": 4096, "tok": 4, "iq": 125.0, "pmi": 15.0,  "pmo": 75.0,  "tps":  23.3},
+      {"p": 2, "m": "claude-3-sonnet-20240229","ctx": 200000, "to": 4096, "tok": 4, "iq": 120.0, "pmi":  3.0,  "pmo": 15.0,  "tps":  53.6},
+      {"p": 2, "m": "claude-3-haiku-20240307", "ctx": 200000, "to": 4096, "tok": 4, "iq": 118.0, "pmi":  0.25, "pmo":  1.25, "tps": 121.2},
+      {"p": 2, "m": "claude-2.1",              "ctx": 200000, "to": 4096, "tok": 3, "iq": 112.0, "pmi":  8.0,  "pmo": 24.0,  "tps":  30.3},
+      {"p": 2, "m": "claude-2.0",              "ctx": 100000, "to": 4096, "tok": 3, "iq": 113.0, "pmi":  8.0,  "pmo": 24.0,  "tps":  33.6},
+      {"p": 2, "m": "claude-instant-1.2",      "ctx": 100000, "to": 4096, "tok": 3, "iq": 111.0, "pmi":  0.80, "pmo":  2.40, "tps":  76.9},
+      {"p": 4, "m": "mixtral-8x7b-32768",      "ctx":  32768, "to": 4096, "tok": 3, "iq": 111.0, "pmi":  0.0,  "pmo":  0.0,  "tps": 480.0},
+      {"p": 4, "m": "llama2-70b-4096",         "ctx":   4096, "to": 2048, "tok": 3, "iq": 108.0, "pmi":  0.0,  "pmo":  0.0,  "tps": 200.0},
+      {"p": 4, "m": "gemma-7b-it",             "ctx":   8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.0,  "pmo":  0.0,  "tps": 200.0},
+      {"p": 4, "m": "llama3-70b-8192",         "ctx":   8192, "to": 2048, "tok": 3, "iq": 121.0, "pmi":  0.0,  "pmo":  0.0,  "tps": 800.0},
+      {"p": 4, "m": "gemma2-9b-it",            "ctx":   8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.0,  "pmo":  0.0,  "tps": 200.0},
+      {"p": 4, "m": "llama-3.1-8b-instant",    "ctx":   8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.0,  "pmo":  0.0,  "tps": 200.0},
+      {"p": 4, "m": "llama-3.1-70b-versatile", "ctx":   8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.0,  "pmo":  0.0,  "tps": 200.0},
+      {"p": 4, "m": "llama-3.1-405b-reasoning","ctx": 131072, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.0,  "pmo":  0.0,  "tps": 200.0},
+      {"p": 5, "m": "gemini-pro",              "ctx":  32768, "to": 2048, "tok": 3, "iq": 120.0, "pmi":  0.5,  "pmo":  1.5,  "tps":  88.5},
+      {"p": 5, "m": "gemini-1.5-pro-latest",   "ctx": 1000000, "to": 8192, "tok": 3, "iq": 120.0, "pmi":  7.0,  "pmo": 21.0,  "tps":  30.0},
+      {"p": 5, "m": "gemini-1.5-flash",        "ctx": 1000000, "to": 8192, "tok": 3, "iq": 120.0, "pmi":  0.075,  "pmo":  0.3,  "tps":  88.5,
+        "other": {
+          "supportsAudio": true,
+          "supportsImages": true,
+          "supportsVideo": true,
+          "functionAPIStyle": 1,
+          "imageProfiles": [
+            {
+              "name": "Small (384x384)",
+              "scaleWidth": 384,
+              "scaleHeight": 384,
+              "scaleQuality": 90.0,
+              "tokens": 258
+            },
+            {
+              "name": "Medium",
+              "scaleWidth": 1152,
+              "scaleHeight": 1152,
+              "scaleQuality": 90.0,
+              "tokens": 1032
+            },
+            {
+              "name": "Large",
+              "scaleWidth": 3072,
+              "scaleHeight": 3072,
+              "scaleQuality": 90.0,
+              "tokens": 4128
+            }
+          ]
+        }
+      },
+      {"p": 6, "m": "mistral-large-2407",    "ctx":  32768, "to": 4096, "tok": 3, "iq": 115.0, "pmi":  3.0,  "pmo": 9.0,  "tps":  35.5},
+      {"p": 6, "m": "mistral-large-2402",    "ctx":  32768, "to": 4096, "tok": 3, "iq": 115.0, "pmi":  8.0,  "pmo": 24.0,  "tps":  35.5},
+      {"p": 6, "m": "mistral-large-latest",    "ctx":  32768, "to": 4096, "tok": 3, "iq": 115.0, "pmi":  3.0,  "pmo": 9.0,  "tps":  35.5},
+      {"p": 6, "m": "mistral-medium-latest",   "ctx":  32768, "to": 4096, "tok": 3, "iq": 114.0, "pmi":  2.7,  "pmo":  8.1,  "tps":  16.5},
+      {"p": 6, "m": "mistral-small-latest",    "ctx":  32768, "to": 4096, "tok": 3, "iq": 100.0, "pmi":  2.0,  "pmo":  6.0,  "tps":  80.9},
+      {"p": 6, "m": "open-mistral-nemo",       "ctx":  128000, "to": 4096, "tok": 3, "iq": 115.0, "pmi":  0.3,  "pmo": 0.3,  "tps":  35.5},
+      {"p": 6, "m": "open-mixtral-8x7b",       "ctx":  32768, "to": 2048, "tok": 3, "iq": 111.0, "pmi":  0.7,  "pmo":  0.7,  "tps": 115.5},
+      {"p": 6, "m": "open-mistral-7b",         "ctx":  32768, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.25, "pmo":  0.25, "tps": 108.2},
+      {"p": 7, "m": "llama3:instruct",         "ctx": 32768, "to": 2048, "tok": 3, "iq": 115.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0},
+      {"p": 7, "m": "llama3:70b-instruct",     "ctx": 32768, "to": 2048, "tok": 3, "iq": 121.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0},
+      {"p": 7, "m": "phi3:instruct",           "ctx": 131072, "to": 2048, "tok": 3, "iq": 100.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0},
+      {"p": 7, "m": "wizardlm2:7b",            "ctx": 8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0},
+      {"p": 7, "m": "wizardlm2:8x22b",         "ctx": 8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0},
+      {"p": 7, "m": "mistral",                 "ctx": 8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0},
+      {"p": 7, "m": "gemma2",                  "ctx": 8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0},
+      {"p": 7, "m": "gemma2:27b",              "ctx": 8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0},
+      {"p": 7, "m": "gemma:7b",                "ctx": 8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0},
+      {"p": 7, "m": "gemma:2b",                "ctx": 8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0},
+      {"p": 7, "m": "mixtral",                 "ctx": 8192, "to": 2048, "tok": 3, "iq": 111.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0},
+      {"p": 7, "m": "codegemma:7b",            "ctx": 8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0},
+      {"p": 7, "m": "codegemma:2b",            "ctx": 8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0},
+      {"p": 7, "m": "llava:34b",               "ctx": 8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0,
+        "other": {
+          "supportsAudio": false,
+          "supportsImages": true,
+          "supportsVideo": false,
+          "functionAPIStyle": 1,
+          "imageProfiles": [
+            {
+              "name": "Small (672x672)",
+              "scaleWidth": 672,
+              "scaleHeight": 672,
+              "scaleQuality": 90.0,
+              "tokens": 88
+            },
+            {
+              "name": "Portrait (336x1344)",
+              "scaleWidth": 336,
+              "scaleHeight": 1344,
+              "scaleQuality": 90.0,
+              "tokens": 350
+            },
+            {
+              "name": "Landscape (1344x336)",
+              "scaleWidth": 1344,
+              "scaleHeight": 336,
+              "scaleQuality": 90.0,
+              "tokens": 1399
+            }
+          ]
+        }
+      },
+      {"p": 7, "m": "llava:13b",               "ctx": 8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0,
+        "other": {
+          "supportsAudio": false,
+          "supportsImages": true,
+          "supportsVideo": false,
+          "functionAPIStyle": 1,
+          "imageProfiles": [
+            {
+              "name": "Small (672x672)",
+              "scaleWidth": 672,
+              "scaleHeight": 672,
+              "scaleQuality": 90.0,
+              "tokens": 88
+            },
+            {
+              "name": "Portrait (336x1344)",
+              "scaleWidth": 336,
+              "scaleHeight": 1344,
+              "scaleQuality": 90.0,
+              "tokens": 350
+            },
+            {
+              "name": "Landscape (1344x336)",
+              "scaleWidth": 1344,
+              "scaleHeight": 336,
+              "scaleQuality": 90.0,
+              "tokens": 1399
+            }
+          ]
+        }
+      },
+      {"p": 7, "m": "llava",                   "ctx": 8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0,
+        "other": {
+          "supportsAudio": false,
+          "supportsImages": true,
+          "supportsVideo": false,
+          "functionAPIStyle": 1,
+          "imageProfiles": [
+            {
+              "name": "Small (672x672)",
+              "scaleWidth": 672,
+              "scaleHeight": 672,
+              "scaleQuality": 90.0,
+              "tokens": 88
+            },
+            {
+              "name": "Portrait (336x1344)",
+              "scaleWidth": 336,
+              "scaleHeight": 1344,
+              "scaleQuality": 90.0,
+              "tokens": 350
+            },
+            {
+              "name": "Landscape (1344x336)",
+              "scaleWidth": 1344,
+              "scaleHeight": 336,
+              "scaleQuality": 90.0,
+              "tokens": 1399
+            }
+          ]
+        }
+      },
+      {"p": 7, "m": "qwen:110b",               "ctx": 8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0},
+      {"p": 7, "m": "qwen:72b",                "ctx": 8192, "to": 2048, "tok": 3, "iq": 115.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0},
+      {"p": 7, "m": "qwen:32b",                "ctx": 8192, "to": 2048, "tok": 3, "iq": 113.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0},
+      {"p": 7, "m": "qwen:14b",                "ctx": 8192, "to": 2048, "tok": 3, "iq": 112.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0},
+      {"p": 7, "m": "qwen:7b",                 "ctx": 8192, "to": 2048, "tok": 3, "iq": 108.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0},
+      {"p": 7, "m": "dolphin-mixtral",         "ctx": 8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0},
+      {"p": 7, "m": "gemma2",           "ctx": 8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0},
+      {"p": 7, "m": "gemma2:27b",              "ctx": 8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0},
+      {"p": 7, "m": "llama3.1",                "ctx": 8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0},
+      {"p": 7, "m": "llama3.1:70b",            "ctx": 8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi": 0.0,  "pmo": 0.0,  "tps": 10.0},
+      {"p": 8, "m": "generic2k",               "ctx":   2048, "to": 1024, "tok": 3, "iq": 100.0, "pmi":  0.0,  "pmo":  0.0,  "tps":  10.0},
+      {"p": 8, "m": "generic4k",               "ctx":   4096, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.0,  "pmo":  0.0,  "tps":  10.0},
+      {"p": 8, "m": "generic8k",               "ctx":   8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.0,  "pmo":  0.0,  "tps":  10.0},
+      {"p": 8, "m": "generic16k",              "ctx":  16384, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.0,  "pmo":  0.0,  "tps":  10.0},
+      {"p": 9, "m": "generic2k",               "ctx":   2048, "to": 1024, "tok": 3, "iq": 100.0, "pmi":  0.0,  "pmo":  0.0,  "tps":  10.0},
+      {"p": 9, "m": "generic4k",               "ctx":   4096, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.0,  "pmo":  0.0,  "tps":  10.0},
+      {"p": 9, "m": "generic8k",               "ctx":   8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.0,  "pmo":  0.0,  "tps":  10.0},
+      {"p": 9, "m": "generic16k",              "ctx":  16384, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.0,  "pmo":  0.0,  "tps":  10.0},
+      {"p": 15, "m": "crosstalk-free",         "ctx":   8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.0,  "pmo":  0.0, "tps":   300.0},
+      {"p": 15, "m": "crosstalk-small",        "ctx":   8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.07,  "pmo":  0.08, "tps":   300.0},
+      {"p": 15, "m": "crosstalk-large",        "ctx": 128000, "to":16000, "tok": 3, "iq": 100.0, "pmi":  0.2,  "pmo":  0.65, "tps":   300.0},
+      {"p": 15, "m": "llama3-8b",              "ctx":   8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.0,  "pmo":  0.0, "tps":   300.0},
+      {"p": 15, "m": "llama3-70b",             "ctx":   8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.6,  "pmo":  0.8,  "tps":  330.0},
+      {"p": 15, "m": "llama3-405b",            "ctx": 131072, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  3.5,  "pmo":  6.5, "tps":  100.0},
+      {"p": 15, "m": "llama3.1-8b-free",       "ctx":   8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.0,  "pmo":  0.0, "tps":  100.0},
+      {"p": 15, "m": "llama3.1-8b",            "ctx":   8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi": 0.07,  "pmo": 0.08, "tps":  100.0},
+      {"p": 15, "m": "llama3.1-70b",           "ctx":   8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.8,  "pmo": 0.85, "tps":  100.0},
+      {"p": 15, "m": "llama3.1-405b",          "ctx": 131072, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  3.5,  "pmo":  6.5, "tps":  100.0},
+      {"p": 15, "m": "mixtral",                "ctx":  32768, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.25, "pmo":  0.25, "tps":  575.0},
+      {"p": 15, "m": "gemma2-27b-it",          "ctx":  4096, "to": 2048,  "tok": 3, "iq": 100.0, "pmi":  0.72, "pmo":  0.72, "tps":  100.0},
+      {"p": 15, "m": "phi3-medium-128k-instruct","ctx": 128000, "to": 2048, "tok":3,"iq": 100.0, "pmi":  0.0,  "pmo":  0.0, "tps":  100.0},
+      {"p": 15, "m": "dolphin-2.9-llama3-70b", "ctx":  8192, "to": 2048,  "tok": 3, "iq": 100.0, "pmi":  0.6,  "pmo":  0.8, "tps":  100.0},
+      {"p": 15, "m": "qwen-2-7b-instruct",     "ctx": 32768, "to": 2048,  "tok": 3, "iq": 100.0, "pmi":  0.0,  "pmo":  0.0, "tps":  100.0},
+      {"p": 15, "m": "qwen-2-72b-instruct",    "ctx": 32768, "to": 2048,  "tok": 3, "iq": 100.0, "pmi":  0.75,  "pmo":  0.8, "tps":  100.0},
+      {"p": 15, "m": "yi-large",               "ctx": 32768, "to": 2048,  "tok": 3, "iq": 100.0, "pmi":  3.0,  "pmo":  3.0, "tps":  100.0},
+      {"p": 15, "m": "command-r",              "ctx": 128000, "to": 2048,  "tok": 3, "iq": 100.0, "pmi":  0.5,  "pmo":  1.5, "tps":  100.0},
+      {"p": 15, "m": "command-r-plus",         "ctx": 128000, "to": 2048,  "tok": 3, "iq": 100.0, "pmi":  3.0,  "pmo":  15.0, "tps":  100.0},
+      {"p": 15, "m": "mistral-nemo",           "ctx":  128000, "to": 2048,"tok": 3, "iq": 100.0, "pmi":  0.3,  "pmo":  0.3, "tps":  100.0},
+      {"p": 15, "m": "mistral-large",           "ctx": 128000, "to": 2048,"tok": 3, "iq": 100.0, "pmi":  3.0,  "pmo":  9.0, "tps":  100.0},
+      {"p": 15, "m": "gemma2-9b-it",           "ctx":   8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi": 0.25,  "pmo":  0.25, "tps":  500.0},
+      {"p": 15, "m": "gemini-pro-1.5",         "ctx":2800000, "to": 4096, "tok": 3, "iq": 100.0, "pmi": 2.50,  "pmo":  7.50, "tps":  500.0},
+      {"p": 15, "m": "gpt-4o",                 "ctx":   8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  5.0,  "pmo": 15.0,  "tps":  100.0,
+        "other": {
+          "functionAPIStyle": 2
+        }
+      },
+      {"p": 15, "m": "gpt-4o-mini",            "ctx": 128000, "to":16000, "tok": 3, "iq": 100.0, "pmi": 0.15,  "pmo":  0.6,  "tps":  100.0,
+        "other": {
+          "functionAPIStyle": 2
+        }
+      },
+      {"p": 15, "m": "sonnet-3.5",             "ctx":   8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  3.0,  "pmo": 15.0,  "tps":  100.0,
+        "other": {
+          "functionAPIStyle": 3
+        }
+      },
+      {"p": 15, "m": "haiku-3",                "ctx":   8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi": 0.25,  "pmo":  1.25, "tps":  100.0},
+      {"p": 15, "m": "welcome",                "ctx":   2048, "to": 1024, "tok": 3, "iq": 100.0, "pmi":  0.0,  "pmo":  0.0,  "tps":  100.0},
+      {"p": 15, "m": "roleplay",               "ctx":   8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.2, "pmo":   0.2, "tps":  1250.0},
+      {"p": 15, "m": "roleplay-free",          "ctx":   8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.0,  "pmo":  0.0, "tps":   100.0},
+      {"p": 15, "m": "roleplay-clean",         "ctx":   8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.15, "pmo":  0.60, "tps":  100.0},
+      {"p": 15, "m": "roleplay-mythomax",      "ctx":   8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.2,  "pmo":  0.2,  "tps":  100.0},
+      {"p": 15, "m": "roleplay-soliloquy",     "ctx":   8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.05, "pmo":  0.05, "tps":  100.0},
+      {"p": 15, "m": "roleplay-lumimaid",      "ctx":   8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.19, "pmo":  1.13, "tps":  100.0},
+      {"p": 16, "m": "gemma-2b",               "ctx":   8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.0,  "pmo":  0.0,  "tps":  30.0},
+      {"p": 16, "m": "l3-8b-stheno-v3.2-iq-imatrix", "ctx": 8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.0,"pmo": 0.0, "tps":  30.0},
+      {"p": 16, "m": "dolphin-2.9-llama3-8b",  "ctx":   8192, "to": 2048, "tok": 3, "iq": 100.0, "pmi":  0.0,  "pmo":  0.0,  "tps":  30.0}
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/language_feature_items" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/language_dialog_item_padding" android:baselineAligned="false">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/item_chat" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <RelativeLayout android:background="@drawable/bg_circle" android:layout_width="@dimen/default_touch_target" android:layout_height="@dimen/default_touch_target">
+                <ImageView android:layout_width="@dimen/language_dialog_image_dimen" android:layout_height="@dimen/language_dialog_image_dimen" android:src="@drawable/quantum_gm_ic_chat_gm_grey_24" android:tint="?android:colorAccent" android:layout_centerInParent="true" android:importantForAccessibility="no" />
+            </RelativeLayout>
+            <TextView android:textSize="@dimen/language_dialog_info_text_size" android:textColor="?android:textColorPrimary" android:gravity="center" android:layout_gravity="center" android:id="@id/item_chat_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/language_dialog_icon_text_padding" android:text="@string/label_item_chat" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/item_caption" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <RelativeLayout android:background="@drawable/bg_circle" android:layout_width="@dimen/default_touch_target" android:layout_height="@dimen/default_touch_target">
+                <ImageView android:layout_width="@dimen/language_dialog_image_dimen" android:layout_height="@dimen/language_dialog_image_dimen" android:src="@drawable/quantum_gm_ic_subtitles_gm_grey_24" android:tint="?android:colorAccent" android:layout_centerInParent="true" android:importantForAccessibility="no" />
+            </RelativeLayout>
+            <TextView android:textSize="@dimen/language_dialog_info_text_size" android:textColor="?android:textColorPrimary" android:gravity="center" android:layout_gravity="center" android:id="@id/item_caption_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/language_dialog_icon_text_padding" android:text="@string/label_item_caption" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/item_camera" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <RelativeLayout android:background="@drawable/bg_circle" android:layout_width="@dimen/default_touch_target" android:layout_height="@dimen/default_touch_target">
+                <ImageView android:layout_width="@dimen/language_dialog_image_dimen" android:layout_height="@dimen/language_dialog_image_dimen" android:src="@drawable/quantum_gm_ic_camera_alt_gm_grey_24" android:tint="?android:colorAccent" android:layout_centerInParent="true" android:importantForAccessibility="no" />
+            </RelativeLayout>
+            <TextView android:textSize="@dimen/language_dialog_info_text_size" android:textColor="?android:textColorPrimary" android:gravity="center" android:layout_gravity="center" android:id="@id/item_camera_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/language_dialog_icon_text_padding" android:text="@string/label_item_camera" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/item_interpreter" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <RelativeLayout android:background="@drawable/bg_circle" android:layout_width="@dimen/default_touch_target" android:layout_height="@dimen/default_touch_target">
+                <ImageView android:layout_width="@dimen/language_dialog_image_dimen" android:layout_height="@dimen/language_dialog_image_dimen" android:src="@drawable/interpreter_mode_icon" android:tint="?android:colorAccent" android:layout_centerInParent="true" android:importantForAccessibility="no" />
+            </RelativeLayout>
+            <TextView android:textSize="@dimen/language_dialog_info_text_size" android:textColor="?android:textColorPrimary" android:gravity="center" android:layout_gravity="center" android:id="@id/item_interpreter_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/language_dialog_icon_text_padding" android:text="@string/label_item_interpreter" />
+        </LinearLayout>
+    </LinearLayout>
+</merge>

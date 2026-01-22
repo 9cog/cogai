@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="other">%d estettyä sovellusta</item>
+        <item quantity="one">%d estetty sovellus</item>
+    </plurals>
+    <plurals name="survey_star_rating">
+        <item quantity="other">%1$d/%2$d tähteä</item>
+        <item quantity="one">%1$d/%2$d tähteä</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="other">Tekstitykset %d kielellä</item>
+        <item quantity="one">Tekstitykset %d kielellä</item>
+    </plurals>
+</resources>

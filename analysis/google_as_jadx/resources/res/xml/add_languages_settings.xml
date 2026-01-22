@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" android:persistent="false">
+    <PreferenceCategory android:persistent="false" android:title="@string/your_languages_title" android:key="@string/your_languages_key"/>
+    <PreferenceCategory android:persistent="false" android:title="@string/available_languages_title" android:key="@string/available_languages_key"/>
+</PreferenceScreen>

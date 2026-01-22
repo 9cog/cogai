@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="one">%d заблокований додаток</item>
+        <item quantity="few">%d заблоковані додатки</item>
+        <item quantity="many">%d заблокованих додатків</item>
+        <item quantity="other">%d заблокованого додатка</item>
+    </plurals>
+    <plurals name="survey_star_rating">
+        <item quantity="one">%1$d зірочка з %2$d</item>
+        <item quantity="few">%1$d зірочки з %2$d</item>
+        <item quantity="many">%1$d зірочок з %2$d</item>
+        <item quantity="other">%1$d зірочки з %2$d</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="one">Субтитри %d мовою</item>
+        <item quantity="few">Субтитри %d мовами</item>
+        <item quantity="many">Субтитри %d мовами</item>
+        <item quantity="other">Субтитри %d мови</item>
+    </plurals>
+</resources>

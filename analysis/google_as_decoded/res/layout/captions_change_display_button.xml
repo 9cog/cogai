@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ImageButton android:id="@id/captions_change_display_button" android:background="@drawable/captions_round_button" android:visibility="gone" android:layout_width="@dimen/captions_change_display_button_width" android:layout_height="@dimen/captions_change_display_button_height" android:layout_marginTop="@dimen/captions_change_display_button_margin" android:src="@drawable/quantum_gm_ic_swap_horiz_vd_theme_24" android:tint="?colorOnSurface" android:layout_below="@id/captions_box" android:contentDescription="@string/captions_change_display_content_description" android:layout_marginEnd="?captionsBoxHorizontalMargin" android:layout_alignParentEnd="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="abc_action_bar_up_description">Navigate up</string>
+    <string name="abc_action_mode_done">Done</string>
+    <string name="abc_capital_off">OFF</string>
+    <string name="abc_capital_on">ON</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">space</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Search…</string>
+    <string name="abc_searchview_description_clear">Clear query</string>
+    <string name="abc_searchview_description_search">Search</string>
+    <string name="abc_searchview_description_submit">Submit query</string>
+    <string name="abc_searchview_description_voice">Voice search</string>
+    <string name="abc_toolbar_collapse_description">Collapse</string>
+    <string name="add_contact">Add</string>
+    <string name="add_contact_desc">Add to contacts</string>
+    <string name="background_transparency_title">Background transparency</string>
+    <string name="browse">Open</string>
+    <string name="browse_desc">Open selected URL</string>
+    <string name="call_confirmation_dialog_name">Enable Live Caption confirmation dialog</string>
+    <string name="call_muted">You are muted</string>
+    <string name="call_system_message_prefix">System</string>
+    <string name="call_user_typed_input_prefix">You</string>
+    <string name="caption_calls">CAPTION CALL</string>
+    <string name="captions_a11y_label_caption_preference_button">Launch Caption Preference Page</string>
+    <string name="captions_a11y_label_dismiss_download_chip">Dismiss Suggestion to Download</string>
+    <string name="captions_a11y_label_dismiss_promo_chip">Dismiss Suggestion</string>
+    <string name="captions_a11y_label_dismiss_translate_chip">Dismiss Suggestion to Translate</string>
+    <string name="captions_a11y_label_ec_toggle">Expressive Captions</string>
+    <string name="captions_a11y_label_live_transcribe_button">Launch Live Transcribe</string>
+    <string name="captions_a11y_label_overflow_button">More settings</string>
+    <string name="captions_a11y_label_reveal_language_bar">Show languages</string>
+    <string name="captions_a11y_switch_access_cancel">"Don't caption calls"</string>
+    <string name="captions_a11y_switch_access_collapse">Collapse</string>
+    <string name="captions_a11y_switch_access_dismiss">Dismiss</string>
+    <string name="captions_a11y_switch_access_dont_ask_again">"Don't ask again"</string>
+    <string name="captions_a11y_switch_access_enable">Caption calls</string>
+    <string name="captions_a11y_switch_access_expand">Expand</string>
+    <string name="captions_a11y_switch_access_move_down">Move Down</string>
+    <string name="captions_a11y_switch_access_move_left">Move Left</string>
+    <string name="captions_a11y_switch_access_move_right">Move Right</string>
+    <string name="captions_a11y_switch_access_move_to_center">Move To Center</string>
+    <string name="captions_a11y_switch_access_move_up">Move Up</string>
+    <string name="captions_ambient_sound_event_applause">applause</string>
+    <string name="captions_ambient_sound_event_cheering">cheers</string>
+    <string name="captions_ambient_sound_event_clapping">clapping</string>
+    <string name="captions_ambient_sound_event_music">music</string>
+    <string name="captions_ambient_sound_event_screaming">screaming</string>
+    <string name="captions_ambient_sound_event_singing">singing</string>
+    <string name="captions_ambient_sound_format_multiple">[%1$s and %2$s]</string>
+    <string name="captions_asr_only_source_language_prefix_title">Live Caption in</string>
+    <string name="captions_calls_settings_category_text">Live Caption in calls</string>
+    <string name="captions_change_display_content_description">Change Display</string>
+    <string name="captions_conference_disclaimer">Live Caption is intended for calls with only 1 other person.</string>
+    <string name="captions_drag_bar_hint">Try dragging to resize</string>
+    <string name="captions_ec_effects_launch_hint">NEW expressive details in Live Captions</string>
+    <string name="captions_foreground_download_failed_toast_text">Couldn’t download Live Caption data. Go to Settings > Sound > Live Caption.</string>
+    <string name="captions_foreground_download_notification_header_text">Live Caption</string>
+    <string name="captions_foreground_download_notification_text">Downloading caption data</string>
+    <string name="captions_illustration_content_description">Live Caption illustration</string>
+    <string name="captions_lang_picker_lr_voices_settings_info">You can choose your voice in <annotation name="voices_settings_link"> Live Caption settings </annotation></string>
+    <string name="captions_learn_more_button">Learn more</string>
+    <string name="captions_live_caption_main_switch">Use Live Caption</string>
+    <string name="captions_live_caption_name">Live Caption</string>
+    <string name="captions_live_transcribe_launch_hint">Launch Live Transcribe</string>
+    <string name="captions_non_transcribable_speech_format">[no %1$s speech detected]</string>
+    <string name="captions_notification_close_action">Turn off</string>
+    <string name="captions_notification_header_text">Live Caption is on</string>
+    <string name="captions_notification_text">"Speech is captioned automatically. 
+
+Uses additional battery."</string>
+    <string name="captions_onboarding_description">"Live Caption detects speech on your device and automatically generates captions. 
+
+When speech is captioned, this feature uses additional battery. All audio and captions are processed locally and never leave the device."</string>
+    <string name="captions_onboarding_description_english_only">" Currently available in English only."</string>
+    <string name="captions_onboarding_ok_btn">Got it</string>
+    <string name="captions_phone_dismiss_hint">Drag down to dismiss</string>
+    <string name="captions_recognition_full_format">♫ %1$s by %2$s ♫</string>
+    <string name="captions_settings_caption_preferences_summary">Set caption size and style</string>
+    <string name="captions_settings_caption_preferences_title">Caption Preferences</string>
+    <string name="captions_settings_category_text">Settings</string>
+    <string name="captions_settings_content_description_learn_more">Learn more about Live Caption</string>
+    <string name="captions_settings_download_button">Download</string>
+    <string name="captions_settings_download_dialog_download_now">Download now</string>
+    <string name="captions_settings_download_dialog_message">Make sure you’re connected to Wi-Fi while downloading caption data. Downloading over a mobile network may result in additional charges.</string>
+    <string name="captions_settings_download_dialog_title">Update size is up to %1$d MB</string>
+    <string name="captions_settings_download_summary">Update your software to enable this feature.</string>
+    <string name="captions_settings_ec_switch_summary">Adds styles to captions to better convey tone and labels non-speech sounds</string>
+    <string name="captions_settings_ec_switch_title">Expressive captions</string>
+    <string name="captions_settings_emotion_intensity_switch_summary">Uses text formatting to better convey tone, like capital letters for shouting</string>
+    <string name="captions_settings_emotion_intensity_switch_title">Add styles to captions</string>
+    <string name="captions_settings_enable_for_calls_name">Caption calls</string>
+    <string name="captions_settings_enable_typed_input_description">Responses are read aloud to the other caller using Speech Services by Google</string>
+    <string name="captions_settings_enable_typed_input_title">Type responses during calls</string>
+    <string name="captions_settings_footer_learn_more">Learn more</string>
+    <string name="captions_settings_icon_in_volume_switch_title">Live Caption in volume control</string>
+    <string name="captions_settings_info_text_beginning">How to use Live Caption</string>
+    <string name="captions_settings_info_text_body">"
+All audio and captions are processed on your device. They’re never sent to Google."</string>
+    <string name="captions_settings_info_text_body_english_only">"
+Live Caption is available in English only."</string>
+    <string name="captions_settings_info_text_body_header">Live Caption increases battery usage.</string>
+    <string name="captions_settings_info_text_bullets">"To move captions, touch and hold. Then drag up or down.
+To expand captions, double-tap them."</string>
+    <string name="captions_settings_language_chooser_english_only_summary">English only. More languages coming soon.</string>
+    <string name="captions_settings_language_chooser_title">Languages</string>
+    <string name="captions_settings_lr_info_text_body">"
+All audio, captions, and typed responses during calls are processed on your device. They’re never sent to Google."</string>
+    <string name="captions_settings_missing_permissions_button">Allow Permissions</string>
+    <string name="captions_settings_missing_permissions_summary">Allow permissions to enable this feature.</string>
+    <string name="captions_settings_model_not_available_description">Live Caption needs to download caption data. Connect to Wi-Fi.</string>
+    <string name="captions_settings_profanity_switch_summary">Profanity will be replaced with an asterisk symbol *</string>
+    <string name="captions_settings_profanity_switch_title">Hide profanity</string>
+    <string name="captions_settings_provider_summary">Automatically caption speech</string>
+    <string name="captions_settings_sound_labels_switch_summary">Includes sounds like laughter, applause, and music</string>
+    <string name="captions_settings_sound_labels_switch_title">Show sound labels</string>
+    <string name="captions_settings_text_body_title">"
+Keep in mind"</string>
+    <string name="captions_settings_top_intro">Live Caption detects speech on your device and automatically generates captions</string>
+    <string name="captions_settings_tts_voice_select_title">Voice for typed responses</string>
+    <string name="captions_settings_typing_voice_chooser_disclaimer">When you type and send a response during a call, your message will be read aloud in this voice.</string>
+    <string name="captions_settings_typing_voice_chooser_title">Voice for typed responses</string>
+    <string name="captions_settings_typing_voice_pause_button">Pause</string>
+    <string name="captions_settings_typing_voice_play_button">Play</string>
+    <string name="captions_settings_typing_voice_sample_text">Hi, how are you doing today?</string>
+    <string name="captions_settings_typing_voice_selected">Selected</string>
+    <string name="captions_songs_support">"%1$s
+Song lyrics aren’t captioned."</string>
+    <string name="captions_sound_event_applause">(Applause)</string>
+    <string name="captions_sound_event_cheering">(Cheering)</string>
+    <string name="captions_sound_event_clapping">(Clapping)</string>
+    <string name="captions_sound_event_cough_vocal_burst">[coughs]</string>
+    <string name="captions_sound_event_cough_vocal_burst_plural">[coughing]</string>
+    <string name="captions_sound_event_crying_vocal_burst">[crying]</string>
+    <string name="captions_sound_event_crying_vocal_burst_plural">[crying]</string>
+    <string name="captions_sound_event_gasp_vocal_burst">[gasps]</string>
+    <string name="captions_sound_event_gasp_vocal_burst_plural">[gasping]</string>
+    <string name="captions_sound_event_groan_vocal_burst">[groaning]</string>
+    <string name="captions_sound_event_groan_vocal_burst_plural">[groaning]</string>
+    <string name="captions_sound_event_laughter">(Laughter)</string>
+    <string name="captions_sound_event_laughter_vocal_burst">[laughter]</string>
+    <string name="captions_sound_event_laughter_vocal_burst_plural">[laughter]</string>
+    <string name="captions_sound_event_music">(Music)</string>
+    <string name="captions_sound_event_pant_vocal_burst">[panting]</string>
+    <string name="captions_sound_event_pant_vocal_burst_plural">[panting]</string>
+    <string name="captions_sound_event_sigh_vocal_burst">[sighs]</string>
+    <string name="captions_sound_event_sigh_vocal_burst_plural">[sighs]</string>
+    <string name="captions_sound_event_snort_vocal_burst">[snorts]</string>
+    <string name="captions_sound_event_snort_vocal_burst_plural">[snorting]</string>
+    <string name="captions_toast_service_start_reminder">Captions appear when speech is detected</string>
+    <string name="captions_toast_stream_opted_out">This app has disabled Live Caption</string>
+    <string name="copy">Copy</string>
+    <string name="customization_category_title">Customization</string>
+    <string name="dial">Call</string>
+    <string name="dial_desc">Call selected phone number</string>
+    <string name="dont_ask_again">"Don't ask again"</string>
+    <string name="dont_caption_calls">"DON'T CAPTION CALL"</string>
+    <string name="download_cancel">Cancel</string>
+    <string name="download_detected_language_button">Download %s</string>
+    <string name="download_detected_language_prompt_after_dismissal_description">To download %s later, tap the language button below and add a language</string>
+    <string name="download_detected_language_prompt_description_without_translate">Download %s to get captions</string>
+    <string name="download_language_pack_details">Download this update (%1$s) to use speech recognition offline</string>
+    <string name="download_prompt">Download</string>
+    <string name="download_title">Download %1$s update</string>
+    <string name="downloading_chip_error_message">Download failed</string>
+    <string name="downloading_chip_title">Downloading…</string>
+    <string name="ec_toggle_action">toggle</string>
+    <string name="email">Email</string>
+    <string name="email_desc">Email selected address</string>
+    <string name="expand_button_title">Advanced</string>
+    <string name="expressive_captions_illustration_content_description">Expressive captions illustration</string>
+    <string name="expressive_captions_main_switch">Use expressive captions</string>
+    <string name="expressive_captions_settings_desc">"Expressive captions works best on audio with clear speech and sounds. Results may sometimes be inaccurate.
+
+This feature is currently only available for US English content."</string>
+    <string name="expressive_captions_settings_footer_learn_more">Learn more about expressive captions</string>
+    <string name="expressive_captions_settings_title">Expressive captions</string>
+    <string name="expressive_captions_settings_top_intro">Expressive captions use text formatting to better convey tone. You’ll also see labels for non-speech sounds, like laughter or music.</string>
+    <string name="footer_description">"How to use Live Caption
+ "<li>To move captions, touch and hold. Then drag up or down.</li>"
+ "<li>To expand captions, double-tap them.</li>"
+ 
+Keep in mind
+ "<li>Live Caption increases battery usage.</li>"
+ "<li>All audio, captions, and typed responses during calls are processed on your device. They’re never sent to Google.</li>"
+ "<li>Song lyrics aren’t captioned.</li>"
+ "<li>Live Caption is intended for calls with only one other person.</li>"
+"</string>
+    <string name="hide_keyboard_description">Dismiss typed input</string>
+    <string name="language_pack_download_notification_title">Downloading %1$s Update</string>
+    <string name="language_picker_checkmark_content_description">Selected</string>
+    <string name="language_picker_title_captions_language">Show captions in</string>
+    <string name="language_picker_title_source_translation_language">Translate from</string>
+    <string name="multilang_language_chooser_title">Languages</string>
+    <string name="not_set">Not set</string>
+    <string name="overflow_captions_settings_button_text">Live Caption settings</string>
+    <string name="promo_chip_notification_action_button">Turn on</string>
+    <string name="promo_chip_text">Try Live Caption in %s</string>
+    <string name="sms">Message</string>
+    <string name="sms_desc">Message selected phone number</string>
+    <string name="suggest_detected_languages_summary">New languages require downloading to get captions or translations</string>
+    <string name="suggest_detected_languages_summary_without_translate">New languages require downloading to get captions</string>
+    <string name="suggest_detected_languages_title">Suggest detected languages</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="system_message_call_starts">[Call started. Captions will appear here.]</string>
+    <string name="translate_chip_call_to_action">Translate</string>
+    <string name="translate_dropdowns_title">Translate captions</string>
+    <string name="translate_preference_views_cancel_button_text">Cancel</string>
+    <string name="translate_preference_views_done_button_text">Done</string>
+    <string name="type_a_message">Type a message</string>
+    <string name="typing_keyboard_button">Switch to typing view</string>
+    <string name="typing_send_button">send</string>
+    <string name="typing_voice_language_selector_hint">Response language</string>
+    <string name="use_lc_for_calls">Use Live Caption for calls?</string>
+    <string name="v7_preference_off">OFF</string>
+    <string name="v7_preference_on">ON</string>
+    <string name="voice_announcement_description">Captions of what the other person says will appear here.</string>
+</resources>

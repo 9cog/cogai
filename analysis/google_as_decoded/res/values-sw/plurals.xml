@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="other">Programu %d zimezuiwa</item>
+        <item quantity="one">Programu %d imezuiwa</item>
+    </plurals>
+    <plurals name="survey_star_rating">
+        <item quantity="other">Nyota %1$d kati ya %2$d</item>
+        <item quantity="one">Nyota %1$d kati ya %2$d</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="other">Manukuu katika lugha %d</item>
+        <item quantity="one">Manukuu katika lugha %d</item>
+    </plurals>
+</resources>

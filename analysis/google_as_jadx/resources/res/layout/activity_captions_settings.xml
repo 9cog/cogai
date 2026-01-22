@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/captions_settings_scroll_view" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <fragment android:id="@+id/fragment_captions_service_enabled_preference" android:layout_width="match_parent" android:layout_height="wrap_content" class="com.google.android.apps.miphone.aiai.captions.settingsui.settingsfragments.CaptionsServiceEnabledPreferenceFragment"/>
+        <fragment android:id="@+id/fragment_captions_volume_control_preference" android:layout_width="match_parent" android:layout_height="wrap_content" class="com.google.android.apps.miphone.aiai.captions.settingsui.settingsfragments.CaptionsAdditionalSettingsPreferenceFragment"/>
+        <FrameLayout android:id="@+id/basic_settings_fragment_container" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <FrameLayout android:id="@+id/fragment_captions_augmented_modality_preferences_container" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <FrameLayout android:id="@+id/fragment_captions_augmented_modality_input_preferences_container" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <LinearLayout android:id="@+id/live_caption_settings_footer_container" android:background="?android:attr/selectableItemBackground" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="?android:attr/listPreferredItemHeight" android:paddingStart="?android:attr/listPreferredItemPaddingStart" android:paddingEnd="?android:attr/listPreferredItemPaddingEnd">
+            <LinearLayout android:gravity="start|top" android:orientation="horizontal" android:paddingTop="16dp" android:paddingBottom="4dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="56dp" android:paddingStart="0dp" android:paddingEnd="12dp">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/settingslib_ic_info_outline_24"/>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@+id/live_caption_settings_text" android:paddingTop="16dp" android:paddingBottom="16dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textColor="?android:attr/textColorSecondary" android:id="@+id/live_caption_settings_text_beginning" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/captions_settings_info_text_beginning"/>
+                <ViewStub android:id="@+id/textual_disclaimer_stub" android:layout="@layout/textual_disclaimer_view" android:inflatedId="@+id/textual_disclaimer" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:textColor="?android:attr/textColorSecondary" android:id="@+id/live_caption_settings_text_bullets" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="16dp" android:paddingEnd="0dp"/>
+                <TextView android:textColor="?android:attr/textColorSecondary" android:id="@+id/live_caption_settings_text_body_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/captions_settings_text_body_title"/>
+                <TextView android:textColor="?android:attr/textColorSecondary" android:id="@+id/live_caption_settings_text_body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="16dp" android:paddingEnd="0dp"/>
+                <ViewStub android:id="@+id/captions_for_calls_disclaimer_stub" android:layout="@layout/captions_for_calls_disclaimer_view" android:inflatedId="@+id/captions_for_calls_info_view" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <com.android.settingslib.widget.LinkTextView android:gravity="center" android:id="@+id/captions_footer_learn_more" android:clickable="true" android:layout_width="wrap_content" android:layout_height="48dp" android:layout_marginTop="8dp" android:text="@string/captions_settings_footer_learn_more" android:contentDescription="@string/captions_settings_content_description_learn_more" style="@style/TextAppearance.Footer.Title.SettingsLib"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

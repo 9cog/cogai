@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="one">%d개의 앱이 차단됨</item>
+        <item quantity="other">%d개의 앱이 차단됨</item>
+    </plurals>
+    <plurals name="survey_star_rating">
+        <item quantity="one">별 %2$d개 중 %1$d개</item>
+        <item quantity="other">별 %2$d개 중 %1$d개</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="one">언어 %d개의 자막</item>
+        <item quantity="other">언어 %d개의 자막</item>
+    </plurals>
+</resources>

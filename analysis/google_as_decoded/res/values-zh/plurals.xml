@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="other">%d 种语言的字幕</item>
+        <item quantity="one">%d 种语言的字幕</item>
+    </plurals>
+</resources>

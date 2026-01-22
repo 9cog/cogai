@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.PreferenceCategory android:title="@string/captions_calls_settings_category_text">
+        <androidx.preference.ListPreference android:persistent="true" android:entries="@array/captions_settings_enable_for_calls_choices_entries" android:title="@string/captions_settings_enable_for_calls_name" android:key="@string/captions_settings_enable_for_calls_key" android:defaultValue="@string/captions_settings_enable_for_calls_default" android:entryValues="@array/captions_settings_enable_for_calls_choices_values" app:useSimpleSummaryProvider="true" />
+    </androidx.preference.PreferenceCategory>
+</androidx.preference.PreferenceScreen>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <SwitchPreference android:title="@string/captions_settings_enable_typed_input_title" android:key="@string/captions_settings_enable_typed_input_for_calls_key" android:summary="@string/captions_settings_enable_typed_input_description" android:defaultValue="@bool/captions_settings_enable_typed_input_for_calls_default"/>
+    <com.google.android.apps.miphone.aiai.captions.settingsui.settingsfragments.typingimpl.common.TtsVoiceListPreference android:persistent="true" android:title="@string/captions_settings_tts_voice_select_title" android:key="@string/captions_settings_preferred_tts_voice_key" app:isPreferenceVisible="false" app:useSimpleSummaryProvider="true"/>
+    <Preference android:title="@string/captions_settings_typing_voice_chooser_title" android:key="@string/captions_settings_typing_voice_chooser_key" app:isPreferenceVisible="false"/>
+</androidx.preference.PreferenceScreen>

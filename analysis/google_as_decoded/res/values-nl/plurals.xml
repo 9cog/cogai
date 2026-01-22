@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="echo_pref_blocked_apps_subtitle">
+        <item quantity="other">%d geblokkeerde apps</item>
+        <item quantity="one">%d geblokkeerde app</item>
+    </plurals>
+    <plurals name="survey_star_rating">
+        <item quantity="other">%1$d sterren van de %2$d</item>
+        <item quantity="one">%1$d ster van de %2$d</item>
+    </plurals>
+    <plurals name="translate_language_chooser_summary">
+        <item quantity="other">Ondertiteling voor doven en slechthorenden in %d talen</item>
+        <item quantity="one">Ondertiteling voor doven en slechthorenden in %d taal</item>
+    </plurals>
+</resources>

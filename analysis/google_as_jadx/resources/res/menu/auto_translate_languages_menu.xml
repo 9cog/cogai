@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/quantum_gm_ic_search_vd_theme_24" android:id="@+id/language_search" android:title="@string/search_label" android:showAsAction="collapseActionView|always" android:actionViewClass="android.widget.SearchView"/>
+</menu>

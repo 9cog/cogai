@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" app:cardElevation="@dimen/autofill_attribution_dialog_elevation">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                <TextView android:textSize="16sp" android:textColor="@color/attribution_dialog_text_color" android:id="@+id/attribution_dialog_title" android:paddingTop="16dp" android:paddingBottom="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="google-sans-medium" android:paddingStart="24dp" android:paddingEnd="0dp"/>
+                <TextView android:textSize="14sp" android:textColor="@color/attribution_dialog_text_color" android:id="@+id/attribution_dialog_message" android:paddingTop="8dp" android:paddingBottom="16dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:fontFamily="roboto-regular" android:paddingStart="24dp" android:paddingEnd="0dp" android:lineHeight="20sp"/>
+            </LinearLayout>
+            <ImageView android:layout_gravity="top" android:layout_width="24dp" android:layout_height="24dp" android:layout_marginTop="16dp" android:src="@drawable/product_logo_pixel_suggest_services_color_24" android:contentDescription="@string/" android:layout_marginStart="16dp" android:layout_marginEnd="16dp"/>
+        </LinearLayout>
+        <View android:background="@color/google_divider" android:layout_width="match_parent" android:layout_height="1dp"/>
+        <LinearLayout android:orientation="horizontal" android:id="@+id/settings_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:layout_marginBottom="16dp">
+            <ImageView android:layout_gravity="center" android:id="@+id/action_icon" android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/quantum_gm_ic_settings_white_24" android:scaleType="fitCenter" android:tint="@color/attribution_settings_icon_color" android:layout_marginStart="24dp" android:layout_marginEnd="8dp"/>
+            <TextView android:textSize="14sp" android:textColor="@color/attribution_dialog_text_color" android:gravity="center_vertical" android:id="@+id/action_textview" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/attribution_settings_button" android:layout_weight="1" android:fontFamily="google-sans-medium" android:layout_marginStart="8dp" android:layout_marginEnd="0dp"/>
+        </LinearLayout>
+        <View android:background="@color/google_divider" android:layout_width="match_parent" android:layout_height="1dp"/>
+        <LinearLayout android:orientation="horizontal" android:id="@+id/feedback_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:layout_marginBottom="16dp">
+            <ImageView android:layout_gravity="center" android:id="@+id/feedback_icon" android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/quantum_gm_ic_settings_white_24" android:scaleType="fitCenter" android:tint="@color/attribution_settings_icon_color" android:layout_marginStart="24dp" android:layout_marginEnd="8dp"/>
+            <TextView android:textSize="14sp" android:textColor="@color/attribution_dialog_text_color" android:gravity="center_vertical" android:id="@+id/feedback_textview" android:layout_width="0dp" android:layout_height="wrap_content" android:text="@string/attribution_settings_button" android:layout_weight="1" android:fontFamily="google-sans-medium" android:layout_marginStart="8dp" android:layout_marginEnd="0dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
